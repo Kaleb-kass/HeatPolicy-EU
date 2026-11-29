@@ -31,7 +31,7 @@ ax.set_xlim(-110, 60)
 ax.set_xlabel("Contribution to LCoH gap, HTHP − gas boiler [EUR/MWh_th]\n← HTHP cheaper  |  gas boiler cheaper →")
 ax.set_title("Which part of the energy bill decides competitiveness?\n"
              "Use case B: 60 → 150 °C drying steam, COP 2.5, 2025 prices", loc="left", fontsize=10)
-ax.legend(frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.45, -0.09), ncol=3)
+ax.legend(frameon=False, fontsize=7.5, loc="upper center", bbox_to_anchor=(0.45, -0.13), ncol=3)
 fig.savefig(FIG / "fig4_gap_decomposition_B.png")
 
 # ---- Fig 5: actual vs break-even electricity-to-gas price ratio -----------
