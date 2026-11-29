@@ -1,0 +1,135 @@
+{
+  "title": "IndustryHeat-EU: Harmonized Dataset of Industrial Final and Useful Energy Demand by Temperature Level for EU27 and Member States",
+  "short_title": "IndustryHeat-EU",
+  "version": "v1.0.0",
+  "description": "IndustryHeat-EU provides harmonized, machine-readable tables of industrial energy demand for the EU27 aggregate and each Member State. It includes two main components: (1) final energy consumption and (2) useful energy demand disaggregated by energy demand type and industrial subsector. The dataset enables comparative analysis of industrial heat demand, electrification potential, and process temperature distribution across European industries.",
+  "abstract": "IndustryHeat-EU compiles data from JRC-IDEES 2021 to provide detailed insights into industrial energy use and process heat demand across the EU27. The dataset bridges final energy consumption and useful energy demand, offering consistent, sectoral, and temperature-level breakdowns. It is designed to support modelling, techno-economic assessment, and policy design for industrial decarbonization and electrification.",
+  "license": "CC BY 4.0",
+  "keywords": [
+    "industrial energy demand",
+    "useful energy demand",
+    "final energy consumption",
+    "process heat",
+    "temperature bands",
+    "industrial electrification",
+    "EU27",
+    "sector coupling",
+    "energy systems modelling"
+  ],
+  "creators": [
+    {
+      "name": "Vladimir Z. Gjorgievski",
+      "affiliation": "Ss. Cyril and Methodius University in Skopje, Faculty of Electrical Engineering and Information Technologies",
+      "orcid": "0000-0002-7121-8950"
+    },
+    {
+      "name": "Snezana Cundeva",
+      "affiliation": "Ss. Cyril and Methodius University in Skopje, Faculty of Electrical Engineering and Information Technologies",
+      "orcid": "0000-0002-9948-9795"
+    },
+    {
+      "name": "Natasa Markovska",
+      "affiliation": "Macedonian Academy of Sciences and Arts, Research Centre for Energy and Sustainable Development",
+      "orcid": "0000-0003-4598-7585"
+    },
+    {
+      "name": "Neven Duić",
+      "affiliation": "University of Zagreb, Faculty of Mechanical Engineering and Naval Architecture",
+      "orcid": "0000-0003-2376-6466"
+    }
+  ],
+  "contact": {
+    "name": "Vladimir Z. Gjorgievski",
+    "email": "vladgjor@feit.ukim.edu.mk",
+    "affiliation": "Ss. Cyril and Methodius University in Skopje, Faculty of Electrical Engineering and Information Technologies"
+  },
+  "geographical_coverage": "European Union (EU27) and individual Member States",
+  "temporal_coverage": "Reference year: 2021",
+  "units": "TWh",
+  "update_date": "2025-10-22",
+  "provenance": {
+    "primary_sources": [
+      "JRC-IDEES 2021 (Industrial energy data, European Commission Joint Research Centre)"
+    ]
+  },
+  "methodology": {
+    "temperature_bands": [
+      "Electricity Other",
+      "Electricity Thermal",
+      "Non-electric process heat <100°C",
+      "Non-electric process heat 100–400°C",
+      "Non-electric process heat 400–1000°C",
+      "Non-electric process heat >1000°C"],
+  "directory_structure": {
+    "industry_final_energy_consumption": {
+      "description": "Contains CSV files with final energy consumption by energy demand category,  temperature level and industrial subsector for the EU27 and each Member State.",
+      "example_files": [
+        "industry_final_energy_consumption_EU27_2021.csv",
+        "industry_final_energy_consumption_DE_2021.csv",
+        "industry_final_energy_consumption_FR_2021.csv"
+      ]
+    },
+    "industry_useful_energy_demand": {
+      "description": "Contains CSV files with useful energy demand by energy demand category, temperature level and industrial subsector for the EU27 and each Member State.",
+      "example_files": [
+        "industry_useful_energy_demand_EU27_2021.csv",
+        "industry_useful_energy_demand_DE_2021.csv",
+        "industry_useful_energy_demand_FR_2021.csv"
+      ]
+    },
+    "metadata": {
+      "description": "Includes dataset_description.json, citation.bib",
+      "purpose": "Defines structure, methodology, and versioning of the dataset."
+    },
+    "documentation": {
+      "description": "Optional directory containing methodology.pdf or supplementary figures."
+    }
+  },
+  "file_structure": {
+    "formats": ["CSV"],
+    "encoding": "UTF-8",
+    "delimiter": ",",
+    "decimal": ".",
+    "file_naming_convention": "industry_<dataset_type>_<ISO2|EU27>_<YEAR>.csv",
+    "dataset_types": ["final_energy_consumption", "useful_energy_demand"],
+    "row_semantics": "Each row represents a energy demand category (electricity or non-electric process heat, divided by temperature bands).",
+    "column_semantics": "Each numeric column represents energy demand in TWh for a specific industrial subsector."
+  },
+  "file_schema": {
+    "useful_energy_demand_columns": [
+      {"name": "energy_demand_type", "type": "string", "description": "Temperature band or electricity category"},
+      {"name": "primary_steel_TWh", "type": "number", "unit": "TWh"},
+      {"name": "secondary_steel_TWh", "type": "number", "unit": "TWh"},
+      {"name": "chemicals_TWh", "type": "number", "unit": "TWh"},
+      {"name": "cement_TWh", "type": "number", "unit": "TWh"},
+      {"name": "pulp_and_paper_TWh", "type": "number", "unit": "TWh"},
+      {"name": "food_beverages_tobacco_TWh", "type": "number", "unit": "TWh"},
+      {"name": "transport_equipment_TWh", "type": "number", "unit": "TWh"},
+      {"name": "machinery_equipment_TWh", "type": "number", "unit": "TWh"},
+      {"name": "textiles_leather_TWh", "type": "number", "unit": "TWh"},
+      {"name": "wood_products_TWh", "type": "number", "unit": "TWh"},
+      {"name": "nonferrous_metals_TWh", "type": "number", "unit": "TWh"},
+      {"name": "ceramics_glass_TWh", "type": "number", "unit": "TWh"}
+    ],
+    "final_energy_consumption_columns": [
+      {"name": "energy_demand_type", "type": "string", "description": "Temperature band or electricity category)"},
+      {"name": "primary_steel_TWh", "type": "number", "unit": "TWh"},
+      {"name": "secondary_steel_TWh", "type": "number", "unit": "TWh"},
+      {"name": "chemicals_TWh", "type": "number", "unit": "TWh"},
+      {"name": "cement_TWh", "type": "number", "unit": "TWh"},
+      {"name": "pulp_and_paper_TWh", "type": "number", "unit": "TWh"},
+      {"name": "food_beverages_tobacco_TWh", "type": "number", "unit": "TWh"},
+      {"name": "transport_equipment_TWh", "type": "number", "unit": "TWh"},
+      {"name": "machinery_equipment_TWh", "type": "number", "unit": "TWh"},
+      {"name": "textiles_leather_TWh", "type": "number", "unit": "TWh"},
+      {"name": "wood_products_TWh", "type": "number", "unit": "TWh"},
+      {"name": "nonferrous_metals_TWh", "type": "number", "unit": "TWh"},
+      {"name": "ceramics_glass_TWh", "type": "number", "unit": "TWh"}
+    ]
+  },
+  "usage_notes": "Users should consult the variable_definitions.csv for units, sector mappings, and aggregation rules. Final energy data serve as the input basis for useful energy estimation, which applies efficiency assumptions and process-temperature classifications. Both datasets are designed for use in energy system modelling, techno-economic analysis, and industrial decarbonization studies.",
+  "citation": "Gjorgievski, V.Z., Cundeva, S., Markovska, N., & Duić, N. (2025). IndustryHeat-EU: Harmonized Dataset of Industrial Final and Useful Energy Demand by Temperature Level for EU27 and Member States (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.17414346", 
+  "versioning_policy": "Semantic versioning (MAJOR.MINOR.PATCH). New data years or methodological improvements will increment the minor version. Structural or conceptual revisions will increment the major version.",
+  "access_rights": "open"
+}
+}

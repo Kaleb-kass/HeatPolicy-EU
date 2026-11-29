@@ -1,0 +1,3 @@
+__pycache__/
+data/raw/*.json
+data/raw/industryheat_eu/*.zip

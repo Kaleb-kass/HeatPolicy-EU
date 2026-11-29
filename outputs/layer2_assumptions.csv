@@ -1,0 +1,14 @@
+,value
+flh,6000.0
+discount,0.08
+life_hp,20.0
+life_boiler,25.0
+capex_hp_100,600.0
+capex_hp_slope,5.0
+capex_boiler,150.0
+om_frac,0.02
+eta_boiler,0.85
+ef_gas,0.182
+co2_price,75.0
+cop_factor,1.0
+capex_subsidy,0.0

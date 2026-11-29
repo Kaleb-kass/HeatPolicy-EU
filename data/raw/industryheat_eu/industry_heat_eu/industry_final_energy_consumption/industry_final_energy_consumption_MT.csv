@@ -1,0 +1,8 @@
+energy_demand_type,Primary Steel (TWh),Secondary Steel (TWh),Chemicals (TWh),Cement (TWh),Pulp and Paper (TWh),"Food, Beverages and Tobacco (TWh)",Transport Equipment (TWh),Machinery and Equipment (TWh),Textiles and Leather (TWh),Wood and Wood Products (TWh),Non-ferrous Metals (TWh),Ceramics and Glass (TWh)
+Electricity Other,0.0,0.0,0.0,0.0,0.0,0.03755740405159411,0.008398667281591074,0.045787606737026386,0.016395210190578862,0.0,0.0,0.0
+Electricity Thermal,0.0,0.0,0.0,0.0,0.0,0.034448367202273796,0.012207332709054466,0.06417539325522156,0.014858789803170092,0.0,0.0,0.0
+Non-electric process heat (100-400 C),0.0,0.0,0.0,0.0,0.0,0.0007424529064339986,0.0,0.0,0.0,0.0,0.0,0.0
+Non-electric process heat (400-1000 C),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0004053068927854976,0.0,0.0,0.0,0.0
+Non-electric process heat (<100 C),0.0,0.0,0.0,0.0,0.0,0.008948574539740517,1.321641341961366e-09,9.957750851759637e-07,0.0022976438369865276,0.0,0.0,0.0
+Non-electric process heat (>1000 C),0.0,0.0,0.0,0.0,0.0,0.0,9.251489393729557e-10,0.0002837148249498482,0.0,0.0,0.0,0.0
+Steam (non-electric boilers),0.0,0.0,0.0,0.0,0.0,0.0367642012999576,3.699776256418036e-05,0.007604982514931554,0.008185356169264505,0.0,0.0,0.0

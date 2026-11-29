@@ -1,0 +1,3137 @@
+geo,country,time,sector,fuel,TWh
+AT,Austria,2024,Construction,Coal & solid fossil,0.0
+BE,Belgium,2024,Construction,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Construction,Coal & solid fossil,0.0
+CY,Cyprus,2024,Construction,Coal & solid fossil,0.0
+CZ,Czechia,2024,Construction,Coal & solid fossil,0.037924
+DE,Germany,2024,Construction,Coal & solid fossil,0.0
+DK,Denmark,2024,Construction,Coal & solid fossil,0.0
+EE,Estonia,2024,Construction,Coal & solid fossil,0.0
+EL,Greece,2024,Construction,Coal & solid fossil,0.0
+ES,Spain,2024,Construction,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Construction,Coal & solid fossil,0.43829199999999996
+FI,Finland,2024,Construction,Coal & solid fossil,0.0
+FR,France,2024,Construction,Coal & solid fossil,0.0
+HR,Croatia,2024,Construction,Coal & solid fossil,0.0
+HU,Hungary,2024,Construction,Coal & solid fossil,0.012618
+IE,Ireland,2024,Construction,Coal & solid fossil,0.0
+IT,Italy,2024,Construction,Coal & solid fossil,0.0
+LT,Lithuania,2024,Construction,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Construction,Coal & solid fossil,0.018463
+LV,Latvia,2024,Construction,Coal & solid fossil,0.000241
+MT,Malta,2024,Construction,Coal & solid fossil,0.0
+NL,Netherlands,2024,Construction,Coal & solid fossil,0.0
+PL,Poland,2024,Construction,Coal & solid fossil,0.367486
+PT,Portugal,2024,Construction,Coal & solid fossil,0.0
+RO,Romania,2024,Construction,Coal & solid fossil,0.00156
+SE,Sweden,2024,Construction,Coal & solid fossil,0.0
+SI,Slovenia,2024,Construction,Coal & solid fossil,0.0
+SK,Slovakia,2024,Construction,Coal & solid fossil,0.0
+AT,Austria,2024,Construction,Electricity,0.640538
+BE,Belgium,2024,Construction,Electricity,0.9777
+BG,Bulgaria,2024,Construction,Electricity,0.215528
+CY,Cyprus,2024,Construction,Electricity,0.011108
+CZ,Czechia,2024,Construction,Electricity,0.47672699999999996
+DE,Germany,2024,Construction,Electricity,4.697
+DK,Denmark,2024,Construction,Electricity,0.449491
+EE,Estonia,2024,Construction,Electricity,0.039829
+EL,Greece,2024,Construction,Electricity,0.563335
+ES,Spain,2024,Construction,Electricity,2.448323
+EU27_2020,EU27,2024,Construction,Electricity,22.335216
+FI,Finland,2024,Construction,Electricity,0.35
+FR,France,2024,Construction,Electricity,3.388684
+HR,Croatia,2024,Construction,Electricity,0.14809999999999998
+HU,Hungary,2024,Construction,Electricity,0.528
+IE,Ireland,2024,Construction,Electricity,0.298252
+IT,Italy,2024,Construction,Electricity,2.42347
+LT,Lithuania,2024,Construction,Electricity,0.1388
+LU,Luxembourg,2024,Construction,Electricity,0.120347
+LV,Latvia,2024,Construction,Electricity,0.057597999999999996
+MT,Malta,2024,Construction,Electricity,0.033979
+NL,Netherlands,2024,Construction,Electricity,1.1226120000000002
+PL,Poland,2024,Construction,Electricity,0.47915800000000003
+PT,Portugal,2024,Construction,Electricity,0.382671
+RO,Romania,2024,Construction,Electricity,0.631355
+SE,Sweden,2024,Construction,Electricity,1.543
+SI,Slovenia,2024,Construction,Electricity,0.093611
+SK,Slovakia,2024,Construction,Electricity,0.076
+AT,Austria,2024,Construction,Natural gas,0.45310199999999995
+BE,Belgium,2024,Construction,Natural gas,0.745954
+BG,Bulgaria,2024,Construction,Natural gas,0.242415
+CY,Cyprus,2024,Construction,Natural gas,0.0
+CZ,Czechia,2024,Construction,Natural gas,0.714994
+DE,Germany,2024,Construction,Natural gas,6.903225
+DK,Denmark,2024,Construction,Natural gas,0.080218
+EE,Estonia,2024,Construction,Natural gas,0.045695
+EL,Greece,2024,Construction,Natural gas,0.0
+ES,Spain,2024,Construction,Natural gas,2.77175
+EU27_2020,EU27,2024,Construction,Natural gas,24.99286
+FI,Finland,2024,Construction,Natural gas,0.00526
+FR,France,2024,Construction,Natural gas,2.120601
+HR,Croatia,2024,Construction,Natural gas,0.0
+HU,Hungary,2024,Construction,Natural gas,0.377
+IE,Ireland,2024,Construction,Natural gas,0.040396999999999995
+IT,Italy,2024,Construction,Natural gas,5.844127
+LT,Lithuania,2024,Construction,Natural gas,0.17581200000000002
+LU,Luxembourg,2024,Construction,Natural gas,0.041828000000000004
+LV,Latvia,2024,Construction,Natural gas,0.079281
+MT,Malta,2024,Construction,Natural gas,0.0
+NL,Netherlands,2024,Construction,Natural gas,0.542137
+PL,Poland,2024,Construction,Natural gas,0.39105900000000005
+PT,Portugal,2024,Construction,Natural gas,0.307122
+RO,Romania,2024,Construction,Natural gas,2.791769
+SE,Sweden,2024,Construction,Natural gas,0.000332
+SI,Slovenia,2024,Construction,Natural gas,0.07328
+SK,Slovakia,2024,Construction,Natural gas,0.245502
+AT,Austria,2024,Construction,Derived heat,0.039155999999999996
+BE,Belgium,2024,Construction,Derived heat,0.0
+BG,Bulgaria,2024,Construction,Derived heat,0.00415
+CY,Cyprus,2024,Construction,Derived heat,0.0
+CZ,Czechia,2024,Construction,Derived heat,0.074074
+DE,Germany,2024,Construction,Derived heat,0.0
+DK,Denmark,2024,Construction,Derived heat,0.0
+EE,Estonia,2024,Construction,Derived heat,0.017390999999999997
+EL,Greece,2024,Construction,Derived heat,0.0
+ES,Spain,2024,Construction,Derived heat,0.0
+EU27_2020,EU27,2024,Construction,Derived heat,0.276175
+FI,Finland,2024,Construction,Derived heat,0.0
+FR,France,2024,Construction,Derived heat,0.0
+HR,Croatia,2024,Construction,Derived heat,0.0
+HU,Hungary,2024,Construction,Derived heat,0.018889
+IE,Ireland,2024,Construction,Derived heat,0.0
+IT,Italy,2024,Construction,Derived heat,0.016745
+LT,Lithuania,2024,Construction,Derived heat,0.013056
+LU,Luxembourg,2024,Construction,Derived heat,6.500000000000001e-05
+LV,Latvia,2024,Construction,Derived heat,0.005123
+MT,Malta,2024,Construction,Derived heat,0.0
+NL,Netherlands,2024,Construction,Derived heat,0.0
+PL,Poland,2024,Construction,Derived heat,0.046189
+PT,Portugal,2024,Construction,Derived heat,0.0
+RO,Romania,2024,Construction,Derived heat,0.032515
+SE,Sweden,2024,Construction,Derived heat,0.0
+SI,Slovenia,2024,Construction,Derived heat,0.0016
+SK,Slovakia,2024,Construction,Derived heat,0.007222
+AT,Austria,2024,Construction,Oil products,2.753235
+BE,Belgium,2024,Construction,Oil products,1.633922
+BG,Bulgaria,2024,Construction,Oil products,0.407989
+CY,Cyprus,2024,Construction,Oil products,0.162022
+CZ,Czechia,2024,Construction,Oil products,0.545822
+DE,Germany,2024,Construction,Oil products,14.558242
+DK,Denmark,2024,Construction,Oil products,1.909866
+EE,Estonia,2024,Construction,Oil products,0.22678
+EL,Greece,2024,Construction,Oil products,0.849424
+ES,Spain,2024,Construction,Oil products,5.457405
+EU27_2020,EU27,2024,Construction,Oil products,65.969795
+FI,Finland,2024,Construction,Oil products,4.053324
+FR,France,2024,Construction,Oil products,14.673843000000002
+HR,Croatia,2024,Construction,Oil products,1.875679
+HU,Hungary,2024,Construction,Oil products,2.115463
+IE,Ireland,2024,Construction,Oil products,1.1432200000000001
+IT,Italy,2024,Construction,Oil products,0.039026000000000005
+LT,Lithuania,2024,Construction,Oil products,0.130227
+LU,Luxembourg,2024,Construction,Oil products,0.041352
+LV,Latvia,2024,Construction,Oil products,0.192652
+MT,Malta,2024,Construction,Oil products,0.033515
+NL,Netherlands,2024,Construction,Oil products,5.231104
+PL,Poland,2024,Construction,Oil products,0.809986
+PT,Portugal,2024,Construction,Oil products,0.9893379999999999
+RO,Romania,2024,Construction,Oil products,3.570665
+SE,Sweden,2024,Construction,Oil products,2.189454
+SI,Slovenia,2024,Construction,Oil products,0.280574
+SK,Slovakia,2024,Construction,Oil products,0.095666
+AT,Austria,2024,Construction,Renewables & biofuels,0.28360599999999997
+BE,Belgium,2024,Construction,Renewables & biofuels,0.008138999999999999
+BG,Bulgaria,2024,Construction,Renewables & biofuels,0.0006730000000000001
+CY,Cyprus,2024,Construction,Renewables & biofuels,0.0
+CZ,Czechia,2024,Construction,Renewables & biofuels,0.057692
+DE,Germany,2024,Construction,Renewables & biofuels,0.6227
+DK,Denmark,2024,Construction,Renewables & biofuels,0.0
+EE,Estonia,2024,Construction,Renewables & biofuels,0.013435
+EL,Greece,2024,Construction,Renewables & biofuels,0.0
+ES,Spain,2024,Construction,Renewables & biofuels,0.065047
+EU27_2020,EU27,2024,Construction,Renewables & biofuels,3.92372
+FI,Finland,2024,Construction,Renewables & biofuels,0.207853
+FR,France,2024,Construction,Renewables & biofuels,1.000785
+HR,Croatia,2024,Construction,Renewables & biofuels,0.0
+HU,Hungary,2024,Construction,Renewables & biofuels,0.026389
+IE,Ireland,2024,Construction,Renewables & biofuels,0.10765300000000001
+IT,Italy,2024,Construction,Renewables & biofuels,0.030481
+LT,Lithuania,2024,Construction,Renewables & biofuels,0.028611
+LU,Luxembourg,2024,Construction,Renewables & biofuels,0.0
+LV,Latvia,2024,Construction,Renewables & biofuels,0.023873000000000002
+MT,Malta,2024,Construction,Renewables & biofuels,0.0
+NL,Netherlands,2024,Construction,Renewables & biofuels,0.9731879999999999
+PL,Poland,2024,Construction,Renewables & biofuels,0.018803999999999998
+PT,Portugal,2024,Construction,Renewables & biofuels,0.056162
+RO,Romania,2024,Construction,Renewables & biofuels,0.039604999999999994
+SE,Sweden,2024,Construction,Renewables & biofuels,0.31769600000000003
+SI,Slovenia,2024,Construction,Renewables & biofuels,0.038549999999999994
+SK,Slovakia,2024,Construction,Renewables & biofuels,0.002778
+AT,Austria,2024,Construction,Total,4.170515999999999
+BE,Belgium,2024,Construction,Total,3.3657150000000002
+BG,Bulgaria,2024,Construction,Total,0.870755
+CY,Cyprus,2024,Construction,Total,0.17313
+CZ,Czechia,2024,Construction,Total,1.907233
+DE,Germany,2024,Construction,Total,26.781166000000002
+DK,Denmark,2024,Construction,Total,2.439576
+EE,Estonia,2024,Construction,Total,0.34313
+EL,Greece,2024,Construction,Total,1.412759
+ES,Spain,2024,Construction,Total,10.742526
+EU27_2020,EU27,2024,Construction,Total,117.947299
+FI,Finland,2024,Construction,Total,4.6164369999999995
+FR,France,2024,Construction,Total,21.193396
+HR,Croatia,2024,Construction,Total,2.023779
+HU,Hungary,2024,Construction,Total,3.078359
+IE,Ireland,2024,Construction,Total,1.5895219999999999
+IT,Italy,2024,Construction,Total,8.35385
+LT,Lithuania,2024,Construction,Total,0.486506
+LU,Luxembourg,2024,Construction,Total,0.222055
+LV,Latvia,2024,Construction,Total,0.359067
+MT,Malta,2024,Construction,Total,0.067494
+NL,Netherlands,2024,Construction,Total,7.869041
+PL,Poland,2024,Construction,Total,2.112712
+PT,Portugal,2024,Construction,Total,1.735293
+RO,Romania,2024,Construction,Total,7.068015999999999
+SE,Sweden,2024,Construction,Total,4.050482
+SI,Slovenia,2024,Construction,Total,0.487616
+SK,Slovakia,2024,Construction,Total,0.427168
+AT,Austria,2024,Construction,Non-renewable waste,0.000879
+BE,Belgium,2024,Construction,Non-renewable waste,0.0
+BG,Bulgaria,2024,Construction,Non-renewable waste,0.0
+CY,Cyprus,2024,Construction,Non-renewable waste,0.0
+CZ,Czechia,2024,Construction,Non-renewable waste,0.0
+DE,Germany,2024,Construction,Non-renewable waste,0.0
+DK,Denmark,2024,Construction,Non-renewable waste,0.0
+EE,Estonia,2024,Construction,Non-renewable waste,0.0
+EL,Greece,2024,Construction,Non-renewable waste,0.0
+ES,Spain,2024,Construction,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Construction,Non-renewable waste,0.010939
+FI,Finland,2024,Construction,Non-renewable waste,0.0
+FR,France,2024,Construction,Non-renewable waste,0.009483
+HR,Croatia,2024,Construction,Non-renewable waste,0.0
+HU,Hungary,2024,Construction,Non-renewable waste,0.0
+IE,Ireland,2024,Construction,Non-renewable waste,0.0
+IT,Italy,2024,Construction,Non-renewable waste,0.0
+LT,Lithuania,2024,Construction,Non-renewable waste,0.0
+LU,Luxembourg,2024,Construction,Non-renewable waste,0.0
+LV,Latvia,2024,Construction,Non-renewable waste,0.0
+MT,Malta,2024,Construction,Non-renewable waste,0.0
+NL,Netherlands,2024,Construction,Non-renewable waste,0.0
+PL,Poland,2024,Construction,Non-renewable waste,2.9999999999999997e-05
+PT,Portugal,2024,Construction,Non-renewable waste,0.0
+RO,Romania,2024,Construction,Non-renewable waste,0.0005470000000000001
+SE,Sweden,2024,Construction,Non-renewable waste,0.0
+SI,Slovenia,2024,Construction,Non-renewable waste,0.0
+SK,Slovakia,2024,Construction,Non-renewable waste,0.0
+AT,Austria,2024,Chemicals,Coal & solid fossil,0.061674
+BE,Belgium,2024,Chemicals,Coal & solid fossil,0.105509
+BG,Bulgaria,2024,Chemicals,Coal & solid fossil,2.217184
+CY,Cyprus,2024,Chemicals,Coal & solid fossil,0.0
+CZ,Czechia,2024,Chemicals,Coal & solid fossil,2.3576129999999997
+DE,Germany,2024,Chemicals,Coal & solid fossil,3.3427800000000003
+DK,Denmark,2024,Chemicals,Coal & solid fossil,0.0
+EE,Estonia,2024,Chemicals,Coal & solid fossil,0.0
+EL,Greece,2024,Chemicals,Coal & solid fossil,0.0
+ES,Spain,2024,Chemicals,Coal & solid fossil,0.941302
+EU27_2020,EU27,2024,Chemicals,Coal & solid fossil,19.486027999999997
+FI,Finland,2024,Chemicals,Coal & solid fossil,0.0
+FR,France,2024,Chemicals,Coal & solid fossil,1.944809
+HR,Croatia,2024,Chemicals,Coal & solid fossil,0.0
+HU,Hungary,2024,Chemicals,Coal & solid fossil,0.0
+IE,Ireland,2024,Chemicals,Coal & solid fossil,0.0
+IT,Italy,2024,Chemicals,Coal & solid fossil,0.0
+LT,Lithuania,2024,Chemicals,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Chemicals,Coal & solid fossil,0.0
+LV,Latvia,2024,Chemicals,Coal & solid fossil,0.0
+MT,Malta,2024,Chemicals,Coal & solid fossil,0.0
+NL,Netherlands,2024,Chemicals,Coal & solid fossil,0.011720000000000001
+PL,Poland,2024,Chemicals,Coal & solid fossil,8.494729999999999
+PT,Portugal,2024,Chemicals,Coal & solid fossil,0.0
+RO,Romania,2024,Chemicals,Coal & solid fossil,0.0008449999999999999
+SE,Sweden,2024,Chemicals,Coal & solid fossil,0.0
+SI,Slovenia,2024,Chemicals,Coal & solid fossil,0.0
+SK,Slovakia,2024,Chemicals,Coal & solid fossil,0.007862000000000001
+AT,Austria,2024,Chemicals,Electricity,4.57499
+BE,Belgium,2024,Chemicals,Electricity,13.460700000000001
+BG,Bulgaria,2024,Chemicals,Electricity,1.411435
+CY,Cyprus,2024,Chemicals,Electricity,0.029896000000000002
+CZ,Czechia,2024,Chemicals,Electricity,2.985735
+DE,Germany,2024,Chemicals,Electricity,51.385
+DK,Denmark,2024,Chemicals,Electricity,1.583477
+EE,Estonia,2024,Chemicals,Electricity,0.106272
+EL,Greece,2024,Chemicals,Electricity,0.483752
+ES,Spain,2024,Chemicals,Electricity,9.761978
+EU27_2020,EU27,2024,Chemicals,Electricity,158.670442
+FI,Finland,2024,Chemicals,Electricity,3.449
+FR,France,2024,Chemicals,Electricity,19.368869
+HR,Croatia,2024,Chemicals,Electricity,0.2181
+HU,Hungary,2024,Chemicals,Electricity,4.313
+IE,Ireland,2024,Chemicals,Electricity,0.9924850000000001
+IT,Italy,2024,Chemicals,Electricity,13.40138
+LT,Lithuania,2024,Chemicals,Electricity,0.5897
+LU,Luxembourg,2024,Chemicals,Electricity,0.14970599999999998
+LV,Latvia,2024,Chemicals,Electricity,0.083147
+MT,Malta,2024,Chemicals,Electricity,0.06550700000000001
+NL,Netherlands,2024,Chemicals,Electricity,11.965673
+PL,Poland,2024,Chemicals,Electricity,7.4845
+PT,Portugal,2024,Chemicals,Electricity,2.413592
+RO,Romania,2024,Chemicals,Electricity,2.625542
+SE,Sweden,2024,Chemicals,Electricity,4.085
+SI,Slovenia,2024,Chemicals,Electricity,0.639006
+SK,Slovakia,2024,Chemicals,Electricity,1.043
+AT,Austria,2024,Chemicals,Natural gas,4.807307
+BE,Belgium,2024,Chemicals,Natural gas,17.365524
+BG,Bulgaria,2024,Chemicals,Natural gas,1.660932
+CY,Cyprus,2024,Chemicals,Natural gas,0.0
+CZ,Czechia,2024,Chemicals,Natural gas,2.689549
+DE,Germany,2024,Chemicals,Natural gas,53.865218
+DK,Denmark,2024,Chemicals,Natural gas,1.148266
+EE,Estonia,2024,Chemicals,Natural gas,0.040729
+EL,Greece,2024,Chemicals,Natural gas,1.8792929999999999
+ES,Spain,2024,Chemicals,Natural gas,28.97425
+EU27_2020,EU27,2024,Chemicals,Natural gas,188.20752900000002
+FI,Finland,2024,Chemicals,Natural gas,1.154923
+FR,France,2024,Chemicals,Natural gas,28.843837
+HR,Croatia,2024,Chemicals,Natural gas,0.441483
+HU,Hungary,2024,Chemicals,Natural gas,3.0575
+IE,Ireland,2024,Chemicals,Natural gas,1.473307
+IT,Italy,2024,Chemicals,Natural gas,9.086594
+LT,Lithuania,2024,Chemicals,Natural gas,1.038756
+LU,Luxembourg,2024,Chemicals,Natural gas,0.01711
+LV,Latvia,2024,Chemicals,Natural gas,0.051417000000000004
+MT,Malta,2024,Chemicals,Natural gas,0.0
+NL,Netherlands,2024,Chemicals,Natural gas,19.068289
+PL,Poland,2024,Chemicals,Natural gas,5.214723
+PT,Portugal,2024,Chemicals,Natural gas,1.624104
+RO,Romania,2024,Chemicals,Natural gas,2.289877
+SE,Sweden,2024,Chemicals,Natural gas,0.5465639999999999
+SI,Slovenia,2024,Chemicals,Natural gas,0.444465
+SK,Slovakia,2024,Chemicals,Natural gas,1.4235119999999999
+AT,Austria,2024,Chemicals,Derived heat,0.735251
+BE,Belgium,2024,Chemicals,Derived heat,2.230778
+BG,Bulgaria,2024,Chemicals,Derived heat,0.57899
+CY,Cyprus,2024,Chemicals,Derived heat,0.0
+CZ,Czechia,2024,Chemicals,Derived heat,1.567462
+DE,Germany,2024,Chemicals,Derived heat,26.631389
+DK,Denmark,2024,Chemicals,Derived heat,0.376413
+EE,Estonia,2024,Chemicals,Derived heat,0.155392
+EL,Greece,2024,Chemicals,Derived heat,0.0
+ES,Spain,2024,Chemicals,Derived heat,0.0
+EU27_2020,EU27,2024,Chemicals,Derived heat,71.768109
+FI,Finland,2024,Chemicals,Derived heat,2.909167
+FR,France,2024,Chemicals,Derived heat,11.044958000000001
+HR,Croatia,2024,Chemicals,Derived heat,0.034972
+HU,Hungary,2024,Chemicals,Derived heat,2.988056
+IE,Ireland,2024,Chemicals,Derived heat,0.0
+IT,Italy,2024,Chemicals,Derived heat,2.950572
+LT,Lithuania,2024,Chemicals,Derived heat,1.201944
+LU,Luxembourg,2024,Chemicals,Derived heat,0.000306
+LV,Latvia,2024,Chemicals,Derived heat,0.012273
+MT,Malta,2024,Chemicals,Derived heat,0.0
+NL,Netherlands,2024,Chemicals,Derived heat,12.792691999999999
+PL,Poland,2024,Chemicals,Derived heat,3.279087
+PT,Portugal,2024,Chemicals,Derived heat,0.18102000000000001
+RO,Romania,2024,Chemicals,Derived heat,0.421334
+SE,Sweden,2024,Chemicals,Derived heat,1.281186
+SI,Slovenia,2024,Chemicals,Derived heat,0.309589
+SK,Slovakia,2024,Chemicals,Derived heat,0.085278
+AT,Austria,2024,Chemicals,Oil products,0.068694
+BE,Belgium,2024,Chemicals,Oil products,11.770753000000001
+BG,Bulgaria,2024,Chemicals,Oil products,2.540753
+CY,Cyprus,2024,Chemicals,Oil products,0.044841
+CZ,Czechia,2024,Chemicals,Oil products,0.990247
+DE,Germany,2024,Chemicals,Oil products,0.15164
+DK,Denmark,2024,Chemicals,Oil products,0.21434999999999998
+EE,Estonia,2024,Chemicals,Oil products,0.000983
+EL,Greece,2024,Chemicals,Oil products,0.33549
+ES,Spain,2024,Chemicals,Oil products,0.416909
+EU27_2020,EU27,2024,Chemicals,Oil products,79.415288
+FI,Finland,2024,Chemicals,Oil products,3.8548780000000002
+FR,France,2024,Chemicals,Oil products,1.7404179999999998
+HR,Croatia,2024,Chemicals,Oil products,0.021598
+HU,Hungary,2024,Chemicals,Oil products,3.272944
+IE,Ireland,2024,Chemicals,Oil products,0.110644
+IT,Italy,2024,Chemicals,Oil products,6.628352
+LT,Lithuania,2024,Chemicals,Oil products,0.065271
+LU,Luxembourg,2024,Chemicals,Oil products,0.011105
+LV,Latvia,2024,Chemicals,Oil products,0.062017
+MT,Malta,2024,Chemicals,Oil products,0.017016
+NL,Netherlands,2024,Chemicals,Oil products,35.006592
+PL,Poland,2024,Chemicals,Oil products,4.089367
+PT,Portugal,2024,Chemicals,Oil products,0.046536
+RO,Romania,2024,Chemicals,Oil products,4.9646099999999995
+SE,Sweden,2024,Chemicals,Oil products,0.453562
+SI,Slovenia,2024,Chemicals,Oil products,0.047996000000000004
+SK,Slovakia,2024,Chemicals,Oil products,2.487722
+AT,Austria,2024,Chemicals,Renewables & biofuels,0.818078
+BE,Belgium,2024,Chemicals,Renewables & biofuels,0.07225
+BG,Bulgaria,2024,Chemicals,Renewables & biofuels,0.508166
+CY,Cyprus,2024,Chemicals,Renewables & biofuels,0.005812
+CZ,Czechia,2024,Chemicals,Renewables & biofuels,0.029544
+DE,Germany,2024,Chemicals,Renewables & biofuels,1.374351
+DK,Denmark,2024,Chemicals,Renewables & biofuels,0.121595
+EE,Estonia,2024,Chemicals,Renewables & biofuels,2.4e-05
+EL,Greece,2024,Chemicals,Renewables & biofuels,0.0
+ES,Spain,2024,Chemicals,Renewables & biofuels,0.14294800000000002
+EU27_2020,EU27,2024,Chemicals,Renewables & biofuels,5.880573999999999
+FI,Finland,2024,Chemicals,Renewables & biofuels,0.144491
+FR,France,2024,Chemicals,Renewables & biofuels,1.8146900000000001
+HR,Croatia,2024,Chemicals,Renewables & biofuels,0.000232
+HU,Hungary,2024,Chemicals,Renewables & biofuels,0.074167
+IE,Ireland,2024,Chemicals,Renewables & biofuels,0.003197
+IT,Italy,2024,Chemicals,Renewables & biofuels,0.209636
+LT,Lithuania,2024,Chemicals,Renewables & biofuels,0.123611
+LU,Luxembourg,2024,Chemicals,Renewables & biofuels,0.0
+LV,Latvia,2024,Chemicals,Renewables & biofuels,0.029074000000000003
+MT,Malta,2024,Chemicals,Renewables & biofuels,0.0
+NL,Netherlands,2024,Chemicals,Renewables & biofuels,0.01167
+PL,Poland,2024,Chemicals,Renewables & biofuels,0.072369
+PT,Portugal,2024,Chemicals,Renewables & biofuels,0.091967
+RO,Romania,2024,Chemicals,Renewables & biofuels,0.042868
+SE,Sweden,2024,Chemicals,Renewables & biofuels,0.005583
+SI,Slovenia,2024,Chemicals,Renewables & biofuels,0.166751
+SK,Slovakia,2024,Chemicals,Renewables & biofuels,0.0175
+AT,Austria,2024,Chemicals,Total,11.657869
+BE,Belgium,2024,Chemicals,Total,45.033291
+BG,Bulgaria,2024,Chemicals,Total,8.917459999999998
+CY,Cyprus,2024,Chemicals,Total,0.08054900000000001
+CZ,Czechia,2024,Chemicals,Total,10.998245
+DE,Germany,2024,Chemicals,Total,139.62296700000002
+DK,Denmark,2024,Chemicals,Total,3.4441010000000003
+EE,Estonia,2024,Chemicals,Total,0.3034
+EL,Greece,2024,Chemicals,Total,2.6985349999999997
+ES,Spain,2024,Chemicals,Total,40.237387999999996
+EU27_2020,EU27,2024,Chemicals,Total,528.923963
+FI,Finland,2024,Chemicals,Total,11.618291
+FR,France,2024,Chemicals,Total,64.892211
+HR,Croatia,2024,Chemicals,Total,0.7163849999999999
+HU,Hungary,2024,Chemicals,Total,13.736222
+IE,Ireland,2024,Chemicals,Total,2.579634
+IT,Italy,2024,Chemicals,Total,33.084728000000005
+LT,Lithuania,2024,Chemicals,Total,3.0192829999999997
+LU,Luxembourg,2024,Chemicals,Total,0.178227
+LV,Latvia,2024,Chemicals,Total,0.237927
+MT,Malta,2024,Chemicals,Total,0.082523
+NL,Netherlands,2024,Chemicals,Total,78.974137
+PL,Poland,2024,Chemicals,Total,28.773322
+PT,Portugal,2024,Chemicals,Total,4.359163
+RO,Romania,2024,Chemicals,Total,10.353589
+SE,Sweden,2024,Chemicals,Total,6.487743
+SI,Slovenia,2024,Chemicals,Total,1.635233
+SK,Slovakia,2024,Chemicals,Total,5.20154
+AT,Austria,2024,Chemicals,Non-renewable waste,0.591874
+BE,Belgium,2024,Chemicals,Non-renewable waste,0.027777999999999997
+BG,Bulgaria,2024,Chemicals,Non-renewable waste,0.0
+CY,Cyprus,2024,Chemicals,Non-renewable waste,0.0
+CZ,Czechia,2024,Chemicals,Non-renewable waste,0.034369
+DE,Germany,2024,Chemicals,Non-renewable waste,2.212222
+DK,Denmark,2024,Chemicals,Non-renewable waste,0.0
+EE,Estonia,2024,Chemicals,Non-renewable waste,0.0
+EL,Greece,2024,Chemicals,Non-renewable waste,0.0
+ES,Spain,2024,Chemicals,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Chemicals,Non-renewable waste,4.251706
+FI,Finland,2024,Chemicals,Non-renewable waste,0.105833
+FR,France,2024,Chemicals,Non-renewable waste,0.134628
+HR,Croatia,2024,Chemicals,Non-renewable waste,0.0
+HU,Hungary,2024,Chemicals,Non-renewable waste,0.030556
+IE,Ireland,2024,Chemicals,Non-renewable waste,0.0
+IT,Italy,2024,Chemicals,Non-renewable waste,0.808194
+LT,Lithuania,2024,Chemicals,Non-renewable waste,0.0
+LU,Luxembourg,2024,Chemicals,Non-renewable waste,0.0
+LV,Latvia,2024,Chemicals,Non-renewable waste,0.0
+MT,Malta,2024,Chemicals,Non-renewable waste,0.0
+NL,Netherlands,2024,Chemicals,Non-renewable waste,0.11750100000000001
+PL,Poland,2024,Chemicals,Non-renewable waste,0.014201
+PT,Portugal,2024,Chemicals,Non-renewable waste,0.001944
+RO,Romania,2024,Chemicals,Non-renewable waste,0.008513
+SE,Sweden,2024,Chemicals,Non-renewable waste,0.0
+SI,Slovenia,2024,Chemicals,Non-renewable waste,0.027426
+SK,Slovakia,2024,Chemicals,Non-renewable waste,0.136667
+AT,Austria,2024,Industry (total),Coal & solid fossil,2.551103
+BE,Belgium,2024,Industry (total),Coal & solid fossil,2.519865
+BG,Bulgaria,2024,Industry (total),Coal & solid fossil,2.652726
+CY,Cyprus,2024,Industry (total),Coal & solid fossil,0.147632
+CZ,Czechia,2024,Industry (total),Coal & solid fossil,5.57789
+DE,Germany,2024,Industry (total),Coal & solid fossil,26.424968
+DK,Denmark,2024,Industry (total),Coal & solid fossil,0.496063
+EE,Estonia,2024,Industry (total),Coal & solid fossil,0.0006929999999999999
+EL,Greece,2024,Industry (total),Coal & solid fossil,0.402503
+ES,Spain,2024,Industry (total),Coal & solid fossil,3.360252
+EU27_2020,EU27,2024,Industry (total),Coal & solid fossil,86.02069
+FI,Finland,2024,Industry (total),Coal & solid fossil,0.479362
+FR,France,2024,Industry (total),Coal & solid fossil,4.919519
+HR,Croatia,2024,Industry (total),Coal & solid fossil,0.7217290000000001
+HU,Hungary,2024,Industry (total),Coal & solid fossil,0.514467
+IE,Ireland,2024,Industry (total),Coal & solid fossil,0.441606
+IT,Italy,2024,Industry (total),Coal & solid fossil,2.9505239999999997
+LT,Lithuania,2024,Industry (total),Coal & solid fossil,0.75613
+LU,Luxembourg,2024,Industry (total),Coal & solid fossil,0.227929
+LV,Latvia,2024,Industry (total),Coal & solid fossil,0.071832
+MT,Malta,2024,Industry (total),Coal & solid fossil,0.0
+NL,Netherlands,2024,Industry (total),Coal & solid fossil,1.745343
+PL,Poland,2024,Industry (total),Coal & solid fossil,21.128014999999998
+PT,Portugal,2024,Industry (total),Coal & solid fossil,0.074542
+RO,Romania,2024,Industry (total),Coal & solid fossil,2.586499
+SE,Sweden,2024,Industry (total),Coal & solid fossil,2.8138069999999997
+SI,Slovenia,2024,Industry (total),Coal & solid fossil,0.184277
+SK,Slovakia,2024,Industry (total),Coal & solid fossil,2.271414
+AT,Austria,2024,Industry (total),Electricity,24.763221
+BE,Belgium,2024,Industry (total),Electricity,34.959199999999996
+BG,Bulgaria,2024,Industry (total),Electricity,9.063236000000002
+CY,Cyprus,2024,Industry (total),Electricity,0.61866
+CZ,Czechia,2024,Industry (total),Electricity,22.118423999999997
+DE,Germany,2024,Industry (total),Electricity,196.583
+DK,Denmark,2024,Industry (total),Electricity,8.646533
+EE,Estonia,2024,Industry (total),Electricity,1.7973119999999998
+EL,Greece,2024,Industry (total),Electricity,11.593675
+ES,Spain,2024,Industry (total),Electricity,68.201448
+EU27_2020,EU27,2024,Industry (total),Electricity,834.947456
+FI,Finland,2024,Industry (total),Electricity,33.528
+FR,France,2024,Industry (total),Electricity,100.032693
+HR,Croatia,2024,Industry (total),Electricity,3.4701999999999997
+HU,Hungary,2024,Industry (total),Electricity,18.676
+IE,Ireland,2024,Industry (total),Electricity,6.932918
+IT,Italy,2024,Industry (total),Electricity,106.632852
+LT,Lithuania,2024,Industry (total),Electricity,3.548
+LU,Luxembourg,2024,Industry (total),Electricity,3.21474
+LV,Latvia,2024,Industry (total),Electricity,1.781051
+MT,Malta,2024,Industry (total),Electricity,0.497035
+NL,Netherlands,2024,Industry (total),Electricity,32.287252
+PL,Poland,2024,Industry (total),Electricity,53.352316
+PT,Portugal,2024,Industry (total),Electricity,16.994151000000002
+RO,Romania,2024,Industry (total),Electricity,17.070291
+SE,Sweden,2024,Industry (total),Electricity,44.594
+SI,Slovenia,2024,Industry (total),Electricity,4.838247999999999
+SK,Slovakia,2024,Industry (total),Electricity,9.153
+AT,Austria,2024,Industry (total),Natural gas,26.416988
+BE,Belgium,2024,Industry (total),Natural gas,44.564845999999996
+BG,Bulgaria,2024,Industry (total),Natural gas,8.538777
+CY,Cyprus,2024,Industry (total),Natural gas,0.0
+CZ,Czechia,2024,Industry (total),Natural gas,20.397423999999997
+DE,Germany,2024,Industry (total),Natural gas,195.708853
+DK,Denmark,2024,Industry (total),Natural gas,7.192735
+EE,Estonia,2024,Industry (total),Natural gas,0.637375
+EL,Greece,2024,Industry (total),Natural gas,7.235605
+ES,Spain,2024,Industry (total),Natural gas,92.33677499999999
+EU27_2020,EU27,2024,Industry (total),Natural gas,795.963478
+FI,Finland,2024,Industry (total),Natural gas,6.144329
+FR,France,2024,Industry (total),Natural gas,100.15091199999999
+HR,Croatia,2024,Industry (total),Natural gas,3.701098
+HU,Hungary,2024,Industry (total),Natural gas,14.13425
+IE,Ireland,2024,Industry (total),Natural gas,10.817322
+IT,Italy,2024,Industry (total),Natural gas,111.628611
+LT,Lithuania,2024,Industry (total),Natural gas,3.002946
+LU,Luxembourg,2024,Industry (total),Natural gas,2.1667680000000002
+LV,Latvia,2024,Industry (total),Natural gas,0.984146
+MT,Malta,2024,Industry (total),Natural gas,0.0
+NL,Netherlands,2024,Industry (total),Natural gas,47.867732000000004
+PL,Poland,2024,Industry (total),Natural gas,45.354237
+PT,Portugal,2024,Industry (total),Natural gas,13.39044
+RO,Romania,2024,Industry (total),Natural gas,17.824175
+SE,Sweden,2024,Industry (total),Natural gas,2.396442
+SI,Slovenia,2024,Industry (total),Natural gas,4.632118
+SK,Slovakia,2024,Industry (total),Natural gas,8.738574
+AT,Austria,2024,Industry (total),Derived heat,2.4127899999999998
+BE,Belgium,2024,Industry (total),Derived heat,2.563
+BG,Bulgaria,2024,Industry (total),Derived heat,1.33569
+CY,Cyprus,2024,Industry (total),Derived heat,0.0
+CZ,Czechia,2024,Industry (total),Derived heat,4.821187
+DE,Germany,2024,Industry (total),Derived heat,43.816111
+DK,Denmark,2024,Industry (total),Derived heat,1.174089
+EE,Estonia,2024,Industry (total),Derived heat,0.945378
+EL,Greece,2024,Industry (total),Derived heat,0.0
+ES,Spain,2024,Industry (total),Derived heat,0.074444
+EU27_2020,EU27,2024,Industry (total),Derived heat,135.00187599999998
+FI,Finland,2024,Industry (total),Derived heat,13.721388999999999
+FR,France,2024,Industry (total),Derived heat,18.169231
+HR,Croatia,2024,Industry (total),Derived heat,0.654944
+HU,Hungary,2024,Industry (total),Derived heat,3.7927779999999998
+IE,Ireland,2024,Industry (total),Derived heat,0.0
+IT,Italy,2024,Industry (total),Derived heat,6.507864
+LT,Lithuania,2024,Industry (total),Derived heat,1.461944
+LU,Luxembourg,2024,Industry (total),Derived heat,0.022091
+LV,Latvia,2024,Industry (total),Derived heat,0.7694070000000001
+MT,Malta,2024,Industry (total),Derived heat,0.0
+NL,Netherlands,2024,Industry (total),Derived heat,14.053937
+PL,Poland,2024,Industry (total),Derived heat,8.247137
+PT,Portugal,2024,Industry (total),Derived heat,0.781131
+RO,Romania,2024,Industry (total),Derived heat,1.673193
+SE,Sweden,2024,Industry (total),Derived heat,7.1329210000000005
+SI,Slovenia,2024,Industry (total),Derived heat,0.453998
+SK,Slovakia,2024,Industry (total),Derived heat,0.417222
+AT,Austria,2024,Industry (total),Oil products,4.300472
+BE,Belgium,2024,Industry (total),Oil products,17.989253
+BG,Bulgaria,2024,Industry (total),Oil products,4.192904
+CY,Cyprus,2024,Industry (total),Oil products,1.035833
+CZ,Czechia,2024,Industry (total),Oil products,2.5997280000000003
+DE,Germany,2024,Industry (total),Oil products,27.165122
+DK,Denmark,2024,Industry (total),Oil products,4.753797
+EE,Estonia,2024,Industry (total),Oil products,0.643634
+EL,Greece,2024,Industry (total),Oil products,8.127974
+ES,Spain,2024,Industry (total),Oil products,23.320629
+EU27_2020,EU27,2024,Industry (total),Oil products,262.007539
+FI,Finland,2024,Industry (total),Oil products,11.171982
+FR,France,2024,Industry (total),Oil products,29.804002
+HR,Croatia,2024,Industry (total),Oil products,3.400945
+HU,Hungary,2024,Industry (total),Oil products,6.590324
+IE,Ireland,2024,Industry (total),Oil products,4.088374
+IT,Italy,2024,Industry (total),Oil products,26.144889
+LT,Lithuania,2024,Industry (total),Oil products,0.5678719999999999
+LU,Luxembourg,2024,Industry (total),Oil products,0.20264
+LV,Latvia,2024,Industry (total),Oil products,0.7961860000000001
+MT,Malta,2024,Industry (total),Oil products,0.15749000000000002
+NL,Netherlands,2024,Industry (total),Oil products,40.424373
+PL,Poland,2024,Industry (total),Oil products,9.496232
+PT,Portugal,2024,Industry (total),Oil products,5.816623
+RO,Romania,2024,Industry (total),Oil products,13.312921000000001
+SE,Sweden,2024,Industry (total),Oil products,11.18248
+SI,Slovenia,2024,Industry (total),Oil products,1.110385
+SK,Slovakia,2024,Industry (total),Oil products,3.610475
+AT,Austria,2024,Industry (total),Renewables & biofuels,15.60866
+BE,Belgium,2024,Industry (total),Renewables & biofuels,8.162759
+BG,Bulgaria,2024,Industry (total),Renewables & biofuels,3.5663400000000003
+CY,Cyprus,2024,Industry (total),Renewables & biofuels,0.416558
+CZ,Czechia,2024,Industry (total),Renewables & biofuels,6.545317
+DE,Germany,2024,Industry (total),Renewables & biofuels,32.952421
+DK,Denmark,2024,Industry (total),Renewables & biofuels,2.048775
+EE,Estonia,2024,Industry (total),Renewables & biofuels,1.710788
+EL,Greece,2024,Industry (total),Renewables & biofuels,1.720192
+ES,Spain,2024,Industry (total),Renewables & biofuels,30.634703000000002
+EU27_2020,EU27,2024,Industry (total),Renewables & biofuels,291.249593
+FI,Finland,2024,Industry (total),Renewables & biofuels,41.934245000000004
+FR,France,2024,Industry (total),Renewables & biofuels,22.961470000000002
+HR,Croatia,2024,Industry (total),Renewables & biofuels,0.534121
+HU,Hungary,2024,Industry (total),Renewables & biofuels,3.668333
+IE,Ireland,2024,Industry (total),Renewables & biofuels,2.160997
+IT,Italy,2024,Industry (total),Renewables & biofuels,7.625195
+LT,Lithuania,2024,Industry (total),Renewables & biofuels,1.781944
+LU,Luxembourg,2024,Industry (total),Renewables & biofuels,0.2534
+LV,Latvia,2024,Industry (total),Renewables & biofuels,5.776036
+MT,Malta,2024,Industry (total),Renewables & biofuels,0.0
+NL,Netherlands,2024,Industry (total),Renewables & biofuels,2.248499
+PL,Poland,2024,Industry (total),Renewables & biofuels,18.866798
+PT,Portugal,2024,Industry (total),Renewables & biofuels,13.881836999999999
+RO,Romania,2024,Industry (total),Renewables & biofuels,1.8866189999999998
+SE,Sweden,2024,Industry (total),Renewables & biofuels,59.943146999999996
+SI,Slovenia,2024,Industry (total),Renewables & biofuels,0.8303959999999999
+SK,Slovakia,2024,Industry (total),Renewables & biofuels,3.530043
+AT,Austria,2024,Industry (total),Total,79.960503
+BE,Belgium,2024,Industry (total),Total,114.517289
+BG,Bulgaria,2024,Industry (total),Total,30.177692999999998
+CY,Cyprus,2024,Industry (total),Total,2.8706799999999997
+CZ,Czechia,2024,Industry (total),Total,65.96385099999999
+DE,Germany,2024,Industry (total),Total,562.5243360000001
+DK,Denmark,2024,Industry (total),Total,24.818203
+EE,Estonia,2024,Industry (total),Total,5.74551
+EL,Greece,2024,Industry (total),Total,29.079949
+ES,Spain,2024,Industry (total),Total,222.05304999999998
+EU27_2020,EU27,2024,Industry (total),Total,2506.280372
+FI,Finland,2024,Industry (total),Total,109.20774499999999
+FR,France,2024,Industry (total),Total,279.907528
+HR,Croatia,2024,Industry (total),Total,13.457899
+HU,Hungary,2024,Industry (total),Total,48.34837400000001
+IE,Ireland,2024,Industry (total),Total,25.283673999999998
+IT,Italy,2024,Industry (total),Total,266.332874
+LT,Lithuania,2024,Industry (total),Total,11.394948000000001
+LU,Luxembourg,2024,Industry (total),Total,6.193754
+LV,Latvia,2024,Industry (total),Total,10.702306
+MT,Malta,2024,Industry (total),Total,0.654525
+NL,Netherlands,2024,Industry (total),Total,142.231506
+PL,Poland,2024,Industry (total),Total,169.040585
+PT,Portugal,2024,Industry (total),Total,52.015391
+RO,Romania,2024,Industry (total),Total,58.640593
+SE,Sweden,2024,Industry (total),Total,129.140084
+SI,Slovenia,2024,Industry (total),Total,12.58085
+SK,Slovakia,2024,Industry (total),Total,33.436672
+AT,Austria,2024,Industry (total),Non-renewable waste,2.787302
+BE,Belgium,2024,Industry (total),Non-renewable waste,1.4281389999999998
+BG,Bulgaria,2024,Industry (total),Non-renewable waste,0.8280190000000001
+CY,Cyprus,2024,Industry (total),Non-renewable waste,0.6519969999999999
+CZ,Czechia,2024,Industry (total),Non-renewable waste,2.533928
+DE,Germany,2024,Industry (total),Non-renewable waste,12.992222
+DK,Denmark,2024,Industry (total),Non-renewable waste,0.506211
+EE,Estonia,2024,Industry (total),Non-renewable waste,0.0
+EL,Greece,2024,Industry (total),Non-renewable waste,0.0
+ES,Spain,2024,Industry (total),Non-renewable waste,3.365
+EU27_2020,EU27,2024,Industry (total),Non-renewable waste,52.61324
+FI,Finland,2024,Industry (total),Non-renewable waste,0.368056
+FR,France,2024,Industry (total),Non-renewable waste,3.869702
+HR,Croatia,2024,Industry (total),Non-renewable waste,0.974861
+HU,Hungary,2024,Industry (total),Non-renewable waste,0.972222
+IE,Ireland,2024,Industry (total),Non-renewable waste,0.842457
+IT,Italy,2024,Industry (total),Non-renewable waste,3.626539
+LT,Lithuania,2024,Industry (total),Non-renewable waste,0.276111
+LU,Luxembourg,2024,Industry (total),Non-renewable waste,0.106186
+LV,Latvia,2024,Industry (total),Non-renewable waste,0.506137
+MT,Malta,2024,Industry (total),Non-renewable waste,0.0
+NL,Netherlands,2024,Industry (total),Non-renewable waste,0.125574
+PL,Poland,2024,Industry (total),Non-renewable waste,8.571746
+PT,Portugal,2024,Industry (total),Non-renewable waste,1.0766669999999998
+RO,Romania,2024,Industry (total),Non-renewable waste,3.8089229999999996
+SE,Sweden,2024,Industry (total),Non-renewable waste,0.113535
+SI,Slovenia,2024,Industry (total),Non-renewable waste,0.531428
+SK,Slovakia,2024,Industry (total),Non-renewable waste,1.750278
+AT,Austria,2024,"Food, beverages & tobacco",Coal & solid fossil,0.07206900000000001
+BE,Belgium,2024,"Food, beverages & tobacco",Coal & solid fossil,0.060202
+BG,Bulgaria,2024,"Food, beverages & tobacco",Coal & solid fossil,0.009026999999999999
+CY,Cyprus,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+CZ,Czechia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.462853
+DE,Germany,2024,"Food, beverages & tobacco",Coal & solid fossil,1.491049
+DK,Denmark,2024,"Food, beverages & tobacco",Coal & solid fossil,0.11980500000000001
+EE,Estonia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0006929999999999999
+EL,Greece,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+ES,Spain,2024,"Food, beverages & tobacco",Coal & solid fossil,0.331096
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Coal & solid fossil,8.941153
+FI,Finland,2024,"Food, beverages & tobacco",Coal & solid fossil,0.008138999999999999
+FR,France,2024,"Food, beverages & tobacco",Coal & solid fossil,0.573443
+HR,Croatia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.020354
+HU,Hungary,2024,"Food, beverages & tobacco",Coal & solid fossil,0.02435
+IE,Ireland,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+IT,Italy,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+LT,Lithuania,2024,"Food, beverages & tobacco",Coal & solid fossil,0.023254
+LU,Luxembourg,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+LV,Latvia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0036320000000000002
+MT,Malta,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+NL,Netherlands,2024,"Food, beverages & tobacco",Coal & solid fossil,0.084688
+PL,Poland,2024,"Food, beverages & tobacco",Coal & solid fossil,5.630683
+PT,Portugal,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+RO,Romania,2024,"Food, beverages & tobacco",Coal & solid fossil,0.010093
+SE,Sweden,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+SI,Slovenia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.0
+SK,Slovakia,2024,"Food, beverages & tobacco",Coal & solid fossil,0.015723
+AT,Austria,2024,"Food, beverages & tobacco",Electricity,2.180564
+BE,Belgium,2024,"Food, beverages & tobacco",Electricity,6.0085
+BG,Bulgaria,2024,"Food, beverages & tobacco",Electricity,1.225801
+CY,Cyprus,2024,"Food, beverages & tobacco",Electricity,0.230353
+CZ,Czechia,2024,"Food, beverages & tobacco",Electricity,1.919754
+DE,Germany,2024,"Food, beverages & tobacco",Electricity,17.953
+DK,Denmark,2024,"Food, beverages & tobacco",Electricity,2.525026
+EE,Estonia,2024,"Food, beverages & tobacco",Electricity,0.307332
+EL,Greece,2024,"Food, beverages & tobacco",Electricity,2.095703
+ES,Spain,2024,"Food, beverages & tobacco",Electricity,11.620064000000001
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Electricity,113.48641599999999
+FI,Finland,2024,"Food, beverages & tobacco",Electricity,2.228
+FR,France,2024,"Food, beverages & tobacco",Electricity,22.155030999999997
+HR,Croatia,2024,"Food, beverages & tobacco",Electricity,0.6608999999999999
+HU,Hungary,2024,"Food, beverages & tobacco",Electricity,2.75
+IE,Ireland,2024,"Food, beverages & tobacco",Electricity,1.188198
+IT,Italy,2024,"Food, beverages & tobacco",Electricity,14.390924
+LT,Lithuania,2024,"Food, beverages & tobacco",Electricity,0.8145
+LU,Luxembourg,2024,"Food, beverages & tobacco",Electricity,0.169072
+LV,Latvia,2024,"Food, beverages & tobacco",Electricity,0.279395
+MT,Malta,2024,"Food, beverages & tobacco",Electricity,0.080733
+NL,Netherlands,2024,"Food, beverages & tobacco",Electricity,6.851439
+PL,Poland,2024,"Food, beverages & tobacco",Electricity,8.230467
+PT,Portugal,2024,"Food, beverages & tobacco",Electricity,2.2165019999999998
+RO,Romania,2024,"Food, beverages & tobacco",Electricity,1.984067
+SE,Sweden,2024,"Food, beverages & tobacco",Electricity,2.404
+SI,Slovenia,2024,"Food, beverages & tobacco",Electricity,0.303091
+SK,Slovakia,2024,"Food, beverages & tobacco",Electricity,0.714
+AT,Austria,2024,"Food, beverages & tobacco",Natural gas,3.805311
+BE,Belgium,2024,"Food, beverages & tobacco",Natural gas,11.164444999999999
+BG,Bulgaria,2024,"Food, beverages & tobacco",Natural gas,1.275056
+CY,Cyprus,2024,"Food, beverages & tobacco",Natural gas,0.0
+CZ,Czechia,2024,"Food, beverages & tobacco",Natural gas,2.626254
+DE,Germany,2024,"Food, beverages & tobacco",Natural gas,31.583391
+DK,Denmark,2024,"Food, beverages & tobacco",Natural gas,3.0386100000000003
+EE,Estonia,2024,"Food, beverages & tobacco",Natural gas,0.188742
+EL,Greece,2024,"Food, beverages & tobacco",Natural gas,0.877111
+ES,Spain,2024,"Food, beverages & tobacco",Natural gas,12.077774999999999
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Natural gas,147.999141
+FI,Finland,2024,"Food, beverages & tobacco",Natural gas,0.287056
+FR,France,2024,"Food, beverages & tobacco",Natural gas,24.137182
+HR,Croatia,2024,"Food, beverages & tobacco",Natural gas,1.020382
+HU,Hungary,2024,"Food, beverages & tobacco",Natural gas,3.6715
+IE,Ireland,2024,"Food, beverages & tobacco",Natural gas,3.5881860000000003
+IT,Italy,2024,"Food, beverages & tobacco",Natural gas,14.680821
+LT,Lithuania,2024,"Food, beverages & tobacco",Natural gas,1.136706
+LU,Luxembourg,2024,"Food, beverages & tobacco",Natural gas,0.052311
+LV,Latvia,2024,"Food, beverages & tobacco",Natural gas,0.32359899999999997
+MT,Malta,2024,"Food, beverages & tobacco",Natural gas,0.0
+NL,Netherlands,2024,"Food, beverages & tobacco",Natural gas,14.107787
+PL,Poland,2024,"Food, beverages & tobacco",Natural gas,10.763548
+PT,Portugal,2024,"Food, beverages & tobacco",Natural gas,2.1378429999999997
+RO,Romania,2024,"Food, beverages & tobacco",Natural gas,3.300661
+SE,Sweden,2024,"Food, beverages & tobacco",Natural gas,0.627986
+SI,Slovenia,2024,"Food, beverages & tobacco",Natural gas,0.342118
+SK,Slovakia,2024,"Food, beverages & tobacco",Natural gas,1.18476
+AT,Austria,2024,"Food, beverages & tobacco",Derived heat,0.210342
+BE,Belgium,2024,"Food, beverages & tobacco",Derived heat,0.198389
+BG,Bulgaria,2024,"Food, beverages & tobacco",Derived heat,0.132976
+CY,Cyprus,2024,"Food, beverages & tobacco",Derived heat,0.0
+CZ,Czechia,2024,"Food, beverages & tobacco",Derived heat,0.863176
+DE,Germany,2024,"Food, beverages & tobacco",Derived heat,3.086667
+DK,Denmark,2024,"Food, beverages & tobacco",Derived heat,0.130757
+EE,Estonia,2024,"Food, beverages & tobacco",Derived heat,0.08033799999999999
+EL,Greece,2024,"Food, beverages & tobacco",Derived heat,0.0
+ES,Spain,2024,"Food, beverages & tobacco",Derived heat,0.074444
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Derived heat,13.282056
+FI,Finland,2024,"Food, beverages & tobacco",Derived heat,1.81
+FR,France,2024,"Food, beverages & tobacco",Derived heat,2.5557939999999997
+HR,Croatia,2024,"Food, beverages & tobacco",Derived heat,0.05275
+HU,Hungary,2024,"Food, beverages & tobacco",Derived heat,0.348611
+IE,Ireland,2024,"Food, beverages & tobacco",Derived heat,0.0
+IT,Italy,2024,"Food, beverages & tobacco",Derived heat,1.269314
+LT,Lithuania,2024,"Food, beverages & tobacco",Derived heat,0.087222
+LU,Luxembourg,2024,"Food, beverages & tobacco",Derived heat,0.0
+LV,Latvia,2024,"Food, beverages & tobacco",Derived heat,0.053003999999999996
+MT,Malta,2024,"Food, beverages & tobacco",Derived heat,0.0
+NL,Netherlands,2024,"Food, beverages & tobacco",Derived heat,0.439211
+PL,Poland,2024,"Food, beverages & tobacco",Derived heat,0.6296219999999999
+PT,Portugal,2024,"Food, beverages & tobacco",Derived heat,0.184622
+RO,Romania,2024,"Food, beverages & tobacco",Derived heat,0.121416
+SE,Sweden,2024,"Food, beverages & tobacco",Derived heat,0.893015
+SI,Slovenia,2024,"Food, beverages & tobacco",Derived heat,0.032053
+SK,Slovakia,2024,"Food, beverages & tobacco",Derived heat,0.028332999999999997
+AT,Austria,2024,"Food, beverages & tobacco",Oil products,0.208286
+BE,Belgium,2024,"Food, beverages & tobacco",Oil products,0.3132
+BG,Bulgaria,2024,"Food, beverages & tobacco",Oil products,0.103242
+CY,Cyprus,2024,"Food, beverages & tobacco",Oil products,0.199402
+CZ,Czechia,2024,"Food, beverages & tobacco",Oil products,0.17750899999999997
+DE,Germany,2024,"Food, beverages & tobacco",Oil products,1.751767
+DK,Denmark,2024,"Food, beverages & tobacco",Oil products,0.7220570000000001
+EE,Estonia,2024,"Food, beverages & tobacco",Oil products,0.16755699999999998
+EL,Greece,2024,"Food, beverages & tobacco",Oil products,1.853374
+ES,Spain,2024,"Food, beverages & tobacco",Oil products,2.502404
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Oil products,17.244776
+FI,Finland,2024,"Food, beverages & tobacco",Oil products,0.45268200000000003
+FR,France,2024,"Food, beverages & tobacco",Oil products,3.582089
+HR,Croatia,2024,"Food, beverages & tobacco",Oil products,0.234234
+HU,Hungary,2024,"Food, beverages & tobacco",Oil products,0.25075800000000004
+IE,Ireland,2024,"Food, beverages & tobacco",Oil products,0.9714700000000001
+IT,Italy,2024,"Food, beverages & tobacco",Oil products,1.186818
+LT,Lithuania,2024,"Food, beverages & tobacco",Oil products,0.136928
+LU,Luxembourg,2024,"Food, beverages & tobacco",Oil products,0.049554
+LV,Latvia,2024,"Food, beverages & tobacco",Oil products,0.109577
+MT,Malta,2024,"Food, beverages & tobacco",Oil products,0.034426000000000005
+NL,Netherlands,2024,"Food, beverages & tobacco",Oil products,0.011493999999999999
+PL,Poland,2024,"Food, beverages & tobacco",Oil products,0.9875929999999999
+PT,Portugal,2024,"Food, beverages & tobacco",Oil products,0.47788600000000003
+RO,Romania,2024,"Food, beverages & tobacco",Oil products,0.337146
+SE,Sweden,2024,"Food, beverages & tobacco",Oil products,0.29347500000000004
+SI,Slovenia,2024,"Food, beverages & tobacco",Oil products,0.0937
+SK,Slovakia,2024,"Food, beverages & tobacco",Oil products,0.036148000000000007
+AT,Austria,2024,"Food, beverages & tobacco",Renewables & biofuels,0.18817799999999998
+BE,Belgium,2024,"Food, beverages & tobacco",Renewables & biofuels,1.167642
+BG,Bulgaria,2024,"Food, beverages & tobacco",Renewables & biofuels,0.603202
+CY,Cyprus,2024,"Food, beverages & tobacco",Renewables & biofuels,0.059087
+CZ,Czechia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.035986
+DE,Germany,2024,"Food, beverages & tobacco",Renewables & biofuels,1.496667
+DK,Denmark,2024,"Food, beverages & tobacco",Renewables & biofuels,0.30319
+EE,Estonia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.048725000000000004
+EL,Greece,2024,"Food, beverages & tobacco",Renewables & biofuels,1.2596969999999998
+ES,Spain,2024,"Food, beverages & tobacco",Renewables & biofuels,7.8048969999999995
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Renewables & biofuels,19.151613
+FI,Finland,2024,"Food, beverages & tobacco",Renewables & biofuels,0.164774
+FR,France,2024,"Food, beverages & tobacco",Renewables & biofuels,2.338635
+HR,Croatia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.057972
+HU,Hungary,2024,"Food, beverages & tobacco",Renewables & biofuels,1.090278
+IE,Ireland,2024,"Food, beverages & tobacco",Renewables & biofuels,0.15282900000000002
+IT,Italy,2024,"Food, beverages & tobacco",Renewables & biofuels,0.491688
+LT,Lithuania,2024,"Food, beverages & tobacco",Renewables & biofuels,0.20111099999999998
+LU,Luxembourg,2024,"Food, beverages & tobacco",Renewables & biofuels,0.0
+LV,Latvia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.06568600000000001
+MT,Malta,2024,"Food, beverages & tobacco",Renewables & biofuels,0.0
+NL,Netherlands,2024,"Food, beverages & tobacco",Renewables & biofuels,0.327791
+PL,Poland,2024,"Food, beverages & tobacco",Renewables & biofuels,0.467842
+PT,Portugal,2024,"Food, beverages & tobacco",Renewables & biofuels,0.299725
+RO,Romania,2024,"Food, beverages & tobacco",Renewables & biofuels,0.387086
+SE,Sweden,2024,"Food, beverages & tobacco",Renewables & biofuels,0.031856999999999996
+SI,Slovenia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.032068
+SK,Slovakia,2024,"Food, beverages & tobacco",Renewables & biofuels,0.075
+AT,Austria,2024,"Food, beverages & tobacco",Total,6.664947
+BE,Belgium,2024,"Food, beverages & tobacco",Total,18.912377
+BG,Bulgaria,2024,"Food, beverages & tobacco",Total,3.349304
+CY,Cyprus,2024,"Food, beverages & tobacco",Total,0.488842
+CZ,Czechia,2024,"Food, beverages & tobacco",Total,6.085532
+DE,Germany,2024,"Food, beverages & tobacco",Total,57.39754
+DK,Denmark,2024,"Food, beverages & tobacco",Total,6.852632
+EE,Estonia,2024,"Food, beverages & tobacco",Total,0.793387
+EL,Greece,2024,"Food, beverages & tobacco",Total,6.085886
+ES,Spain,2024,"Food, beverages & tobacco",Total,34.41068
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Total,320.28719
+FI,Finland,2024,"Food, beverages & tobacco",Total,4.9506499999999996
+FR,France,2024,"Food, beverages & tobacco",Total,55.342178999999994
+HR,Croatia,2024,"Food, beverages & tobacco",Total,2.046592
+HU,Hungary,2024,"Food, beverages & tobacco",Total,8.135497
+IE,Ireland,2024,"Food, beverages & tobacco",Total,5.900683
+IT,Italy,2024,"Food, beverages & tobacco",Total,32.019563999999995
+LT,Lithuania,2024,"Food, beverages & tobacco",Total,2.399721
+LU,Luxembourg,2024,"Food, beverages & tobacco",Total,0.27093599999999995
+LV,Latvia,2024,"Food, beverages & tobacco",Total,0.834894
+MT,Malta,2024,"Food, beverages & tobacco",Total,0.11515900000000001
+NL,Netherlands,2024,"Food, beverages & tobacco",Total,21.82241
+PL,Poland,2024,"Food, beverages & tobacco",Total,26.709766
+PT,Portugal,2024,"Food, beverages & tobacco",Total,5.3165770000000006
+RO,Romania,2024,"Food, beverages & tobacco",Total,6.274108
+SE,Sweden,2024,"Food, beverages & tobacco",Total,4.250332
+SI,Slovenia,2024,"Food, beverages & tobacco",Total,0.80303
+SK,Slovakia,2024,"Food, beverages & tobacco",Total,2.0539650000000003
+AT,Austria,2024,"Food, beverages & tobacco",Non-renewable waste,0.00019800000000000002
+BE,Belgium,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+BG,Bulgaria,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+CY,Cyprus,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+CZ,Czechia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+DE,Germany,2024,"Food, beverages & tobacco",Non-renewable waste,0.035
+DK,Denmark,2024,"Food, beverages & tobacco",Non-renewable waste,0.013186999999999999
+EE,Estonia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+EL,Greece,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+ES,Spain,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+EU27_2020,EU27,2024,"Food, beverages & tobacco",Non-renewable waste,0.18203999999999998
+FI,Finland,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+FR,France,2024,"Food, beverages & tobacco",Non-renewable waste,5e-06
+HR,Croatia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+HU,Hungary,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+IE,Ireland,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+IT,Italy,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+LT,Lithuania,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+LU,Luxembourg,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+LV,Latvia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+MT,Malta,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+NL,Netherlands,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+PL,Poland,2024,"Food, beverages & tobacco",Non-renewable waste,1.1e-05
+PT,Portugal,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+RO,Romania,2024,"Food, beverages & tobacco",Non-renewable waste,0.133639
+SE,Sweden,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+SI,Slovenia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+SK,Slovakia,2024,"Food, beverages & tobacco",Non-renewable waste,0.0
+AT,Austria,2024,Iron & steel,Coal & solid fossil,1.8507280000000002
+BE,Belgium,2024,Iron & steel,Coal & solid fossil,0.100924
+BG,Bulgaria,2024,Iron & steel,Coal & solid fossil,0.0
+CY,Cyprus,2024,Iron & steel,Coal & solid fossil,0.0
+CZ,Czechia,2024,Iron & steel,Coal & solid fossil,1.1064770000000002
+DE,Germany,2024,Iron & steel,Coal & solid fossil,6.561472
+DK,Denmark,2024,Iron & steel,Coal & solid fossil,0.0
+EE,Estonia,2024,Iron & steel,Coal & solid fossil,0.0
+EL,Greece,2024,Iron & steel,Coal & solid fossil,0.0
+ES,Spain,2024,Iron & steel,Coal & solid fossil,1.998096
+EU27_2020,EU27,2024,Iron & steel,Coal & solid fossil,20.875190999999997
+FI,Finland,2024,Iron & steel,Coal & solid fossil,0.284861
+FR,France,2024,Iron & steel,Coal & solid fossil,0.23269900000000002
+HR,Croatia,2024,Iron & steel,Coal & solid fossil,0.027682
+HU,Hungary,2024,Iron & steel,Coal & solid fossil,0.02895
+IE,Ireland,2024,Iron & steel,Coal & solid fossil,0.0
+IT,Italy,2024,Iron & steel,Coal & solid fossil,2.5435749999999997
+LT,Lithuania,2024,Iron & steel,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Iron & steel,Coal & solid fossil,0.037692
+LV,Latvia,2024,Iron & steel,Coal & solid fossil,0.0
+MT,Malta,2024,Iron & steel,Coal & solid fossil,0.0
+NL,Netherlands,2024,Iron & steel,Coal & solid fossil,1.4255609999999999
+PL,Poland,2024,Iron & steel,Coal & solid fossil,0.8187279999999999
+PT,Portugal,2024,Iron & steel,Coal & solid fossil,0.044956
+RO,Romania,2024,Iron & steel,Coal & solid fossil,1.461514
+SE,Sweden,2024,Iron & steel,Coal & solid fossil,0.6841799999999999
+SI,Slovenia,2024,Iron & steel,Coal & solid fossil,0.035459000000000004
+SK,Slovakia,2024,Iron & steel,Coal & solid fossil,1.631637
+AT,Austria,2024,Iron & steel,Electricity,2.3670340000000003
+BE,Belgium,2024,Iron & steel,Electricity,4.0673
+BG,Bulgaria,2024,Iron & steel,Electricity,0.568002
+CY,Cyprus,2024,Iron & steel,Electricity,0.0020009999999999997
+CZ,Czechia,2024,Iron & steel,Electricity,0.976418
+DE,Germany,2024,Iron & steel,Electricity,22.107
+DK,Denmark,2024,Iron & steel,Electricity,0.40679000000000004
+EE,Estonia,2024,Iron & steel,Electricity,0.002733
+EL,Greece,2024,Iron & steel,Electricity,1.054072
+ES,Spain,2024,Iron & steel,Electricity,10.144168
+EU27_2020,EU27,2024,Iron & steel,Electricity,88.38049099999999
+FI,Finland,2024,Iron & steel,Electricity,4.379
+FR,France,2024,Iron & steel,Electricity,8.983963
+HR,Croatia,2024,Iron & steel,Electricity,0.16119999999999998
+HU,Hungary,2024,Iron & steel,Electricity,0.418
+IE,Ireland,2024,Iron & steel,Electricity,0.0
+IT,Italy,2024,Iron & steel,Electricity,17.724009
+LT,Lithuania,2024,Iron & steel,Electricity,0.0201
+LU,Luxembourg,2024,Iron & steel,Electricity,1.583462
+LV,Latvia,2024,Iron & steel,Electricity,0.013271000000000002
+MT,Malta,2024,Iron & steel,Electricity,9.1e-05
+NL,Netherlands,2024,Iron & steel,Electricity,2.084581
+PL,Poland,2024,Iron & steel,Electricity,5.021675
+PT,Portugal,2024,Iron & steel,Electricity,1.4861659999999999
+RO,Romania,2024,Iron & steel,Electricity,2.3594340000000003
+SE,Sweden,2024,Iron & steel,Electricity,0.0
+SI,Slovenia,2024,Iron & steel,Electricity,0.699021
+SK,Slovakia,2024,Iron & steel,Electricity,1.751
+AT,Austria,2024,Iron & steel,Natural gas,4.516634
+BE,Belgium,2024,Iron & steel,Natural gas,4.353916
+BG,Bulgaria,2024,Iron & steel,Natural gas,0.535244
+CY,Cyprus,2024,Iron & steel,Natural gas,0.0
+CZ,Czechia,2024,Iron & steel,Natural gas,1.626077
+DE,Germany,2024,Iron & steel,Natural gas,18.688511
+DK,Denmark,2024,Iron & steel,Natural gas,0.655014
+EE,Estonia,2024,Iron & steel,Natural gas,0.002608
+EL,Greece,2024,Iron & steel,Natural gas,0.343746
+ES,Spain,2024,Iron & steel,Natural gas,7.39875
+EU27_2020,EU27,2024,Iron & steel,Natural gas,76.40884600000001
+FI,Finland,2024,Iron & steel,Natural gas,1.6612149999999999
+FR,France,2024,Iron & steel,Natural gas,7.192958
+HR,Croatia,2024,Iron & steel,Natural gas,0.043751
+HU,Hungary,2024,Iron & steel,Natural gas,0.24325
+IE,Ireland,2024,Iron & steel,Natural gas,0.0
+IT,Italy,2024,Iron & steel,Natural gas,14.918893
+LT,Lithuania,2024,Iron & steel,Natural gas,0.0
+LU,Luxembourg,2024,Iron & steel,Natural gas,1.4085969999999999
+LV,Latvia,2024,Iron & steel,Natural gas,0.0010509999999999999
+MT,Malta,2024,Iron & steel,Natural gas,0.0
+NL,Netherlands,2024,Iron & steel,Natural gas,2.348991
+PL,Poland,2024,Iron & steel,Natural gas,5.535963
+PT,Portugal,2024,Iron & steel,Natural gas,0.6277569999999999
+RO,Romania,2024,Iron & steel,Natural gas,1.565118
+SE,Sweden,2024,Iron & steel,Natural gas,0.484692
+SI,Slovenia,2024,Iron & steel,Natural gas,0.727097
+SK,Slovakia,2024,Iron & steel,Natural gas,1.529013
+AT,Austria,2024,Iron & steel,Derived heat,0.110107
+BE,Belgium,2024,Iron & steel,Derived heat,0.0
+BG,Bulgaria,2024,Iron & steel,Derived heat,0.0
+CY,Cyprus,2024,Iron & steel,Derived heat,0.0
+CZ,Czechia,2024,Iron & steel,Derived heat,0.217941
+DE,Germany,2024,Iron & steel,Derived heat,0.6019439999999999
+DK,Denmark,2024,Iron & steel,Derived heat,0.012702
+EE,Estonia,2024,Iron & steel,Derived heat,0.0014299999999999998
+EL,Greece,2024,Iron & steel,Derived heat,0.0
+ES,Spain,2024,Iron & steel,Derived heat,0.0
+EU27_2020,EU27,2024,Iron & steel,Derived heat,3.9296759999999997
+FI,Finland,2024,Iron & steel,Derived heat,0.978056
+FR,France,2024,Iron & steel,Derived heat,0.06326899999999999
+HR,Croatia,2024,Iron & steel,Derived heat,0.0
+HU,Hungary,2024,Iron & steel,Derived heat,0.094722
+IE,Ireland,2024,Iron & steel,Derived heat,0.0
+IT,Italy,2024,Iron & steel,Derived heat,1.021371
+LT,Lithuania,2024,Iron & steel,Derived heat,0.0
+LU,Luxembourg,2024,Iron & steel,Derived heat,0.000772
+LV,Latvia,2024,Iron & steel,Derived heat,0.0006490000000000001
+MT,Malta,2024,Iron & steel,Derived heat,0.0
+NL,Netherlands,2024,Iron & steel,Derived heat,0.014881
+PL,Poland,2024,Iron & steel,Derived heat,0.563798
+PT,Portugal,2024,Iron & steel,Derived heat,0.0
+RO,Romania,2024,Iron & steel,Derived heat,0.006698000000000001
+SE,Sweden,2024,Iron & steel,Derived heat,0.22667400000000001
+SI,Slovenia,2024,Iron & steel,Derived heat,0.008829
+SK,Slovakia,2024,Iron & steel,Derived heat,0.0058330000000000005
+AT,Austria,2024,Iron & steel,Oil products,0.114783
+BE,Belgium,2024,Iron & steel,Oil products,0.115283
+BG,Bulgaria,2024,Iron & steel,Oil products,0.003762
+CY,Cyprus,2024,Iron & steel,Oil products,7.9e-05
+CZ,Czechia,2024,Iron & steel,Oil products,0.0
+DE,Germany,2024,Iron & steel,Oil products,0.26446499999999995
+DK,Denmark,2024,Iron & steel,Oil products,0.019420000000000003
+EE,Estonia,2024,Iron & steel,Oil products,0.0
+EL,Greece,2024,Iron & steel,Oil products,0.126868
+ES,Spain,2024,Iron & steel,Oil products,0.30032400000000004
+EU27_2020,EU27,2024,Iron & steel,Oil products,4.986497
+FI,Finland,2024,Iron & steel,Oil products,0.075655
+FR,France,2024,Iron & steel,Oil products,0.299618
+HR,Croatia,2024,Iron & steel,Oil products,0.002489
+HU,Hungary,2024,Iron & steel,Oil products,0.011917
+IE,Ireland,2024,Iron & steel,Oil products,0.0
+IT,Italy,2024,Iron & steel,Oil products,1.204969
+LT,Lithuania,2024,Iron & steel,Oil products,0.0
+LU,Luxembourg,2024,Iron & steel,Oil products,0.007634999999999999
+LV,Latvia,2024,Iron & steel,Oil products,5.9e-05
+MT,Malta,2024,Iron & steel,Oil products,0.000243
+NL,Netherlands,2024,Iron & steel,Oil products,0.032291
+PL,Poland,2024,Iron & steel,Oil products,0.054255000000000005
+PT,Portugal,2024,Iron & steel,Oil products,0.015432
+RO,Romania,2024,Iron & steel,Oil products,0.00028399999999999996
+SE,Sweden,2024,Iron & steel,Oil products,2.319766
+SI,Slovenia,2024,Iron & steel,Oil products,0.0169
+SK,Slovakia,2024,Iron & steel,Oil products,0.0
+AT,Austria,2024,Iron & steel,Renewables & biofuels,0.005029
+BE,Belgium,2024,Iron & steel,Renewables & biofuels,0.0
+BG,Bulgaria,2024,Iron & steel,Renewables & biofuels,3.8e-05
+CY,Cyprus,2024,Iron & steel,Renewables & biofuels,0.000323
+CZ,Czechia,2024,Iron & steel,Renewables & biofuels,0.0006860000000000001
+DE,Germany,2024,Iron & steel,Renewables & biofuels,0.0005560000000000001
+DK,Denmark,2024,Iron & steel,Renewables & biofuels,0.0
+EE,Estonia,2024,Iron & steel,Renewables & biofuels,0.00047
+EL,Greece,2024,Iron & steel,Renewables & biofuels,0.0
+ES,Spain,2024,Iron & steel,Renewables & biofuels,5.9999999999999995e-05
+EU27_2020,EU27,2024,Iron & steel,Renewables & biofuels,0.445346
+FI,Finland,2024,Iron & steel,Renewables & biofuels,0.000585
+FR,France,2024,Iron & steel,Renewables & biofuels,0.294969
+HR,Croatia,2024,Iron & steel,Renewables & biofuels,8.3e-05
+HU,Hungary,2024,Iron & steel,Renewables & biofuels,0.003056
+IE,Ireland,2024,Iron & steel,Renewables & biofuels,0.0
+IT,Italy,2024,Iron & steel,Renewables & biofuels,3.1e-05
+LT,Lithuania,2024,Iron & steel,Renewables & biofuels,0.0
+LU,Luxembourg,2024,Iron & steel,Renewables & biofuels,0.0
+LV,Latvia,2024,Iron & steel,Renewables & biofuels,0.00186
+MT,Malta,2024,Iron & steel,Renewables & biofuels,0.0
+NL,Netherlands,2024,Iron & steel,Renewables & biofuels,0.0
+PL,Poland,2024,Iron & steel,Renewables & biofuels,0.001571
+PT,Portugal,2024,Iron & steel,Renewables & biofuels,0.0012720000000000001
+RO,Romania,2024,Iron & steel,Renewables & biofuels,0.000374
+SE,Sweden,2024,Iron & steel,Renewables & biofuels,0.13437000000000002
+SI,Slovenia,2024,Iron & steel,Renewables & biofuels,1.3e-05
+SK,Slovakia,2024,Iron & steel,Renewables & biofuels,0.0
+AT,Austria,2024,Iron & steel,Total,10.084282
+BE,Belgium,2024,Iron & steel,Total,10.995429
+BG,Bulgaria,2024,Iron & steel,Total,1.1070470000000001
+CY,Cyprus,2024,Iron & steel,Total,0.002404
+CZ,Czechia,2024,Iron & steel,Total,4.930589
+DE,Germany,2024,Iron & steel,Total,74.334717
+DK,Denmark,2024,Iron & steel,Total,1.093926
+EE,Estonia,2024,Iron & steel,Total,0.007241
+EL,Greece,2024,Iron & steel,Total,1.524686
+ES,Spain,2024,Iron & steel,Total,20.601196
+EU27_2020,EU27,2024,Iron & steel,Total,241.08766599999998
+FI,Finland,2024,Iron & steel,Total,8.502039
+FR,France,2024,Iron & steel,Total,17.067853
+HR,Croatia,2024,Iron & steel,Total,0.6458160000000001
+HU,Hungary,2024,Iron & steel,Total,0.799894
+IE,Ireland,2024,Iron & steel,Total,0.0
+IT,Italy,2024,Iron & steel,Total,38.62924700000001
+LT,Lithuania,2024,Iron & steel,Total,0.0201
+LU,Luxembourg,2024,Iron & steel,Total,3.0381590000000003
+LV,Latvia,2024,Iron & steel,Total,0.01692
+MT,Malta,2024,Iron & steel,Total,0.00033400000000000004
+NL,Netherlands,2024,Iron & steel,Total,9.385101
+PL,Poland,2024,Iron & steel,Total,15.193598
+PT,Portugal,2024,Iron & steel,Total,2.175583
+RO,Romania,2024,Iron & steel,Total,5.87309
+SE,Sweden,2024,Iron & steel,Total,4.689197
+SI,Slovenia,2024,Iron & steel,Total,1.487318
+SK,Slovakia,2024,Iron & steel,Total,8.8819
+AT,Austria,2024,Iron & steel,Non-renewable waste,0.0
+BE,Belgium,2024,Iron & steel,Non-renewable waste,0.027777999999999997
+BG,Bulgaria,2024,Iron & steel,Non-renewable waste,0.0
+CY,Cyprus,2024,Iron & steel,Non-renewable waste,0.0
+CZ,Czechia,2024,Iron & steel,Non-renewable waste,0.0
+DE,Germany,2024,Iron & steel,Non-renewable waste,0.0
+DK,Denmark,2024,Iron & steel,Non-renewable waste,0.0
+EE,Estonia,2024,Iron & steel,Non-renewable waste,0.0
+EL,Greece,2024,Iron & steel,Non-renewable waste,0.0
+ES,Spain,2024,Iron & steel,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Iron & steel,Non-renewable waste,0.44045999999999996
+FI,Finland,2024,Iron & steel,Non-renewable waste,0.0
+FR,France,2024,Iron & steel,Non-renewable waste,0.000377
+HR,Croatia,2024,Iron & steel,Non-renewable waste,0.410611
+HU,Hungary,2024,Iron & steel,Non-renewable waste,0.0
+IE,Ireland,2024,Iron & steel,Non-renewable waste,0.0
+IT,Italy,2024,Iron & steel,Non-renewable waste,0.0
+LT,Lithuania,2024,Iron & steel,Non-renewable waste,0.0
+LU,Luxembourg,2024,Iron & steel,Non-renewable waste,0.0
+LV,Latvia,2024,Iron & steel,Non-renewable waste,0.0
+MT,Malta,2024,Iron & steel,Non-renewable waste,0.0
+NL,Netherlands,2024,Iron & steel,Non-renewable waste,0.0
+PL,Poland,2024,Iron & steel,Non-renewable waste,0.0
+PT,Portugal,2024,Iron & steel,Non-renewable waste,0.0
+RO,Romania,2024,Iron & steel,Non-renewable waste,0.001694
+SE,Sweden,2024,Iron & steel,Non-renewable waste,0.0
+SI,Slovenia,2024,Iron & steel,Non-renewable waste,0.0
+SK,Slovakia,2024,Iron & steel,Non-renewable waste,0.0
+AT,Austria,2024,Machinery,Coal & solid fossil,0.0
+BE,Belgium,2024,Machinery,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Machinery,Coal & solid fossil,0.001304
+CY,Cyprus,2024,Machinery,Coal & solid fossil,0.0
+CZ,Czechia,2024,Machinery,Coal & solid fossil,0.032249
+DE,Germany,2024,Machinery,Coal & solid fossil,0.048761000000000006
+DK,Denmark,2024,Machinery,Coal & solid fossil,0.0
+EE,Estonia,2024,Machinery,Coal & solid fossil,0.0
+EL,Greece,2024,Machinery,Coal & solid fossil,0.0
+ES,Spain,2024,Machinery,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Machinery,Coal & solid fossil,0.254793
+FI,Finland,2024,Machinery,Coal & solid fossil,0.0
+FR,France,2024,Machinery,Coal & solid fossil,0.0
+HR,Croatia,2024,Machinery,Coal & solid fossil,0.0
+HU,Hungary,2024,Machinery,Coal & solid fossil,0.0025
+IE,Ireland,2024,Machinery,Coal & solid fossil,0.0
+IT,Italy,2024,Machinery,Coal & solid fossil,0.0
+LT,Lithuania,2024,Machinery,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Machinery,Coal & solid fossil,0.0
+LV,Latvia,2024,Machinery,Coal & solid fossil,0.000208
+MT,Malta,2024,Machinery,Coal & solid fossil,0.0
+NL,Netherlands,2024,Machinery,Coal & solid fossil,0.0
+PL,Poland,2024,Machinery,Coal & solid fossil,0.169624
+PT,Portugal,2024,Machinery,Coal & solid fossil,0.000147
+RO,Romania,2024,Machinery,Coal & solid fossil,0.0
+SE,Sweden,2024,Machinery,Coal & solid fossil,0.0
+SI,Slovenia,2024,Machinery,Coal & solid fossil,0.0
+SK,Slovakia,2024,Machinery,Coal & solid fossil,0.0
+AT,Austria,2024,Machinery,Electricity,3.559659
+BE,Belgium,2024,Machinery,Electricity,1.5084000000000002
+BG,Bulgaria,2024,Machinery,Electricity,0.867401
+CY,Cyprus,2024,Machinery,Electricity,0.024287
+CZ,Czechia,2024,Machinery,Electricity,4.010027
+DE,Germany,2024,Machinery,Electricity,28.123
+DK,Denmark,2024,Machinery,Electricity,1.281717
+EE,Estonia,2024,Machinery,Electricity,0.230767
+EL,Greece,2024,Machinery,Electricity,0.570758
+ES,Spain,2024,Machinery,Electricity,4.755637
+EU27_2020,EU27,2024,Machinery,Electricity,98.708902
+FI,Finland,2024,Machinery,Electricity,2.033
+FR,France,2024,Machinery,Electricity,10.756306
+HR,Croatia,2024,Machinery,Electricity,0.3556
+HU,Hungary,2024,Machinery,Electricity,3.689
+IE,Ireland,2024,Machinery,Electricity,1.59784
+IT,Italy,2024,Machinery,Electricity,17.523576000000002
+LT,Lithuania,2024,Machinery,Electricity,0.2606
+LU,Luxembourg,2024,Machinery,Electricity,0.305654
+LV,Latvia,2024,Machinery,Electricity,0.081834
+MT,Malta,2024,Machinery,Electricity,0.112027
+NL,Netherlands,2024,Machinery,Electricity,3.148065
+PL,Poland,2024,Machinery,Electricity,5.018387
+PT,Portugal,2024,Machinery,Electricity,1.334575
+RO,Romania,2024,Machinery,Electricity,2.042175
+SE,Sweden,2024,Machinery,Electricity,3.06
+SI,Slovenia,2024,Machinery,Electricity,1.0366099999999998
+SK,Slovakia,2024,Machinery,Electricity,1.422
+AT,Austria,2024,Machinery,Natural gas,1.451963
+BE,Belgium,2024,Machinery,Natural gas,1.216768
+BG,Bulgaria,2024,Machinery,Natural gas,0.42325
+CY,Cyprus,2024,Machinery,Natural gas,0.0
+CZ,Czechia,2024,Machinery,Natural gas,2.173647
+DE,Germany,2024,Machinery,Natural gas,15.910962999999999
+DK,Denmark,2024,Machinery,Natural gas,0.42853800000000003
+EE,Estonia,2024,Machinery,Natural gas,0.035762
+EL,Greece,2024,Machinery,Natural gas,0.113024
+ES,Spain,2024,Machinery,Natural gas,3.509
+EU27_2020,EU27,2024,Machinery,Natural gas,53.473269
+FI,Finland,2024,Machinery,Natural gas,0.063623
+FR,France,2024,Machinery,Natural gas,5.2378990000000005
+HR,Croatia,2024,Machinery,Natural gas,0.214775
+HU,Hungary,2024,Machinery,Natural gas,2.084
+IE,Ireland,2024,Machinery,Natural gas,0.387987
+IT,Italy,2024,Machinery,Natural gas,11.742607
+LT,Lithuania,2024,Machinery,Natural gas,0.090262
+LU,Luxembourg,2024,Machinery,Natural gas,0.091833
+LV,Latvia,2024,Machinery,Natural gas,0.045039
+MT,Malta,2024,Machinery,Natural gas,0.0
+NL,Netherlands,2024,Machinery,Natural gas,2.070585
+PL,Poland,2024,Machinery,Natural gas,2.538484
+PT,Portugal,2024,Machinery,Natural gas,0.39025299999999996
+RO,Romania,2024,Machinery,Natural gas,1.9482709999999999
+SE,Sweden,2024,Machinery,Natural gas,0.085134
+SI,Slovenia,2024,Machinery,Natural gas,0.470596
+SK,Slovakia,2024,Machinery,Natural gas,0.749006
+AT,Austria,2024,Machinery,Derived heat,0.248523
+BE,Belgium,2024,Machinery,Derived heat,0.0
+BG,Bulgaria,2024,Machinery,Derived heat,0.006139
+CY,Cyprus,2024,Machinery,Derived heat,0.0
+CZ,Czechia,2024,Machinery,Derived heat,0.5433479999999999
+DE,Germany,2024,Machinery,Derived heat,2.308056
+DK,Denmark,2024,Machinery,Derived heat,0.38143299999999997
+EE,Estonia,2024,Machinery,Derived heat,0.065314
+EL,Greece,2024,Machinery,Derived heat,0.0
+ES,Spain,2024,Machinery,Derived heat,0.0
+EU27_2020,EU27,2024,Machinery,Derived heat,6.3694880000000005
+FI,Finland,2024,Machinery,Derived heat,1.029167
+FR,France,2024,Machinery,Derived heat,0.088492
+HR,Croatia,2024,Machinery,Derived heat,0.021611000000000002
+HU,Hungary,2024,Machinery,Derived heat,0.023056
+IE,Ireland,2024,Machinery,Derived heat,0.0
+IT,Italy,2024,Machinery,Derived heat,0.109694
+LT,Lithuania,2024,Machinery,Derived heat,0.013333
+LU,Luxembourg,2024,Machinery,Derived heat,0.0
+LV,Latvia,2024,Machinery,Derived heat,0.017079999999999998
+MT,Malta,2024,Machinery,Derived heat,0.0
+NL,Netherlands,2024,Machinery,Derived heat,0.028236
+PL,Poland,2024,Machinery,Derived heat,0.47256
+PT,Portugal,2024,Machinery,Derived heat,0.0
+RO,Romania,2024,Machinery,Derived heat,0.131467
+SE,Sweden,2024,Machinery,Derived heat,0.7813089999999999
+SI,Slovenia,2024,Machinery,Derived heat,0.049559
+SK,Slovakia,2024,Machinery,Derived heat,0.051111
+AT,Austria,2024,Machinery,Oil products,0.234724
+BE,Belgium,2024,Machinery,Oil products,0.218583
+BG,Bulgaria,2024,Machinery,Oil products,0.07884300000000001
+CY,Cyprus,2024,Machinery,Oil products,0.0064329999999999995
+CZ,Czechia,2024,Machinery,Oil products,0.16513
+DE,Germany,2024,Machinery,Oil products,1.9923199999999999
+DK,Denmark,2024,Machinery,Oil products,0.17431
+EE,Estonia,2024,Machinery,Oil products,0.048313
+EL,Greece,2024,Machinery,Oil products,0.125176
+ES,Spain,2024,Machinery,Oil products,0.699548
+EU27_2020,EU27,2024,Machinery,Oil products,8.179414
+FI,Finland,2024,Machinery,Oil products,0.24059899999999998
+FR,France,2024,Machinery,Oil products,0.58396
+HR,Croatia,2024,Machinery,Oil products,0.066221
+HU,Hungary,2024,Machinery,Oil products,0.1108
+IE,Ireland,2024,Machinery,Oil products,0.078763
+IT,Italy,2024,Machinery,Oil products,2.232189
+LT,Lithuania,2024,Machinery,Oil products,0.009692000000000001
+LU,Luxembourg,2024,Machinery,Oil products,0.02614
+LV,Latvia,2024,Machinery,Oil products,0.015877000000000002
+MT,Malta,2024,Machinery,Oil products,0.008051
+NL,Netherlands,2024,Machinery,Oil products,0.024907
+PL,Poland,2024,Machinery,Oil products,0.23083099999999998
+PT,Portugal,2024,Machinery,Oil products,0.162612
+RO,Romania,2024,Machinery,Oil products,0.236901
+SE,Sweden,2024,Machinery,Oil products,0.255127
+SI,Slovenia,2024,Machinery,Oil products,0.117216
+SK,Slovakia,2024,Machinery,Oil products,0.036148000000000007
+AT,Austria,2024,Machinery,Renewables & biofuels,0.116378
+BE,Belgium,2024,Machinery,Renewables & biofuels,0.03275
+BG,Bulgaria,2024,Machinery,Renewables & biofuels,0.001137
+CY,Cyprus,2024,Machinery,Renewables & biofuels,0.005320999999999999
+CZ,Czechia,2024,Machinery,Renewables & biofuels,0.050957999999999996
+DE,Germany,2024,Machinery,Renewables & biofuels,0.451111
+DK,Denmark,2024,Machinery,Renewables & biofuels,0.150574
+EE,Estonia,2024,Machinery,Renewables & biofuels,0.01228
+EL,Greece,2024,Machinery,Renewables & biofuels,0.0
+ES,Spain,2024,Machinery,Renewables & biofuels,0.024977
+EU27_2020,EU27,2024,Machinery,Renewables & biofuels,1.3276459999999999
+FI,Finland,2024,Machinery,Renewables & biofuels,0.03465
+FR,France,2024,Machinery,Renewables & biofuels,0.080649
+HR,Croatia,2024,Machinery,Renewables & biofuels,0.00225
+HU,Hungary,2024,Machinery,Renewables & biofuels,0.025833
+IE,Ireland,2024,Machinery,Renewables & biofuels,0.000963
+IT,Italy,2024,Machinery,Renewables & biofuels,0.042898000000000006
+LT,Lithuania,2024,Machinery,Renewables & biofuels,0.010278
+LU,Luxembourg,2024,Machinery,Renewables & biofuels,0.0
+LV,Latvia,2024,Machinery,Renewables & biofuels,0.027562999999999997
+MT,Malta,2024,Machinery,Renewables & biofuels,0.0
+NL,Netherlands,2024,Machinery,Renewables & biofuels,0.0
+PL,Poland,2024,Machinery,Renewables & biofuels,0.022701
+PT,Portugal,2024,Machinery,Renewables & biofuels,0.007878999999999999
+RO,Romania,2024,Machinery,Renewables & biofuels,0.020952000000000002
+SE,Sweden,2024,Machinery,Renewables & biofuels,0.101962
+SI,Slovenia,2024,Machinery,Renewables & biofuels,0.06386
+SK,Slovakia,2024,Machinery,Renewables & biofuels,0.039722
+AT,Austria,2024,Machinery,Total,5.611563
+BE,Belgium,2024,Machinery,Total,2.9765010000000003
+BG,Bulgaria,2024,Machinery,Total,1.378074
+CY,Cyprus,2024,Machinery,Total,0.036041
+CZ,Czechia,2024,Machinery,Total,6.976101
+DE,Germany,2024,Machinery,Total,48.941549
+DK,Denmark,2024,Machinery,Total,2.417621
+EE,Estonia,2024,Machinery,Total,0.39243599999999995
+EL,Greece,2024,Machinery,Total,0.808957
+ES,Spain,2024,Machinery,Total,8.989162
+EU27_2020,EU27,2024,Machinery,Total,168.430762
+FI,Finland,2024,Machinery,Total,3.401316
+FR,France,2024,Machinery,Total,16.750469000000002
+HR,Croatia,2024,Machinery,Total,0.660457
+HU,Hungary,2024,Machinery,Total,5.935189
+IE,Ireland,2024,Machinery,Total,2.0655520000000003
+IT,Italy,2024,Machinery,Total,31.650965
+LT,Lithuania,2024,Machinery,Total,0.38416500000000003
+LU,Luxembourg,2024,Machinery,Total,0.42362700000000003
+LV,Latvia,2024,Machinery,Total,0.187602
+MT,Malta,2024,Machinery,Total,0.120078
+NL,Netherlands,2024,Machinery,Total,5.271794
+PL,Poland,2024,Machinery,Total,8.453232
+PT,Portugal,2024,Machinery,Total,1.8954659999999999
+RO,Romania,2024,Machinery,Total,4.380149
+SE,Sweden,2024,Machinery,Total,4.283533
+SI,Slovenia,2024,Machinery,Total,1.737842
+SK,Slovakia,2024,Machinery,Total,2.3013209999999997
+AT,Austria,2024,Machinery,Non-renewable waste,0.000316
+BE,Belgium,2024,Machinery,Non-renewable waste,0.0
+BG,Bulgaria,2024,Machinery,Non-renewable waste,0.0
+CY,Cyprus,2024,Machinery,Non-renewable waste,0.0
+CZ,Czechia,2024,Machinery,Non-renewable waste,0.0
+DE,Germany,2024,Machinery,Non-renewable waste,0.0
+DK,Denmark,2024,Machinery,Non-renewable waste,0.001048
+EE,Estonia,2024,Machinery,Non-renewable waste,0.0
+EL,Greece,2024,Machinery,Non-renewable waste,0.0
+ES,Spain,2024,Machinery,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Machinery,Non-renewable waste,0.008643000000000001
+FI,Finland,2024,Machinery,Non-renewable waste,0.00027800000000000004
+FR,France,2024,Machinery,Non-renewable waste,0.003163
+HR,Croatia,2024,Machinery,Non-renewable waste,0.0
+HU,Hungary,2024,Machinery,Non-renewable waste,0.0
+IE,Ireland,2024,Machinery,Non-renewable waste,0.0
+IT,Italy,2024,Machinery,Non-renewable waste,0.0
+LT,Lithuania,2024,Machinery,Non-renewable waste,0.0
+LU,Luxembourg,2024,Machinery,Non-renewable waste,0.0
+LV,Latvia,2024,Machinery,Non-renewable waste,0.0
+MT,Malta,2024,Machinery,Non-renewable waste,0.0
+NL,Netherlands,2024,Machinery,Non-renewable waste,0.0
+PL,Poland,2024,Machinery,Non-renewable waste,0.000122
+PT,Portugal,2024,Machinery,Non-renewable waste,0.0
+RO,Romania,2024,Machinery,Non-renewable waste,0.000383
+SE,Sweden,2024,Machinery,Non-renewable waste,0.0
+SI,Slovenia,2024,Machinery,Non-renewable waste,0.0
+SK,Slovakia,2024,Machinery,Non-renewable waste,0.003333
+AT,Austria,2024,Mining & quarrying,Coal & solid fossil,0.0
+BE,Belgium,2024,Mining & quarrying,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Mining & quarrying,Coal & solid fossil,0.0
+CY,Cyprus,2024,Mining & quarrying,Coal & solid fossil,0.0
+CZ,Czechia,2024,Mining & quarrying,Coal & solid fossil,0.04671
+DE,Germany,2024,Mining & quarrying,Coal & solid fossil,0.27917200000000003
+DK,Denmark,2024,Mining & quarrying,Coal & solid fossil,0.027789
+EE,Estonia,2024,Mining & quarrying,Coal & solid fossil,0.0
+EL,Greece,2024,Mining & quarrying,Coal & solid fossil,0.0
+ES,Spain,2024,Mining & quarrying,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Mining & quarrying,Coal & solid fossil,1.354231
+FI,Finland,2024,Mining & quarrying,Coal & solid fossil,0.0
+FR,France,2024,Mining & quarrying,Coal & solid fossil,0.0
+HR,Croatia,2024,Mining & quarrying,Coal & solid fossil,0.0
+HU,Hungary,2024,Mining & quarrying,Coal & solid fossil,0.0
+IE,Ireland,2024,Mining & quarrying,Coal & solid fossil,0.0
+IT,Italy,2024,Mining & quarrying,Coal & solid fossil,0.0
+LT,Lithuania,2024,Mining & quarrying,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Mining & quarrying,Coal & solid fossil,0.0
+LV,Latvia,2024,Mining & quarrying,Coal & solid fossil,0.0
+MT,Malta,2024,Mining & quarrying,Coal & solid fossil,0.0
+NL,Netherlands,2024,Mining & quarrying,Coal & solid fossil,0.0
+PL,Poland,2024,Mining & quarrying,Coal & solid fossil,0.22591399999999998
+PT,Portugal,2024,Mining & quarrying,Coal & solid fossil,0.0
+RO,Romania,2024,Mining & quarrying,Coal & solid fossil,1.4999999999999999e-05
+SE,Sweden,2024,Mining & quarrying,Coal & solid fossil,0.774631
+SI,Slovenia,2024,Mining & quarrying,Coal & solid fossil,0.0
+SK,Slovakia,2024,Mining & quarrying,Coal & solid fossil,0.0
+AT,Austria,2024,Mining & quarrying,Electricity,0.679806
+BE,Belgium,2024,Mining & quarrying,Electricity,0.4043
+BG,Bulgaria,2024,Mining & quarrying,Electricity,1.1846130000000001
+CY,Cyprus,2024,Mining & quarrying,Electricity,0.033768
+CZ,Czechia,2024,Mining & quarrying,Electricity,0.222999
+DE,Germany,2024,Mining & quarrying,Electricity,1.53
+DK,Denmark,2024,Mining & quarrying,Electricity,0.153339
+EE,Estonia,2024,Mining & quarrying,Electricity,0.020064
+EL,Greece,2024,Mining & quarrying,Electricity,0.226799
+ES,Spain,2024,Mining & quarrying,Electricity,1.562485
+EU27_2020,EU27,2024,Mining & quarrying,Electricity,17.702081999999997
+FI,Finland,2024,Mining & quarrying,Electricity,1.539
+FR,France,2024,Mining & quarrying,Electricity,0.993386
+HR,Croatia,2024,Mining & quarrying,Electricity,0.0319
+HU,Hungary,2024,Mining & quarrying,Electricity,0.106
+IE,Ireland,2024,Mining & quarrying,Electricity,0.20444800000000002
+IT,Italy,2024,Mining & quarrying,Electricity,0.552707
+LT,Lithuania,2024,Mining & quarrying,Electricity,0.0404
+LU,Luxembourg,2024,Mining & quarrying,Electricity,0.0019399999999999999
+LV,Latvia,2024,Mining & quarrying,Electricity,0.012673
+MT,Malta,2024,Mining & quarrying,Electricity,0.0006850000000000001
+NL,Netherlands,2024,Mining & quarrying,Electricity,0.27327300000000004
+PL,Poland,2024,Mining & quarrying,Electricity,2.961067
+PT,Portugal,2024,Mining & quarrying,Electricity,0.569399
+RO,Romania,2024,Mining & quarrying,Electricity,0.449741
+SE,Sweden,2024,Mining & quarrying,Electricity,3.779
+SI,Slovenia,2024,Mining & quarrying,Electricity,0.11029000000000001
+SK,Slovakia,2024,Mining & quarrying,Electricity,0.058
+AT,Austria,2024,Mining & quarrying,Natural gas,0.679224
+BE,Belgium,2024,Mining & quarrying,Natural gas,0.119673
+BG,Bulgaria,2024,Mining & quarrying,Natural gas,0.160947
+CY,Cyprus,2024,Mining & quarrying,Natural gas,0.0
+CZ,Czechia,2024,Mining & quarrying,Natural gas,0.409009
+DE,Germany,2024,Mining & quarrying,Natural gas,0.795396
+DK,Denmark,2024,Mining & quarrying,Natural gas,0.209721
+EE,Estonia,2024,Mining & quarrying,Natural gas,0.006953
+EL,Greece,2024,Mining & quarrying,Natural gas,0.0
+ES,Spain,2024,Mining & quarrying,Natural gas,1.936
+EU27_2020,EU27,2024,Mining & quarrying,Natural gas,7.322829
+FI,Finland,2024,Mining & quarrying,Natural gas,0.000751
+FR,France,2024,Mining & quarrying,Natural gas,0.874324
+HR,Croatia,2024,Mining & quarrying,Natural gas,0.000994
+HU,Hungary,2024,Mining & quarrying,Natural gas,0.0485
+IE,Ireland,2024,Mining & quarrying,Natural gas,0.0049180000000000005
+IT,Italy,2024,Mining & quarrying,Natural gas,0.904115
+LT,Lithuania,2024,Mining & quarrying,Natural gas,0.001984
+LU,Luxembourg,2024,Mining & quarrying,Natural gas,0.004225
+LV,Latvia,2024,Mining & quarrying,Natural gas,0.001977
+MT,Malta,2024,Mining & quarrying,Natural gas,0.0
+NL,Netherlands,2024,Mining & quarrying,Natural gas,0.374927
+PL,Poland,2024,Mining & quarrying,Natural gas,0.369935
+PT,Portugal,2024,Mining & quarrying,Natural gas,0.042262
+RO,Romania,2024,Mining & quarrying,Natural gas,0.015985
+SE,Sweden,2024,Mining & quarrying,Natural gas,0.046772
+SI,Slovenia,2024,Mining & quarrying,Natural gas,0.044735
+SK,Slovakia,2024,Mining & quarrying,Natural gas,0.269502
+AT,Austria,2024,Mining & quarrying,Derived heat,7.199999999999999e-05
+BE,Belgium,2024,Mining & quarrying,Derived heat,0.0
+BG,Bulgaria,2024,Mining & quarrying,Derived heat,0.27087700000000003
+CY,Cyprus,2024,Mining & quarrying,Derived heat,0.0
+CZ,Czechia,2024,Mining & quarrying,Derived heat,0.0099
+DE,Germany,2024,Mining & quarrying,Derived heat,0.0475
+DK,Denmark,2024,Mining & quarrying,Derived heat,0.000787
+EE,Estonia,2024,Mining & quarrying,Derived heat,0.000733
+EL,Greece,2024,Mining & quarrying,Derived heat,0.0
+ES,Spain,2024,Mining & quarrying,Derived heat,0.0
+EU27_2020,EU27,2024,Mining & quarrying,Derived heat,1.652404
+FI,Finland,2024,Mining & quarrying,Derived heat,0.073333
+FR,France,2024,Mining & quarrying,Derived heat,0.089244
+HR,Croatia,2024,Mining & quarrying,Derived heat,0.0
+HU,Hungary,2024,Mining & quarrying,Derived heat,0.0
+IE,Ireland,2024,Mining & quarrying,Derived heat,0.0
+IT,Italy,2024,Mining & quarrying,Derived heat,0.0
+LT,Lithuania,2024,Mining & quarrying,Derived heat,0.0
+LU,Luxembourg,2024,Mining & quarrying,Derived heat,0.0
+LV,Latvia,2024,Mining & quarrying,Derived heat,0.0
+MT,Malta,2024,Mining & quarrying,Derived heat,0.0
+NL,Netherlands,2024,Mining & quarrying,Derived heat,0.5656209999999999
+PL,Poland,2024,Mining & quarrying,Derived heat,0.591831
+PT,Portugal,2024,Mining & quarrying,Derived heat,0.0
+RO,Romania,2024,Mining & quarrying,Derived heat,9.800000000000001e-05
+SE,Sweden,2024,Mining & quarrying,Derived heat,0.00213
+SI,Slovenia,2024,Mining & quarrying,Derived heat,0.0
+SK,Slovakia,2024,Mining & quarrying,Derived heat,0.00027800000000000004
+AT,Austria,2024,Mining & quarrying,Oil products,0.07632
+BE,Belgium,2024,Mining & quarrying,Oil products,0.146917
+BG,Bulgaria,2024,Mining & quarrying,Oil products,0.32604700000000003
+CY,Cyprus,2024,Mining & quarrying,Oil products,0.11882899999999999
+CZ,Czechia,2024,Mining & quarrying,Oil products,0.054861
+DE,Germany,2024,Mining & quarrying,Oil products,0.321408
+DK,Denmark,2024,Mining & quarrying,Oil products,0.24510300000000002
+EE,Estonia,2024,Mining & quarrying,Oil products,0.008289999999999999
+EL,Greece,2024,Mining & quarrying,Oil products,0.443047
+ES,Spain,2024,Mining & quarrying,Oil products,1.1850699999999998
+EU27_2020,EU27,2024,Mining & quarrying,Oil products,9.384701
+FI,Finland,2024,Mining & quarrying,Oil products,0.143755
+FR,France,2024,Mining & quarrying,Oil products,1.902519
+HR,Croatia,2024,Mining & quarrying,Oil products,0.113753
+HU,Hungary,2024,Mining & quarrying,Oil products,0.262167
+IE,Ireland,2024,Mining & quarrying,Oil products,0.057998
+IT,Italy,2024,Mining & quarrying,Oil products,0.08880800000000001
+LT,Lithuania,2024,Mining & quarrying,Oil products,0.089866
+LU,Luxembourg,2024,Mining & quarrying,Oil products,0.004992
+LV,Latvia,2024,Mining & quarrying,Oil products,0.14363499999999998
+MT,Malta,2024,Mining & quarrying,Oil products,0.003238
+NL,Netherlands,2024,Mining & quarrying,Oil products,0.031289000000000004
+PL,Poland,2024,Mining & quarrying,Oil products,1.1312460000000002
+PT,Portugal,2024,Mining & quarrying,Oil products,0.354812
+RO,Romania,2024,Mining & quarrying,Oil products,0.5290159999999999
+SE,Sweden,2024,Mining & quarrying,Oil products,1.526962
+SI,Slovenia,2024,Mining & quarrying,Oil products,0.028013000000000003
+SK,Slovakia,2024,Mining & quarrying,Oil products,0.046740000000000004
+AT,Austria,2024,Mining & quarrying,Renewables & biofuels,0.003383
+BE,Belgium,2024,Mining & quarrying,Renewables & biofuels,0.0
+BG,Bulgaria,2024,Mining & quarrying,Renewables & biofuels,0.00013800000000000002
+CY,Cyprus,2024,Mining & quarrying,Renewables & biofuels,0.006099
+CZ,Czechia,2024,Mining & quarrying,Renewables & biofuels,0.001217
+DE,Germany,2024,Mining & quarrying,Renewables & biofuels,0.018333
+DK,Denmark,2024,Mining & quarrying,Renewables & biofuels,0.137958
+EE,Estonia,2024,Mining & quarrying,Renewables & biofuels,1.1e-05
+EL,Greece,2024,Mining & quarrying,Renewables & biofuels,0.0
+ES,Spain,2024,Mining & quarrying,Renewables & biofuels,0.003407
+EU27_2020,EU27,2024,Mining & quarrying,Renewables & biofuels,0.628561
+FI,Finland,2024,Mining & quarrying,Renewables & biofuels,0.044357999999999995
+FR,France,2024,Mining & quarrying,Renewables & biofuels,0.174338
+HR,Croatia,2024,Mining & quarrying,Renewables & biofuels,0.0
+HU,Hungary,2024,Mining & quarrying,Renewables & biofuels,0.0005560000000000001
+IE,Ireland,2024,Mining & quarrying,Renewables & biofuels,0.005311
+IT,Italy,2024,Mining & quarrying,Renewables & biofuels,0.000207
+LT,Lithuania,2024,Mining & quarrying,Renewables & biofuels,0.009444000000000001
+LU,Luxembourg,2024,Mining & quarrying,Renewables & biofuels,0.0
+LV,Latvia,2024,Mining & quarrying,Renewables & biofuels,0.0012629999999999998
+MT,Malta,2024,Mining & quarrying,Renewables & biofuels,0.0
+NL,Netherlands,2024,Mining & quarrying,Renewables & biofuels,0.0
+PL,Poland,2024,Mining & quarrying,Renewables & biofuels,0.0009509999999999999
+PT,Portugal,2024,Mining & quarrying,Renewables & biofuels,0.027184999999999997
+RO,Romania,2024,Mining & quarrying,Renewables & biofuels,0.058633000000000005
+SE,Sweden,2024,Mining & quarrying,Renewables & biofuels,0.135769
+SI,Slovenia,2024,Mining & quarrying,Renewables & biofuels,0.0
+SK,Slovakia,2024,Mining & quarrying,Renewables & biofuels,0.0
+AT,Austria,2024,Mining & quarrying,Total,1.4388040000000002
+BE,Belgium,2024,Mining & quarrying,Total,0.670889
+BG,Bulgaria,2024,Mining & quarrying,Total,1.942622
+CY,Cyprus,2024,Mining & quarrying,Total,0.158697
+CZ,Czechia,2024,Mining & quarrying,Total,0.744696
+DE,Germany,2024,Mining & quarrying,Total,2.9918090000000004
+DK,Denmark,2024,Mining & quarrying,Total,0.774697
+EE,Estonia,2024,Mining & quarrying,Total,0.036052
+EL,Greece,2024,Mining & quarrying,Total,0.669846
+ES,Spain,2024,Mining & quarrying,Total,4.6869629999999995
+EU27_2020,EU27,2024,Mining & quarrying,Total,38.064086
+FI,Finland,2024,Mining & quarrying,Total,1.801198
+FR,France,2024,Mining & quarrying,Total,4.033811
+HR,Croatia,2024,Mining & quarrying,Total,0.146648
+HU,Hungary,2024,Mining & quarrying,Total,0.417222
+IE,Ireland,2024,Mining & quarrying,Total,0.27267399999999997
+IT,Italy,2024,Mining & quarrying,Total,1.545838
+LT,Lithuania,2024,Mining & quarrying,Total,0.141694
+LU,Luxembourg,2024,Mining & quarrying,Total,0.011157
+LV,Latvia,2024,Mining & quarrying,Total,0.159547
+MT,Malta,2024,Mining & quarrying,Total,0.003923
+NL,Netherlands,2024,Mining & quarrying,Total,1.245111
+PL,Poland,2024,Mining & quarrying,Total,5.300219
+PT,Portugal,2024,Mining & quarrying,Total,0.993659
+RO,Romania,2024,Mining & quarrying,Total,1.053487
+SE,Sweden,2024,Mining & quarrying,Total,6.265264
+SI,Slovenia,2024,Mining & quarrying,Total,0.18303899999999998
+SK,Slovakia,2024,Mining & quarrying,Total,0.37451999999999996
+AT,Austria,2024,Mining & quarrying,Non-renewable waste,0.0
+BE,Belgium,2024,Mining & quarrying,Non-renewable waste,0.0
+BG,Bulgaria,2024,Mining & quarrying,Non-renewable waste,0.0
+CY,Cyprus,2024,Mining & quarrying,Non-renewable waste,0.0
+CZ,Czechia,2024,Mining & quarrying,Non-renewable waste,0.0
+DE,Germany,2024,Mining & quarrying,Non-renewable waste,0.0
+DK,Denmark,2024,Mining & quarrying,Non-renewable waste,0.0
+EE,Estonia,2024,Mining & quarrying,Non-renewable waste,0.0
+EL,Greece,2024,Mining & quarrying,Non-renewable waste,0.0
+ES,Spain,2024,Mining & quarrying,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Mining & quarrying,Non-renewable waste,0.019274
+FI,Finland,2024,Mining & quarrying,Non-renewable waste,0.0
+FR,France,2024,Mining & quarrying,Non-renewable waste,0.0
+HR,Croatia,2024,Mining & quarrying,Non-renewable waste,0.0
+HU,Hungary,2024,Mining & quarrying,Non-renewable waste,0.0
+IE,Ireland,2024,Mining & quarrying,Non-renewable waste,0.0
+IT,Italy,2024,Mining & quarrying,Non-renewable waste,0.0
+LT,Lithuania,2024,Mining & quarrying,Non-renewable waste,0.0
+LU,Luxembourg,2024,Mining & quarrying,Non-renewable waste,0.0
+LV,Latvia,2024,Mining & quarrying,Non-renewable waste,0.0
+MT,Malta,2024,Mining & quarrying,Non-renewable waste,0.0
+NL,Netherlands,2024,Mining & quarrying,Non-renewable waste,0.0
+PL,Poland,2024,Mining & quarrying,Non-renewable waste,0.019274
+PT,Portugal,2024,Mining & quarrying,Non-renewable waste,0.0
+RO,Romania,2024,Mining & quarrying,Non-renewable waste,0.0
+SE,Sweden,2024,Mining & quarrying,Non-renewable waste,0.0
+SI,Slovenia,2024,Mining & quarrying,Non-renewable waste,0.0
+SK,Slovakia,2024,Mining & quarrying,Non-renewable waste,0.0
+AT,Austria,2024,Non-ferrous metals,Coal & solid fossil,0.042316
+BE,Belgium,2024,Non-ferrous metals,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Non-ferrous metals,Coal & solid fossil,0.008343999999999999
+CY,Cyprus,2024,Non-ferrous metals,Coal & solid fossil,0.0
+CZ,Czechia,2024,Non-ferrous metals,Coal & solid fossil,0.035722000000000004
+DE,Germany,2024,Non-ferrous metals,Coal & solid fossil,0.328733
+DK,Denmark,2024,Non-ferrous metals,Coal & solid fossil,0.0
+EE,Estonia,2024,Non-ferrous metals,Coal & solid fossil,0.0
+EL,Greece,2024,Non-ferrous metals,Coal & solid fossil,0.0
+ES,Spain,2024,Non-ferrous metals,Coal & solid fossil,8e-06
+EU27_2020,EU27,2024,Non-ferrous metals,Coal & solid fossil,0.770895
+FI,Finland,2024,Non-ferrous metals,Coal & solid fossil,0.073911
+FR,France,2024,Non-ferrous metals,Coal & solid fossil,0.0
+HR,Croatia,2024,Non-ferrous metals,Coal & solid fossil,0.0
+HU,Hungary,2024,Non-ferrous metals,Coal & solid fossil,0.0
+IE,Ireland,2024,Non-ferrous metals,Coal & solid fossil,0.0
+IT,Italy,2024,Non-ferrous metals,Coal & solid fossil,0.05026
+LT,Lithuania,2024,Non-ferrous metals,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Coal & solid fossil,0.0
+LV,Latvia,2024,Non-ferrous metals,Coal & solid fossil,0.0
+MT,Malta,2024,Non-ferrous metals,Coal & solid fossil,0.0
+NL,Netherlands,2024,Non-ferrous metals,Coal & solid fossil,0.0
+PL,Poland,2024,Non-ferrous metals,Coal & solid fossil,0.198176
+PT,Portugal,2024,Non-ferrous metals,Coal & solid fossil,0.0
+RO,Romania,2024,Non-ferrous metals,Coal & solid fossil,0.0
+SE,Sweden,2024,Non-ferrous metals,Coal & solid fossil,0.0
+SI,Slovenia,2024,Non-ferrous metals,Coal & solid fossil,0.00984
+SK,Slovakia,2024,Non-ferrous metals,Coal & solid fossil,0.023585000000000002
+AT,Austria,2024,Non-ferrous metals,Electricity,0.9968469999999999
+BE,Belgium,2024,Non-ferrous metals,Electricity,1.8773
+BG,Bulgaria,2024,Non-ferrous metals,Electricity,1.086687
+CY,Cyprus,2024,Non-ferrous metals,Electricity,0.0
+CZ,Czechia,2024,Non-ferrous metals,Electricity,0.368125
+DE,Germany,2024,Non-ferrous metals,Electricity,9.575
+DK,Denmark,2024,Non-ferrous metals,Electricity,0.0
+EE,Estonia,2024,Non-ferrous metals,Electricity,0.003441
+EL,Greece,2024,Non-ferrous metals,Electricity,3.4541570000000004
+ES,Spain,2024,Non-ferrous metals,Electricity,3.749358
+EU27_2020,EU27,2024,Non-ferrous metals,Electricity,38.522531
+FI,Finland,2024,Non-ferrous metals,Electricity,1.859
+FR,France,2024,Non-ferrous metals,Electricity,6.748868000000001
+HR,Croatia,2024,Non-ferrous metals,Electricity,0.10629999999999999
+HU,Hungary,2024,Non-ferrous metals,Electricity,0.514
+IE,Ireland,2024,Non-ferrous metals,Electricity,0.6292530000000001
+IT,Italy,2024,Non-ferrous metals,Electricity,2.703793
+LT,Lithuania,2024,Non-ferrous metals,Electricity,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Electricity,0.0
+LV,Latvia,2024,Non-ferrous metals,Electricity,0.010441
+MT,Malta,2024,Non-ferrous metals,Electricity,2e-06
+NL,Netherlands,2024,Non-ferrous metals,Electricity,0.850215
+PL,Poland,2024,Non-ferrous metals,Electricity,2.095649
+PT,Portugal,2024,Non-ferrous metals,Electricity,0.111819
+RO,Romania,2024,Non-ferrous metals,Electricity,1.3238130000000001
+SE,Sweden,2024,Non-ferrous metals,Electricity,0.0
+SI,Slovenia,2024,Non-ferrous metals,Electricity,0.253463
+SK,Slovakia,2024,Non-ferrous metals,Electricity,0.205
+AT,Austria,2024,Non-ferrous metals,Natural gas,1.2555129999999999
+BE,Belgium,2024,Non-ferrous metals,Natural gas,1.281884
+BG,Bulgaria,2024,Non-ferrous metals,Natural gas,0.5810639999999999
+CY,Cyprus,2024,Non-ferrous metals,Natural gas,0.0
+CZ,Czechia,2024,Non-ferrous metals,Natural gas,0.560577
+DE,Germany,2024,Non-ferrous metals,Natural gas,8.511095
+DK,Denmark,2024,Non-ferrous metals,Natural gas,0.0
+EE,Estonia,2024,Non-ferrous metals,Natural gas,0.0
+EL,Greece,2024,Non-ferrous metals,Natural gas,3.1357649999999997
+ES,Spain,2024,Non-ferrous metals,Natural gas,3.30525
+EU27_2020,EU27,2024,Non-ferrous metals,Natural gas,35.717596
+FI,Finland,2024,Non-ferrous metals,Natural gas,0.0
+FR,France,2024,Non-ferrous metals,Natural gas,2.638777
+HR,Croatia,2024,Non-ferrous metals,Natural gas,0.132246
+HU,Hungary,2024,Non-ferrous metals,Natural gas,0.73875
+IE,Ireland,2024,Non-ferrous metals,Natural gas,4.385560000000001
+IT,Italy,2024,Non-ferrous metals,Natural gas,4.663874
+LT,Lithuania,2024,Non-ferrous metals,Natural gas,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Natural gas,0.0
+LV,Latvia,2024,Non-ferrous metals,Natural gas,0.010486
+MT,Malta,2024,Non-ferrous metals,Natural gas,0.0
+NL,Netherlands,2024,Non-ferrous metals,Natural gas,0.492525
+PL,Poland,2024,Non-ferrous metals,Natural gas,1.991992
+PT,Portugal,2024,Non-ferrous metals,Natural gas,0.167783
+RO,Romania,2024,Non-ferrous metals,Natural gas,0.785311
+SE,Sweden,2024,Non-ferrous metals,Natural gas,0.08134000000000001
+SI,Slovenia,2024,Non-ferrous metals,Natural gas,0.614051
+SK,Slovakia,2024,Non-ferrous metals,Natural gas,0.383753
+AT,Austria,2024,Non-ferrous metals,Derived heat,0.030041
+BE,Belgium,2024,Non-ferrous metals,Derived heat,0.0
+BG,Bulgaria,2024,Non-ferrous metals,Derived heat,0.252416
+CY,Cyprus,2024,Non-ferrous metals,Derived heat,0.0
+CZ,Czechia,2024,Non-ferrous metals,Derived heat,0.003732
+DE,Germany,2024,Non-ferrous metals,Derived heat,0.1325
+DK,Denmark,2024,Non-ferrous metals,Derived heat,0.0
+EE,Estonia,2024,Non-ferrous metals,Derived heat,0.000377
+EL,Greece,2024,Non-ferrous metals,Derived heat,0.0
+ES,Spain,2024,Non-ferrous metals,Derived heat,0.0
+EU27_2020,EU27,2024,Non-ferrous metals,Derived heat,1.8644649999999998
+FI,Finland,2024,Non-ferrous metals,Derived heat,0.418333
+FR,France,2024,Non-ferrous metals,Derived heat,0.052039
+HR,Croatia,2024,Non-ferrous metals,Derived heat,0.0
+HU,Hungary,2024,Non-ferrous metals,Derived heat,0.008333
+IE,Ireland,2024,Non-ferrous metals,Derived heat,0.0
+IT,Italy,2024,Non-ferrous metals,Derived heat,0.0
+LT,Lithuania,2024,Non-ferrous metals,Derived heat,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Derived heat,0.0
+LV,Latvia,2024,Non-ferrous metals,Derived heat,0.0
+MT,Malta,2024,Non-ferrous metals,Derived heat,0.0
+NL,Netherlands,2024,Non-ferrous metals,Derived heat,1e-06
+PL,Poland,2024,Non-ferrous metals,Derived heat,0.173944
+PT,Portugal,2024,Non-ferrous metals,Derived heat,0.0
+RO,Romania,2024,Non-ferrous metals,Derived heat,0.0
+SE,Sweden,2024,Non-ferrous metals,Derived heat,0.7747609999999999
+SI,Slovenia,2024,Non-ferrous metals,Derived heat,0.001044
+SK,Slovakia,2024,Non-ferrous metals,Derived heat,0.016944
+AT,Austria,2024,Non-ferrous metals,Oil products,0.039276000000000005
+BE,Belgium,2024,Non-ferrous metals,Oil products,0.050485999999999996
+BG,Bulgaria,2024,Non-ferrous metals,Oil products,0.167544
+CY,Cyprus,2024,Non-ferrous metals,Oil products,0.009389
+CZ,Czechia,2024,Non-ferrous metals,Oil products,0.0
+DE,Germany,2024,Non-ferrous metals,Oil products,0.756677
+DK,Denmark,2024,Non-ferrous metals,Oil products,0.0
+EE,Estonia,2024,Non-ferrous metals,Oil products,0.00321
+EL,Greece,2024,Non-ferrous metals,Oil products,0.071125
+ES,Spain,2024,Non-ferrous metals,Oil products,0.282323
+EU27_2020,EU27,2024,Non-ferrous metals,Oil products,3.1105590000000003
+FI,Finland,2024,Non-ferrous metals,Oil products,0.253205
+FR,France,2024,Non-ferrous metals,Oil products,0.08339400000000001
+HR,Croatia,2024,Non-ferrous metals,Oil products,0.016005
+HU,Hungary,2024,Non-ferrous metals,Oil products,0.024721
+IE,Ireland,2024,Non-ferrous metals,Oil products,0.090037
+IT,Italy,2024,Non-ferrous metals,Oil products,0.249244
+LT,Lithuania,2024,Non-ferrous metals,Oil products,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Oil products,0.0
+LV,Latvia,2024,Non-ferrous metals,Oil products,0.001047
+MT,Malta,2024,Non-ferrous metals,Oil products,0.0
+NL,Netherlands,2024,Non-ferrous metals,Oil products,0.014464000000000001
+PL,Poland,2024,Non-ferrous metals,Oil products,0.09157299999999999
+PT,Portugal,2024,Non-ferrous metals,Oil products,0.015222
+RO,Romania,2024,Non-ferrous metals,Oil products,0.0029230000000000003
+SE,Sweden,2024,Non-ferrous metals,Oil products,0.469746
+SI,Slovenia,2024,Non-ferrous metals,Oil products,0.025792000000000002
+SK,Slovakia,2024,Non-ferrous metals,Oil products,0.393156
+AT,Austria,2024,Non-ferrous metals,Renewables & biofuels,0.010726000000000001
+BE,Belgium,2024,Non-ferrous metals,Renewables & biofuels,0.0
+BG,Bulgaria,2024,Non-ferrous metals,Renewables & biofuels,2.1000000000000002e-05
+CY,Cyprus,2024,Non-ferrous metals,Renewables & biofuels,7e-06
+CZ,Czechia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+DE,Germany,2024,Non-ferrous metals,Renewables & biofuels,0.003333
+DK,Denmark,2024,Non-ferrous metals,Renewables & biofuels,0.0
+EE,Estonia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+EL,Greece,2024,Non-ferrous metals,Renewables & biofuels,0.0
+ES,Spain,2024,Non-ferrous metals,Renewables & biofuels,0.0030800000000000003
+EU27_2020,EU27,2024,Non-ferrous metals,Renewables & biofuels,0.041381999999999995
+FI,Finland,2024,Non-ferrous metals,Renewables & biofuels,0.012858000000000001
+FR,France,2024,Non-ferrous metals,Renewables & biofuels,0.002664
+HR,Croatia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+HU,Hungary,2024,Non-ferrous metals,Renewables & biofuels,0.0005560000000000001
+IE,Ireland,2024,Non-ferrous metals,Renewables & biofuels,0.0065060000000000005
+IT,Italy,2024,Non-ferrous metals,Renewables & biofuels,0.0
+LT,Lithuania,2024,Non-ferrous metals,Renewables & biofuels,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Renewables & biofuels,0.0
+LV,Latvia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+MT,Malta,2024,Non-ferrous metals,Renewables & biofuels,0.0
+NL,Netherlands,2024,Non-ferrous metals,Renewables & biofuels,0.0
+PL,Poland,2024,Non-ferrous metals,Renewables & biofuels,0.00019700000000000002
+PT,Portugal,2024,Non-ferrous metals,Renewables & biofuels,7.5e-05
+RO,Romania,2024,Non-ferrous metals,Renewables & biofuels,0.0
+SE,Sweden,2024,Non-ferrous metals,Renewables & biofuels,0.001359
+SI,Slovenia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+SK,Slovakia,2024,Non-ferrous metals,Renewables & biofuels,0.0
+AT,Austria,2024,Non-ferrous metals,Total,2.375378
+BE,Belgium,2024,Non-ferrous metals,Total,3.20967
+BG,Bulgaria,2024,Non-ferrous metals,Total,2.096077
+CY,Cyprus,2024,Non-ferrous metals,Total,0.009394999999999999
+CZ,Czechia,2024,Non-ferrous metals,Total,0.9681559999999999
+DE,Germany,2024,Non-ferrous metals,Total,19.457894
+DK,Denmark,2024,Non-ferrous metals,Total,0.0
+EE,Estonia,2024,Non-ferrous metals,Total,0.0070279999999999995
+EL,Greece,2024,Non-ferrous metals,Total,6.661047
+ES,Spain,2024,Non-ferrous metals,Total,7.340019
+EU27_2020,EU27,2024,Non-ferrous metals,Total,80.539348
+FI,Finland,2024,Non-ferrous metals,Total,2.619252
+FR,France,2024,Non-ferrous metals,Total,9.525742000000001
+HR,Croatia,2024,Non-ferrous metals,Total,0.25455099999999997
+HU,Hungary,2024,Non-ferrous metals,Total,1.28636
+IE,Ireland,2024,Non-ferrous metals,Total,5.111356
+IT,Italy,2024,Non-ferrous metals,Total,7.667172
+LT,Lithuania,2024,Non-ferrous metals,Total,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Total,0.0
+LV,Latvia,2024,Non-ferrous metals,Total,0.021974
+MT,Malta,2024,Non-ferrous metals,Total,2e-06
+NL,Netherlands,2024,Non-ferrous metals,Total,1.357205
+PL,Poland,2024,Non-ferrous metals,Total,4.910287
+PT,Portugal,2024,Non-ferrous metals,Total,0.2949
+RO,Romania,2024,Non-ferrous metals,Total,2.1120479999999997
+SE,Sweden,2024,Non-ferrous metals,Total,1.3272059999999999
+SI,Slovenia,2024,Non-ferrous metals,Total,0.90419
+SK,Slovakia,2024,Non-ferrous metals,Total,1.0224389999999999
+AT,Austria,2024,Non-ferrous metals,Non-renewable waste,0.0006590000000000001
+BE,Belgium,2024,Non-ferrous metals,Non-renewable waste,0.0
+BG,Bulgaria,2024,Non-ferrous metals,Non-renewable waste,0.0
+CY,Cyprus,2024,Non-ferrous metals,Non-renewable waste,0.0
+CZ,Czechia,2024,Non-ferrous metals,Non-renewable waste,0.0
+DE,Germany,2024,Non-ferrous metals,Non-renewable waste,0.15055600000000002
+DK,Denmark,2024,Non-ferrous metals,Non-renewable waste,0.0
+EE,Estonia,2024,Non-ferrous metals,Non-renewable waste,0.0
+EL,Greece,2024,Non-ferrous metals,Non-renewable waste,0.0
+ES,Spain,2024,Non-ferrous metals,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Non-ferrous metals,Non-renewable waste,0.153166
+FI,Finland,2024,Non-ferrous metals,Non-renewable waste,0.001944
+FR,France,2024,Non-ferrous metals,Non-renewable waste,0.0
+HR,Croatia,2024,Non-ferrous metals,Non-renewable waste,0.0
+HU,Hungary,2024,Non-ferrous metals,Non-renewable waste,0.0
+IE,Ireland,2024,Non-ferrous metals,Non-renewable waste,0.0
+IT,Italy,2024,Non-ferrous metals,Non-renewable waste,0.0
+LT,Lithuania,2024,Non-ferrous metals,Non-renewable waste,0.0
+LU,Luxembourg,2024,Non-ferrous metals,Non-renewable waste,0.0
+LV,Latvia,2024,Non-ferrous metals,Non-renewable waste,0.0
+MT,Malta,2024,Non-ferrous metals,Non-renewable waste,0.0
+NL,Netherlands,2024,Non-ferrous metals,Non-renewable waste,0.0
+PL,Poland,2024,Non-ferrous metals,Non-renewable waste,7e-06
+PT,Portugal,2024,Non-ferrous metals,Non-renewable waste,0.0
+RO,Romania,2024,Non-ferrous metals,Non-renewable waste,0.0
+SE,Sweden,2024,Non-ferrous metals,Non-renewable waste,0.0
+SI,Slovenia,2024,Non-ferrous metals,Non-renewable waste,0.0
+SK,Slovakia,2024,Non-ferrous metals,Non-renewable waste,0.0
+AT,Austria,2024,Non-metallic minerals,Coal & solid fossil,0.270718
+BE,Belgium,2024,Non-metallic minerals,Coal & solid fossil,2.1439340000000002
+BG,Bulgaria,2024,Non-metallic minerals,Coal & solid fossil,0.370966
+CY,Cyprus,2024,Non-metallic minerals,Coal & solid fossil,0.147632
+CZ,Czechia,2024,Non-metallic minerals,Coal & solid fossil,1.24705
+DE,Germany,2024,Non-metallic minerals,Coal & solid fossil,12.761147000000001
+DK,Denmark,2024,Non-metallic minerals,Coal & solid fossil,0.348469
+EE,Estonia,2024,Non-metallic minerals,Coal & solid fossil,0.0
+EL,Greece,2024,Non-metallic minerals,Coal & solid fossil,0.402503
+ES,Spain,2024,Non-metallic minerals,Coal & solid fossil,0.089752
+EU27_2020,EU27,2024,Non-metallic minerals,Coal & solid fossil,27.569395
+FI,Finland,2024,Non-metallic minerals,Coal & solid fossil,0.099221
+FR,France,2024,Non-metallic minerals,Coal & solid fossil,1.608647
+HR,Croatia,2024,Non-metallic minerals,Coal & solid fossil,0.673693
+HU,Hungary,2024,Non-metallic minerals,Coal & solid fossil,0.17726499999999998
+IE,Ireland,2024,Non-metallic minerals,Coal & solid fossil,0.441606
+IT,Italy,2024,Non-metallic minerals,Coal & solid fossil,0.35668900000000003
+LT,Lithuania,2024,Non-metallic minerals,Coal & solid fossil,0.730084
+LU,Luxembourg,2024,Non-metallic minerals,Coal & solid fossil,0.171774
+LV,Latvia,2024,Non-metallic minerals,Coal & solid fossil,0.063696
+MT,Malta,2024,Non-metallic minerals,Coal & solid fossil,0.0
+NL,Netherlands,2024,Non-metallic minerals,Coal & solid fossil,0.223374
+PL,Poland,2024,Non-metallic minerals,Coal & solid fossil,3.404183
+PT,Portugal,2024,Non-metallic minerals,Coal & solid fossil,0.027844999999999998
+RO,Romania,2024,Non-metallic minerals,Coal & solid fossil,1.1122400000000001
+SE,Sweden,2024,Non-metallic minerals,Coal & solid fossil,0.0
+SI,Slovenia,2024,Non-metallic minerals,Coal & solid fossil,0.10976999999999999
+SK,Slovakia,2024,Non-metallic minerals,Coal & solid fossil,0.5871369999999999
+AT,Austria,2024,Non-metallic minerals,Electricity,1.90951
+BE,Belgium,2024,Non-metallic minerals,Electricity,1.9333
+BG,Bulgaria,2024,Non-metallic minerals,Electricity,0.916363
+CY,Cyprus,2024,Non-metallic minerals,Electricity,0.221279
+CZ,Czechia,2024,Non-metallic minerals,Electricity,2.224281
+DE,Germany,2024,Non-metallic minerals,Electricity,10.286
+DK,Denmark,2024,Non-metallic minerals,Electricity,0.766358
+EE,Estonia,2024,Non-metallic minerals,Electricity,0.126947
+EL,Greece,2024,Non-metallic minerals,Electricity,1.203542
+ES,Spain,2024,Non-metallic minerals,Electricity,6.532228
+EU27_2020,EU27,2024,Non-metallic minerals,Electricity,57.232563
+FI,Finland,2024,Non-metallic minerals,Electricity,0.647
+FR,France,2024,Non-metallic minerals,Electricity,6.499955
+HR,Croatia,2024,Non-metallic minerals,Electricity,0.6952999999999999
+HU,Hungary,2024,Non-metallic minerals,Electricity,0.943
+IE,Ireland,2024,Non-metallic minerals,Electricity,0.724712
+IT,Italy,2024,Non-metallic minerals,Electricity,8.991577
+LT,Lithuania,2024,Non-metallic minerals,Electricity,0.2712
+LU,Luxembourg,2024,Non-metallic minerals,Electricity,0.09507399999999999
+LV,Latvia,2024,Non-metallic minerals,Electricity,0.287912
+MT,Malta,2024,Non-metallic minerals,Electricity,0.012891
+NL,Netherlands,2024,Non-metallic minerals,Electricity,0.983462
+PL,Poland,2024,Non-metallic minerals,Electricity,5.234337
+PT,Portugal,2024,Non-metallic minerals,Electricity,2.048095
+RO,Romania,2024,Non-metallic minerals,Electricity,1.7560250000000002
+SE,Sweden,2024,Non-metallic minerals,Electricity,0.874
+SI,Slovenia,2024,Non-metallic minerals,Electricity,0.31321499999999997
+SK,Slovakia,2024,Non-metallic minerals,Electricity,0.735
+AT,Austria,2024,Non-metallic minerals,Natural gas,3.883368
+BE,Belgium,2024,Non-metallic minerals,Natural gas,5.200078
+BG,Bulgaria,2024,Non-metallic minerals,Natural gas,3.026447
+CY,Cyprus,2024,Non-metallic minerals,Natural gas,0.0
+CZ,Czechia,2024,Non-metallic minerals,Natural gas,4.813374
+DE,Germany,2024,Non-metallic minerals,Natural gas,22.325383000000002
+DK,Denmark,2024,Non-metallic minerals,Natural gas,1.1365999999999998
+EE,Estonia,2024,Non-metallic minerals,Natural gas,0.114238
+EL,Greece,2024,Non-metallic minerals,Natural gas,0.266904
+ES,Spain,2024,Non-metallic minerals,Natural gas,19.54975
+EU27_2020,EU27,2024,Non-metallic minerals,Natural gas,126.732935
+FI,Finland,2024,Non-metallic minerals,Natural gas,0.290562
+FR,France,2024,Non-metallic minerals,Natural gas,15.141924000000001
+HR,Croatia,2024,Non-metallic minerals,Natural gas,1.105696
+HU,Hungary,2024,Non-metallic minerals,Natural gas,1.31775
+IE,Ireland,2024,Non-metallic minerals,Natural gas,0.274021
+IT,Italy,2024,Non-metallic minerals,Natural gas,22.770678
+LT,Lithuania,2024,Non-metallic minerals,Natural gas,0.133161
+LU,Luxembourg,2024,Non-metallic minerals,Natural gas,0.08978
+LV,Latvia,2024,Non-metallic minerals,Natural gas,0.308255
+MT,Malta,2024,Non-metallic minerals,Natural gas,0.0
+NL,Netherlands,2024,Non-metallic minerals,Natural gas,4.0907350000000005
+PL,Poland,2024,Non-metallic minerals,Natural gas,11.83384
+PT,Portugal,2024,Non-metallic minerals,Natural gas,4.522641999999999
+RO,Romania,2024,Non-metallic minerals,Natural gas,2.452019
+SE,Sweden,2024,Non-metallic minerals,Natural gas,0.33418200000000003
+SI,Slovenia,2024,Non-metallic minerals,Natural gas,0.627288
+SK,Slovakia,2024,Non-metallic minerals,Natural gas,1.12426
+AT,Austria,2024,Non-metallic minerals,Derived heat,0.025304
+BE,Belgium,2024,Non-metallic minerals,Derived heat,0.08877800000000001
+BG,Bulgaria,2024,Non-metallic minerals,Derived heat,0.000867
+CY,Cyprus,2024,Non-metallic minerals,Derived heat,0.0
+CZ,Czechia,2024,Non-metallic minerals,Derived heat,0.085821
+DE,Germany,2024,Non-metallic minerals,Derived heat,0.17638900000000002
+DK,Denmark,2024,Non-metallic minerals,Derived heat,0.019489
+EE,Estonia,2024,Non-metallic minerals,Derived heat,0.090083
+EL,Greece,2024,Non-metallic minerals,Derived heat,0.0
+ES,Spain,2024,Non-metallic minerals,Derived heat,0.0
+EU27_2020,EU27,2024,Non-metallic minerals,Derived heat,1.206664
+FI,Finland,2024,Non-metallic minerals,Derived heat,0.131667
+FR,France,2024,Non-metallic minerals,Derived heat,0.056792
+HR,Croatia,2024,Non-metallic minerals,Derived heat,0.0
+HU,Hungary,2024,Non-metallic minerals,Derived heat,0.025556000000000002
+IE,Ireland,2024,Non-metallic minerals,Derived heat,0.0
+IT,Italy,2024,Non-metallic minerals,Derived heat,0.127137
+LT,Lithuania,2024,Non-metallic minerals,Derived heat,0.00027800000000000004
+LU,Luxembourg,2024,Non-metallic minerals,Derived heat,0.0
+LV,Latvia,2024,Non-metallic minerals,Derived heat,0.0
+MT,Malta,2024,Non-metallic minerals,Derived heat,0.0
+NL,Netherlands,2024,Non-metallic minerals,Derived heat,0.000684
+PL,Poland,2024,Non-metallic minerals,Derived heat,0.26376799999999995
+PT,Portugal,2024,Non-metallic minerals,Derived heat,0.0
+RO,Romania,2024,Non-metallic minerals,Derived heat,0.017530999999999998
+SE,Sweden,2024,Non-metallic minerals,Derived heat,0.053649999999999996
+SI,Slovenia,2024,Non-metallic minerals,Derived heat,9.2e-05
+SK,Slovakia,2024,Non-metallic minerals,Derived heat,0.042778
+AT,Austria,2024,Non-metallic minerals,Oil products,0.617804
+BE,Belgium,2024,Non-metallic minerals,Oil products,0.981675
+BG,Bulgaria,2024,Non-metallic minerals,Oil products,0.512361
+CY,Cyprus,2024,Non-metallic minerals,Oil products,0.45260500000000004
+CZ,Czechia,2024,Non-metallic minerals,Oil products,0.13840799999999998
+DE,Germany,2024,Non-metallic minerals,Oil products,2.7702370000000003
+DK,Denmark,2024,Non-metallic minerals,Oil products,1.2996379999999998
+EE,Estonia,2024,Non-metallic minerals,Oil products,0.084691
+EL,Greece,2024,Non-metallic minerals,Oil products,3.985518
+ES,Spain,2024,Non-metallic minerals,Oil products,11.197282
+EU27_2020,EU27,2024,Non-metallic minerals,Oil products,52.410951999999995
+FI,Finland,2024,Non-metallic minerals,Oil products,0.6300359999999999
+FR,France,2024,Non-metallic minerals,Oil products,5.2150039999999995
+HR,Croatia,2024,Non-metallic minerals,Oil products,0.9795710000000001
+HU,Hungary,2024,Non-metallic minerals,Oil products,0.35302300000000003
+IE,Ireland,2024,Non-metallic minerals,Oil products,1.402471
+IT,Italy,2024,Non-metallic minerals,Oil products,12.20978
+LT,Lithuania,2024,Non-metallic minerals,Oil products,0.06544499999999999
+LU,Luxembourg,2024,Non-metallic minerals,Oil products,0.03623
+LV,Latvia,2024,Non-metallic minerals,Oil products,0.098343
+MT,Malta,2024,Non-metallic minerals,Oil products,0.04178
+NL,Netherlands,2024,Non-metallic minerals,Oil products,0.040021
+PL,Poland,2024,Non-metallic minerals,Oil products,1.06438
+PT,Portugal,2024,Non-metallic minerals,Oil products,3.210428
+RO,Romania,2024,Non-metallic minerals,Oil products,3.2347289999999997
+SE,Sweden,2024,Non-metallic minerals,Oil products,0.953489
+SI,Slovenia,2024,Non-metallic minerals,Oil products,0.39392200000000005
+SK,Slovakia,2024,Non-metallic minerals,Oil products,0.442081
+AT,Austria,2024,Non-metallic minerals,Renewables & biofuels,0.999816
+BE,Belgium,2024,Non-metallic minerals,Renewables & biofuels,1.553444
+BG,Bulgaria,2024,Non-metallic minerals,Renewables & biofuels,0.7602530000000001
+CY,Cyprus,2024,Non-metallic minerals,Renewables & biofuels,0.333718
+CZ,Czechia,2024,Non-metallic minerals,Renewables & biofuels,0.025547
+DE,Germany,2024,Non-metallic minerals,Renewables & biofuels,4.957685000000001
+DK,Denmark,2024,Non-metallic minerals,Renewables & biofuels,0.6922849999999999
+EE,Estonia,2024,Non-metallic minerals,Renewables & biofuels,0.005502
+EL,Greece,2024,Non-metallic minerals,Renewables & biofuels,0.19306800000000002
+ES,Spain,2024,Non-metallic minerals,Renewables & biofuels,3.916841
+EU27_2020,EU27,2024,Non-metallic minerals,Renewables & biofuels,24.135638
+FI,Finland,2024,Non-metallic minerals,Renewables & biofuels,0.24903899999999998
+FR,France,2024,Non-metallic minerals,Renewables & biofuels,2.038671
+HR,Croatia,2024,Non-metallic minerals,Renewables & biofuels,0.0
+HU,Hungary,2024,Non-metallic minerals,Renewables & biofuels,0.828889
+IE,Ireland,2024,Non-metallic minerals,Renewables & biofuels,0.714989
+IT,Italy,2024,Non-metallic minerals,Renewables & biofuels,3.086382
+LT,Lithuania,2024,Non-metallic minerals,Renewables & biofuels,0.315
+LU,Luxembourg,2024,Non-metallic minerals,Renewables & biofuels,0.027903999999999998
+LV,Latvia,2024,Non-metallic minerals,Renewables & biofuels,0.47702
+MT,Malta,2024,Non-metallic minerals,Renewables & biofuels,0.0
+NL,Netherlands,2024,Non-metallic minerals,Renewables & biofuels,0.0
+PL,Poland,2024,Non-metallic minerals,Renewables & biofuels,1.115247
+PT,Portugal,2024,Non-metallic minerals,Renewables & biofuels,1.165721
+RO,Romania,2024,Non-metallic minerals,Renewables & biofuels,0.152178
+SE,Sweden,2024,Non-metallic minerals,Renewables & biofuels,0.458536
+SI,Slovenia,2024,Non-metallic minerals,Renewables & biofuels,0.032903
+SK,Slovakia,2024,Non-metallic minerals,Renewables & biofuels,0.035
+AT,Austria,2024,Non-metallic minerals,Total,9.562152
+BE,Belgium,2024,Non-metallic minerals,Total,13.001459
+BG,Bulgaria,2024,Non-metallic minerals,Total,6.415277
+CY,Cyprus,2024,Non-metallic minerals,Total,1.8072300000000001
+CZ,Czechia,2024,Non-metallic minerals,Total,11.056535
+DE,Germany,2024,Non-metallic minerals,Total,62.336006999999995
+DK,Denmark,2024,Non-metallic minerals,Total,4.753991
+EE,Estonia,2024,Non-metallic minerals,Total,0.431791
+EL,Greece,2024,Non-metallic minerals,Total,6.0515360000000005
+ES,Spain,2024,Non-metallic minerals,Total,44.205297
+EU27_2020,EU27,2024,Non-metallic minerals,Total,333.313373
+FI,Finland,2024,Non-metallic minerals,Total,2.372433
+FR,France,2024,Non-metallic minerals,Total,34.113375
+HR,Croatia,2024,Non-metallic minerals,Total,4.018509
+HU,Hungary,2024,Non-metallic minerals,Total,3.9932600000000003
+IE,Ireland,2024,Non-metallic minerals,Total,4.400256000000001
+IT,Italy,2024,Non-metallic minerals,Total,50.159879999999994
+LT,Lithuania,2024,Non-metallic minerals,Total,1.791279
+LU,Luxembourg,2024,Non-metallic minerals,Total,0.526948
+LV,Latvia,2024,Non-metallic minerals,Total,1.741362
+MT,Malta,2024,Non-metallic minerals,Total,0.054671
+NL,Netherlands,2024,Non-metallic minerals,Total,5.338276
+PL,Poland,2024,Non-metallic minerals,Total,31.558057
+PT,Portugal,2024,Non-metallic minerals,Total,12.049453
+RO,Romania,2024,Non-metallic minerals,Total,12.341509
+SE,Sweden,2024,Non-metallic minerals,Total,2.6738560000000002
+SI,Slovenia,2024,Non-metallic minerals,Total,1.981191
+SK,Slovakia,2024,Non-metallic minerals,Total,4.577783
+AT,Austria,2024,Non-metallic minerals,Non-renewable waste,1.855631
+BE,Belgium,2024,Non-metallic minerals,Non-renewable waste,1.10025
+BG,Bulgaria,2024,Non-metallic minerals,Non-renewable waste,0.8280190000000001
+CY,Cyprus,2024,Non-metallic minerals,Non-renewable waste,0.6519969999999999
+CZ,Czechia,2024,Non-metallic minerals,Non-renewable waste,2.499558
+DE,Germany,2024,Non-metallic minerals,Non-renewable waste,9.059166999999999
+DK,Denmark,2024,Non-metallic minerals,Non-renewable waste,0.491152
+EE,Estonia,2024,Non-metallic minerals,Non-renewable waste,0.0
+EL,Greece,2024,Non-metallic minerals,Non-renewable waste,0.0
+ES,Spain,2024,Non-metallic minerals,Non-renewable waste,2.919444
+EU27_2020,EU27,2024,Non-metallic minerals,Non-renewable waste,43.461144
+FI,Finland,2024,Non-metallic minerals,Non-renewable waste,0.13777799999999998
+FR,France,2024,Non-metallic minerals,Non-renewable waste,3.552382
+HR,Croatia,2024,Non-metallic minerals,Non-renewable waste,0.56425
+HU,Hungary,2024,Non-metallic minerals,Non-renewable waste,0.34777800000000003
+IE,Ireland,2024,Non-metallic minerals,Non-renewable waste,0.842457
+IT,Italy,2024,Non-metallic minerals,Non-renewable waste,2.617637
+LT,Lithuania,2024,Non-metallic minerals,Non-renewable waste,0.276111
+LU,Luxembourg,2024,Non-metallic minerals,Non-renewable waste,0.106186
+LV,Latvia,2024,Non-metallic minerals,Non-renewable waste,0.506137
+MT,Malta,2024,Non-metallic minerals,Non-renewable waste,0.0
+NL,Netherlands,2024,Non-metallic minerals,Non-renewable waste,0.0
+PL,Poland,2024,Non-metallic minerals,Non-renewable waste,8.299422
+PT,Portugal,2024,Non-metallic minerals,Non-renewable waste,1.074722
+RO,Romania,2024,Non-metallic minerals,Non-renewable waste,3.6167860000000003
+SE,Sweden,2024,Non-metallic minerals,Non-renewable waste,0.0
+SI,Slovenia,2024,Non-metallic minerals,Non-renewable waste,0.5040020000000001
+SK,Slovakia,2024,Non-metallic minerals,Non-renewable waste,1.610278
+AT,Austria,2024,Not elsewhere specified,Coal & solid fossil,0.0
+BE,Belgium,2024,Not elsewhere specified,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Not elsewhere specified,Coal & solid fossil,0.033733
+CY,Cyprus,2024,Not elsewhere specified,Coal & solid fossil,0.0
+CZ,Czechia,2024,Not elsewhere specified,Coal & solid fossil,0.007803
+DE,Germany,2024,Not elsewhere specified,Coal & solid fossil,0.0
+DK,Denmark,2024,Not elsewhere specified,Coal & solid fossil,0.0
+EE,Estonia,2024,Not elsewhere specified,Coal & solid fossil,0.0
+EL,Greece,2024,Not elsewhere specified,Coal & solid fossil,0.0
+ES,Spain,2024,Not elsewhere specified,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Not elsewhere specified,Coal & solid fossil,2.260117
+FI,Finland,2024,Not elsewhere specified,Coal & solid fossil,0.0
+FR,France,2024,Not elsewhere specified,Coal & solid fossil,0.55992
+HR,Croatia,2024,Not elsewhere specified,Coal & solid fossil,0.0
+HU,Hungary,2024,Not elsewhere specified,Coal & solid fossil,0.043082999999999996
+IE,Ireland,2024,Not elsewhere specified,Coal & solid fossil,0.0
+IT,Italy,2024,Not elsewhere specified,Coal & solid fossil,0.0
+LT,Lithuania,2024,Not elsewhere specified,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Not elsewhere specified,Coal & solid fossil,0.0
+LV,Latvia,2024,Not elsewhere specified,Coal & solid fossil,0.0
+MT,Malta,2024,Not elsewhere specified,Coal & solid fossil,0.0
+NL,Netherlands,2024,Not elsewhere specified,Coal & solid fossil,0.0
+PL,Poland,2024,Not elsewhere specified,Coal & solid fossil,0.258988
+PT,Portugal,2024,Not elsewhere specified,Coal & solid fossil,0.0015940000000000001
+RO,Romania,2024,Not elsewhere specified,Coal & solid fossil,0.0
+SE,Sweden,2024,Not elsewhere specified,Coal & solid fossil,1.354996
+SI,Slovenia,2024,Not elsewhere specified,Coal & solid fossil,0.0
+SK,Slovakia,2024,Not elsewhere specified,Coal & solid fossil,0.0
+AT,Austria,2024,Not elsewhere specified,Electricity,1.3287149999999999
+BE,Belgium,2024,Not elsewhere specified,Electricity,1.4374
+BG,Bulgaria,2024,Not elsewhere specified,Electricity,0.724051
+CY,Cyprus,2024,Not elsewhere specified,Electricity,0.04058
+CZ,Czechia,2024,Not elsewhere specified,Electricity,2.3559099999999997
+DE,Germany,2024,Not elsewhere specified,Electricity,14.831
+DK,Denmark,2024,Not elsewhere specified,Electricity,0.791772
+EE,Estonia,2024,Not elsewhere specified,Electricity,0.149622
+EL,Greece,2024,Not elsewhere specified,Electricity,0.856297
+ES,Spain,2024,Not elsewhere specified,Electricity,4.7959629999999995
+EU27_2020,EU27,2024,Not elsewhere specified,Electricity,68.955601
+FI,Finland,2024,Not elsewhere specified,Electricity,0.943
+FR,France,2024,Not elsewhere specified,Electricity,6.166837
+HR,Croatia,2024,Not elsewhere specified,Electricity,0.2926
+HU,Hungary,2024,Not elsewhere specified,Electricity,2.196
+IE,Ireland,2024,Not elsewhere specified,Electricity,0.880561
+IT,Italy,2024,Not elsewhere specified,Electricity,11.566113
+LT,Lithuania,2024,Not elsewhere specified,Electricity,0.5694
+LU,Luxembourg,2024,Not elsewhere specified,Electricity,0.716143
+LV,Latvia,2024,Not elsewhere specified,Electricity,0.10662
+MT,Malta,2024,Not elsewhere specified,Electricity,0.10103
+NL,Netherlands,2024,Not elsewhere specified,Electricity,2.1793009999999997
+PL,Poland,2024,Not elsewhere specified,Electricity,5.707752
+PT,Portugal,2024,Not elsewhere specified,Electricity,0.626881
+RO,Romania,2024,Not elsewhere specified,Electricity,0.189393
+SE,Sweden,2024,Not elsewhere specified,Electricity,8.182
+SI,Slovenia,2024,Not elsewhere specified,Electricity,0.45866
+SK,Slovakia,2024,Not elsewhere specified,Electricity,0.762
+AT,Austria,2024,Not elsewhere specified,Natural gas,0.424615
+BE,Belgium,2024,Not elsewhere specified,Natural gas,0.576641
+BG,Bulgaria,2024,Not elsewhere specified,Natural gas,0.16355699999999998
+CY,Cyprus,2024,Not elsewhere specified,Natural gas,0.0
+CZ,Czechia,2024,Not elsewhere specified,Natural gas,0.775106
+DE,Germany,2024,Not elsewhere specified,Natural gas,6.726095
+DK,Denmark,2024,Not elsewhere specified,Natural gas,0.157524
+EE,Estonia,2024,Not elsewhere specified,Natural gas,0.015894
+EL,Greece,2024,Not elsewhere specified,Natural gas,0.11678100000000001
+ES,Spain,2024,Not elsewhere specified,Natural gas,1.34625
+EU27_2020,EU27,2024,Not elsewhere specified,Natural gas,20.451206
+FI,Finland,2024,Not elsewhere specified,Natural gas,0.035819000000000004
+FR,France,2024,Not elsewhere specified,Natural gas,2.207658
+HR,Croatia,2024,Not elsewhere specified,Natural gas,0.114348
+HU,Hungary,2024,Not elsewhere specified,Natural gas,1.04725
+IE,Ireland,2024,Not elsewhere specified,Natural gas,0.509564
+IT,Italy,2024,Not elsewhere specified,Natural gas,1.846676
+LT,Lithuania,2024,Not elsewhere specified,Natural gas,0.073896
+LU,Luxembourg,2024,Not elsewhere specified,Natural gas,0.42009199999999997
+LV,Latvia,2024,Not elsewhere specified,Natural gas,0.014029999999999999
+MT,Malta,2024,Not elsewhere specified,Natural gas,0.0
+NL,Netherlands,2024,Not elsewhere specified,Natural gas,0.882692
+PL,Poland,2024,Not elsewhere specified,Natural gas,1.833779
+PT,Portugal,2024,Not elsewhere specified,Natural gas,0.161182
+RO,Romania,2024,Not elsewhere specified,Natural gas,0.06642100000000001
+SE,Sweden,2024,Not elsewhere specified,Natural gas,0.028546
+SI,Slovenia,2024,Not elsewhere specified,Natural gas,0.253784
+SK,Slovakia,2024,Not elsewhere specified,Natural gas,0.653006
+AT,Austria,2024,Not elsewhere specified,Derived heat,0.085877
+BE,Belgium,2024,Not elsewhere specified,Derived heat,0.00016700000000000002
+BG,Bulgaria,2024,Not elsewhere specified,Derived heat,0.001818
+CY,Cyprus,2024,Not elsewhere specified,Derived heat,0.0
+CZ,Czechia,2024,Not elsewhere specified,Derived heat,0.401349
+DE,Germany,2024,Not elsewhere specified,Derived heat,1.432778
+DK,Denmark,2024,Not elsewhere specified,Derived heat,0.133836
+EE,Estonia,2024,Not elsewhere specified,Derived heat,0.027739
+EL,Greece,2024,Not elsewhere specified,Derived heat,0.0
+ES,Spain,2024,Not elsewhere specified,Derived heat,0.0
+EU27_2020,EU27,2024,Not elsewhere specified,Derived heat,4.131286
+FI,Finland,2024,Not elsewhere specified,Derived heat,0.541389
+FR,France,2024,Not elsewhere specified,Derived heat,0.29326100000000005
+HR,Croatia,2024,Not elsewhere specified,Derived heat,0.066194
+HU,Hungary,2024,Not elsewhere specified,Derived heat,0.0175
+IE,Ireland,2024,Not elsewhere specified,Derived heat,0.0
+IT,Italy,2024,Not elsewhere specified,Derived heat,0.284735
+LT,Lithuania,2024,Not elsewhere specified,Derived heat,0.02
+LU,Luxembourg,2024,Not elsewhere specified,Derived heat,0.001605
+LV,Latvia,2024,Not elsewhere specified,Derived heat,0.073615
+MT,Malta,2024,Not elsewhere specified,Derived heat,0.0
+NL,Netherlands,2024,Not elsewhere specified,Derived heat,0.049842
+PL,Poland,2024,Not elsewhere specified,Derived heat,0.345906
+PT,Portugal,2024,Not elsewhere specified,Derived heat,0.0
+RO,Romania,2024,Not elsewhere specified,Derived heat,0.003508
+SE,Sweden,2024,Not elsewhere specified,Derived heat,0.31392000000000003
+SI,Slovenia,2024,Not elsewhere specified,Derived heat,0.036247
+SK,Slovakia,2024,Not elsewhere specified,Derived heat,0.0
+AT,Austria,2024,Not elsewhere specified,Oil products,0.019568000000000002
+BE,Belgium,2024,Not elsewhere specified,Oil products,2.358825
+BG,Bulgaria,2024,Not elsewhere specified,Oil products,0.01881
+CY,Cyprus,2024,Not elsewhere specified,Oil products,0.033259
+CZ,Czechia,2024,Not elsewhere specified,Oil products,0.225963
+DE,Germany,2024,Not elsewhere specified,Oil products,3.354702
+DK,Denmark,2024,Not elsewhere specified,Oil products,0.045869999999999994
+EE,Estonia,2024,Not elsewhere specified,Oil products,0.031132999999999997
+EL,Greece,2024,Not elsewhere specified,Oil products,0.09110299999999999
+ES,Spain,2024,Not elsewhere specified,Oil products,0.25788900000000003
+EU27_2020,EU27,2024,Not elsewhere specified,Oil products,8.68833
+FI,Finland,2024,Not elsewhere specified,Oil products,0.226966
+FR,France,2024,Not elsewhere specified,Oil products,0.481238
+HR,Croatia,2024,Not elsewhere specified,Oil products,0.040426000000000004
+HU,Hungary,2024,Not elsewhere specified,Oil products,0.049442
+IE,Ireland,2024,Not elsewhere specified,Oil products,0.140047
+IT,Italy,2024,Not elsewhere specified,Oil products,0.246226
+LT,Lithuania,2024,Not elsewhere specified,Oil products,0.027142
+LU,Luxembourg,2024,Not elsewhere specified,Oil products,0.020828
+LV,Latvia,2024,Not elsewhere specified,Oil products,0.007622
+MT,Malta,2024,Not elsewhere specified,Oil products,0.000834
+NL,Netherlands,2024,Not elsewhere specified,Oil products,0.021414000000000002
+PL,Poland,2024,Not elsewhere specified,Oil products,0.192529
+PT,Portugal,2024,Not elsewhere specified,Oil products,0.035293
+RO,Romania,2024,Not elsewhere specified,Oil products,0.082948
+SE,Sweden,2024,Not elsewhere specified,Oil products,0.616162
+SI,Slovenia,2024,Not elsewhere specified,Oil products,0.037628
+SK,Slovakia,2024,Not elsewhere specified,Oil products,0.024463000000000002
+AT,Austria,2024,Not elsewhere specified,Renewables & biofuels,0.103791
+BE,Belgium,2024,Not elsewhere specified,Renewables & biofuels,0.06853400000000001
+BG,Bulgaria,2024,Not elsewhere specified,Renewables & biofuels,0.019058
+CY,Cyprus,2024,Not elsewhere specified,Renewables & biofuels,0.00414
+CZ,Czechia,2024,Not elsewhere specified,Renewables & biofuels,0.029131
+DE,Germany,2024,Not elsewhere specified,Renewables & biofuels,0.8722219999999999
+DK,Denmark,2024,Not elsewhere specified,Renewables & biofuels,0.087952
+EE,Estonia,2024,Not elsewhere specified,Renewables & biofuels,0.042872999999999994
+EL,Greece,2024,Not elsewhere specified,Renewables & biofuels,0.023441
+ES,Spain,2024,Not elsewhere specified,Renewables & biofuels,0.48804000000000003
+EU27_2020,EU27,2024,Not elsewhere specified,Renewables & biofuels,59.209743
+FI,Finland,2024,Not elsewhere specified,Renewables & biofuels,0.021757000000000002
+FR,France,2024,Not elsewhere specified,Renewables & biofuels,0.11202899999999999
+HR,Croatia,2024,Not elsewhere specified,Renewables & biofuels,0.453
+HU,Hungary,2024,Not elsewhere specified,Renewables & biofuels,0.07166700000000001
+IE,Ireland,2024,Not elsewhere specified,Renewables & biofuels,0.0034300000000000003
+IT,Italy,2024,Not elsewhere specified,Renewables & biofuels,0.483186
+LT,Lithuania,2024,Not elsewhere specified,Renewables & biofuels,0.16277799999999998
+LU,Luxembourg,2024,Not elsewhere specified,Renewables & biofuels,0.0
+LV,Latvia,2024,Not elsewhere specified,Renewables & biofuels,0.107727
+MT,Malta,2024,Not elsewhere specified,Renewables & biofuels,0.0
+NL,Netherlands,2024,Not elsewhere specified,Renewables & biofuels,0.515905
+PL,Poland,2024,Not elsewhere specified,Renewables & biofuels,1.215838
+PT,Portugal,2024,Not elsewhere specified,Renewables & biofuels,0.01159
+RO,Romania,2024,Not elsewhere specified,Renewables & biofuels,0.10189100000000001
+SE,Sweden,2024,Not elsewhere specified,Renewables & biofuels,53.995989
+SI,Slovenia,2024,Not elsewhere specified,Renewables & biofuels,0.023496
+SK,Slovakia,2024,Not elsewhere specified,Renewables & biofuels,0.190278
+AT,Austria,2024,Not elsewhere specified,Total,1.9625650000000001
+BE,Belgium,2024,Not elsewhere specified,Total,4.441566
+BG,Bulgaria,2024,Not elsewhere specified,Total,0.9610270000000001
+CY,Cyprus,2024,Not elsewhere specified,Total,0.07797899999999999
+CZ,Czechia,2024,Not elsewhere specified,Total,3.795262
+DE,Germany,2024,Not elsewhere specified,Total,27.22024
+DK,Denmark,2024,Not elsewhere specified,Total,1.217206
+EE,Estonia,2024,Not elsewhere specified,Total,0.267261
+EL,Greece,2024,Not elsewhere specified,Total,1.087623
+ES,Spain,2024,Not elsewhere specified,Total,6.888142
+EU27_2020,EU27,2024,Not elsewhere specified,Total,163.924682
+FI,Finland,2024,Not elsewhere specified,Total,1.768931
+FR,France,2024,Not elsewhere specified,Total,9.821041
+HR,Croatia,2024,Not elsewhere specified,Total,0.966568
+HU,Hungary,2024,Not elsewhere specified,Total,3.424942
+IE,Ireland,2024,Not elsewhere specified,Total,1.5336010000000002
+IT,Italy,2024,Not elsewhere specified,Total,14.521146
+LT,Lithuania,2024,Not elsewhere specified,Total,0.853216
+LU,Luxembourg,2024,Not elsewhere specified,Total,1.1586679999999998
+LV,Latvia,2024,Not elsewhere specified,Total,0.309613
+MT,Malta,2024,Not elsewhere specified,Total,0.10186400000000001
+NL,Netherlands,2024,Not elsewhere specified,Total,3.649154
+PL,Poland,2024,Not elsewhere specified,Total,9.563269
+PT,Portugal,2024,Not elsewhere specified,Total,0.8365410000000001
+RO,Romania,2024,Not elsewhere specified,Total,0.44416100000000003
+SE,Sweden,2024,Not elsewhere specified,Total,64.613536
+SI,Slovenia,2024,Not elsewhere specified,Total,0.8098139999999999
+SK,Slovakia,2024,Not elsewhere specified,Total,1.6297460000000001
+AT,Austria,2024,Not elsewhere specified,Non-renewable waste,0.0
+BE,Belgium,2024,Not elsewhere specified,Non-renewable waste,0.0
+BG,Bulgaria,2024,Not elsewhere specified,Non-renewable waste,0.0
+CY,Cyprus,2024,Not elsewhere specified,Non-renewable waste,0.0
+CZ,Czechia,2024,Not elsewhere specified,Non-renewable waste,0.0
+DE,Germany,2024,Not elsewhere specified,Non-renewable waste,0.00027800000000000004
+DK,Denmark,2024,Not elsewhere specified,Non-renewable waste,0.000252
+EE,Estonia,2024,Not elsewhere specified,Non-renewable waste,0.0
+EL,Greece,2024,Not elsewhere specified,Non-renewable waste,0.0
+ES,Spain,2024,Not elsewhere specified,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Not elsewhere specified,Non-renewable waste,0.21685300000000002
+FI,Finland,2024,Not elsewhere specified,Non-renewable waste,0.0
+FR,France,2024,Not elsewhere specified,Non-renewable waste,9.900000000000001e-05
+HR,Croatia,2024,Not elsewhere specified,Non-renewable waste,0.0
+HU,Hungary,2024,Not elsewhere specified,Non-renewable waste,0.0
+IE,Ireland,2024,Not elsewhere specified,Non-renewable waste,0.0
+IT,Italy,2024,Not elsewhere specified,Non-renewable waste,0.094211
+LT,Lithuania,2024,Not elsewhere specified,Non-renewable waste,0.0
+LU,Luxembourg,2024,Not elsewhere specified,Non-renewable waste,0.0
+LV,Latvia,2024,Not elsewhere specified,Non-renewable waste,0.0
+MT,Malta,2024,Not elsewhere specified,Non-renewable waste,0.0
+NL,Netherlands,2024,Not elsewhere specified,Non-renewable waste,0.0
+PL,Poland,2024,Not elsewhere specified,Non-renewable waste,0.008478
+PT,Portugal,2024,Not elsewhere specified,Non-renewable waste,0.0
+RO,Romania,2024,Not elsewhere specified,Non-renewable waste,0.0
+SE,Sweden,2024,Not elsewhere specified,Non-renewable waste,0.113535
+SI,Slovenia,2024,Not elsewhere specified,Non-renewable waste,0.0
+SK,Slovakia,2024,Not elsewhere specified,Non-renewable waste,0.0
+AT,Austria,2024,"Paper, pulp & printing",Coal & solid fossil,0.253598
+BE,Belgium,2024,"Paper, pulp & printing",Coal & solid fossil,0.109296
+BG,Bulgaria,2024,"Paper, pulp & printing",Coal & solid fossil,0.011699999999999999
+CY,Cyprus,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+CZ,Czechia,2024,"Paper, pulp & printing",Coal & solid fossil,0.212452
+DE,Germany,2024,"Paper, pulp & printing",Coal & solid fossil,1.2766849999999998
+DK,Denmark,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+EE,Estonia,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+EL,Greece,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+ES,Spain,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+EU27_2020,EU27,2024,"Paper, pulp & printing",Coal & solid fossil,3.343424
+FI,Finland,2024,"Paper, pulp & printing",Coal & solid fossil,0.013229
+FR,France,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+HR,Croatia,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+HU,Hungary,2024,"Paper, pulp & printing",Coal & solid fossil,0.22319999999999998
+IE,Ireland,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+IT,Italy,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+LT,Lithuania,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+LU,Luxembourg,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+LV,Latvia,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+MT,Malta,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+NL,Netherlands,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+PL,Poland,2024,"Paper, pulp & printing",Coal & solid fossil,1.213824
+PT,Portugal,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+RO,Romania,2024,"Paper, pulp & printing",Coal & solid fossil,0.000232
+SE,Sweden,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+SI,Slovenia,2024,"Paper, pulp & printing",Coal & solid fossil,0.029207999999999998
+SK,Slovakia,2024,"Paper, pulp & printing",Coal & solid fossil,0.0
+AT,Austria,2024,"Paper, pulp & printing",Electricity,3.8814670000000002
+BE,Belgium,2024,"Paper, pulp & printing",Electricity,1.4842
+BG,Bulgaria,2024,"Paper, pulp & printing",Electricity,0.214411
+CY,Cyprus,2024,"Paper, pulp & printing",Electricity,0.010372999999999999
+CZ,Czechia,2024,"Paper, pulp & printing",Electricity,2.111088
+DE,Germany,2024,"Paper, pulp & printing",Electricity,16.456
+DK,Denmark,2024,"Paper, pulp & printing",Electricity,0.26496
+EE,Estonia,2024,"Paper, pulp & printing",Electricity,0.28189
+EL,Greece,2024,"Paper, pulp & printing",Electricity,0.438064
+ES,Spain,2024,"Paper, pulp & printing",Electricity,5.731259
+EU27_2020,EU27,2024,"Paper, pulp & printing",Electricity,88.826503
+FI,Finland,2024,"Paper, pulp & printing",Electricity,14.044
+FR,France,2024,"Paper, pulp & printing",Electricity,5.894495
+HR,Croatia,2024,"Paper, pulp & printing",Electricity,0.31139999999999995
+HU,Hungary,2024,"Paper, pulp & printing",Electricity,0.889
+IE,Ireland,2024,"Paper, pulp & printing",Electricity,0.08414400000000001
+IT,Italy,2024,"Paper, pulp & printing",Electricity,7.575940999999999
+LT,Lithuania,2024,"Paper, pulp & printing",Electricity,0.2155
+LU,Luxembourg,2024,"Paper, pulp & printing",Electricity,0.050053
+LV,Latvia,2024,"Paper, pulp & printing",Electricity,0.024988
+MT,Malta,2024,"Paper, pulp & printing",Electricity,0.042475
+NL,Netherlands,2024,"Paper, pulp & printing",Electricity,1.7530299999999999
+PL,Poland,2024,"Paper, pulp & printing",Electricity,4.965838
+PT,Portugal,2024,"Paper, pulp & printing",Electricity,3.0990949999999997
+RO,Romania,2024,"Paper, pulp & printing",Electricity,0.603578
+SE,Sweden,2024,"Paper, pulp & printing",Electricity,17.031
+SI,Slovenia,2024,"Paper, pulp & printing",Electricity,0.518254
+SK,Slovakia,2024,"Paper, pulp & printing",Electricity,0.85
+AT,Austria,2024,"Paper, pulp & printing",Natural gas,3.970454
+BE,Belgium,2024,"Paper, pulp & printing",Natural gas,1.315947
+BG,Bulgaria,2024,"Paper, pulp & printing",Natural gas,0.206998
+CY,Cyprus,2024,"Paper, pulp & printing",Natural gas,0.0
+CZ,Czechia,2024,"Paper, pulp & printing",Natural gas,0.8709880000000001
+DE,Germany,2024,"Paper, pulp & printing",Natural gas,18.918839
+DK,Denmark,2024,"Paper, pulp & printing",Natural gas,0.224751
+EE,Estonia,2024,"Paper, pulp & printing",Natural gas,0.130132
+EL,Greece,2024,"Paper, pulp & printing",Natural gas,0.316887
+ES,Spain,2024,"Paper, pulp & printing",Natural gas,8.07625
+EU27_2020,EU27,2024,"Paper, pulp & printing",Natural gas,69.14632399999999
+FI,Finland,2024,"Paper, pulp & printing",Natural gas,2.599781
+FR,France,2024,"Paper, pulp & printing",Natural gas,6.991796
+HR,Croatia,2024,"Paper, pulp & printing",Natural gas,0.5240119999999999
+HU,Hungary,2024,"Paper, pulp & printing",Natural gas,0.63275
+IE,Ireland,2024,"Paper, pulp & printing",Natural gas,0.052493000000000005
+IT,Italy,2024,"Paper, pulp & printing",Natural gas,14.607353999999999
+LT,Lithuania,2024,"Paper, pulp & printing",Natural gas,0.11704300000000001
+LU,Luxembourg,2024,"Paper, pulp & printing",Natural gas,0.029168
+LV,Latvia,2024,"Paper, pulp & printing",Natural gas,0.021867
+MT,Malta,2024,"Paper, pulp & printing",Natural gas,0.0
+NL,Netherlands,2024,"Paper, pulp & printing",Natural gas,2.942476
+PL,Poland,2024,"Paper, pulp & printing",Natural gas,2.749571
+PT,Portugal,2024,"Paper, pulp & printing",Natural gas,1.703819
+RO,Romania,2024,"Paper, pulp & printing",Natural gas,0.811016
+SE,Sweden,2024,"Paper, pulp & printing",Natural gas,0.10537
+SI,Slovenia,2024,"Paper, pulp & printing",Natural gas,0.8960589999999999
+SK,Slovakia,2024,"Paper, pulp & printing",Natural gas,0.330503
+AT,Austria,2024,"Paper, pulp & printing",Derived heat,0.09163500000000001
+BE,Belgium,2024,"Paper, pulp & printing",Derived heat,0.0
+BG,Bulgaria,2024,"Paper, pulp & printing",Derived heat,0.00466
+CY,Cyprus,2024,"Paper, pulp & printing",Derived heat,0.0
+CZ,Czechia,2024,"Paper, pulp & printing",Derived heat,0.355342
+DE,Germany,2024,"Paper, pulp & printing",Derived heat,6.537778
+DK,Denmark,2024,"Paper, pulp & printing",Derived heat,0.035597000000000004
+EE,Estonia,2024,"Paper, pulp & printing",Derived heat,0.01964
+EL,Greece,2024,"Paper, pulp & printing",Derived heat,0.0
+ES,Spain,2024,"Paper, pulp & printing",Derived heat,0.0
+EU27_2020,EU27,2024,"Paper, pulp & printing",Derived heat,16.693728
+FI,Finland,2024,"Paper, pulp & printing",Derived heat,3.058611
+FR,France,2024,"Paper, pulp & printing",Derived heat,3.542783
+HR,Croatia,2024,"Paper, pulp & printing",Derived heat,0.003194
+HU,Hungary,2024,"Paper, pulp & printing",Derived heat,0.14222200000000002
+IE,Ireland,2024,"Paper, pulp & printing",Derived heat,0.0
+IT,Italy,2024,"Paper, pulp & printing",Derived heat,0.587134
+LT,Lithuania,2024,"Paper, pulp & printing",Derived heat,0.013333
+LU,Luxembourg,2024,"Paper, pulp & printing",Derived heat,0.0
+LV,Latvia,2024,"Paper, pulp & printing",Derived heat,0.000973
+MT,Malta,2024,"Paper, pulp & printing",Derived heat,0.0
+NL,Netherlands,2024,"Paper, pulp & printing",Derived heat,0.06989400000000001
+PL,Poland,2024,"Paper, pulp & printing",Derived heat,0.707216
+PT,Portugal,2024,"Paper, pulp & printing",Derived heat,0.31238900000000003
+RO,Romania,2024,"Paper, pulp & printing",Derived heat,0.25701
+SE,Sweden,2024,"Paper, pulp & printing",Derived heat,0.839999
+SI,Slovenia,2024,"Paper, pulp & printing",Derived heat,0.0015400000000000001
+SK,Slovakia,2024,"Paper, pulp & printing",Derived heat,0.112778
+AT,Austria,2024,"Paper, pulp & printing",Oil products,0.051321
+BE,Belgium,2024,"Paper, pulp & printing",Oil products,0.10935800000000001
+BG,Bulgaria,2024,"Paper, pulp & printing",Oil products,0.004458999999999999
+CY,Cyprus,2024,"Paper, pulp & printing",Oil products,0.007641
+CZ,Czechia,2024,"Paper, pulp & printing",Oil products,0.080389
+DE,Germany,2024,"Paper, pulp & printing",Oil products,0.295466
+DK,Denmark,2024,"Paper, pulp & printing",Oil products,0.10528
+EE,Estonia,2024,"Paper, pulp & printing",Oil products,0.018528
+EL,Greece,2024,"Paper, pulp & printing",Oil products,0.15418600000000002
+ES,Spain,2024,"Paper, pulp & printing",Oil products,0.5801649999999999
+EU27_2020,EU27,2024,"Paper, pulp & printing",Oil products,7.131797
+FI,Finland,2024,"Paper, pulp & printing",Oil products,1.111755
+FR,France,2024,"Paper, pulp & printing",Oil products,0.48365800000000003
+HR,Croatia,2024,"Paper, pulp & printing",Oil products,0.017654
+HU,Hungary,2024,"Paper, pulp & printing",Oil products,0.029178000000000003
+IE,Ireland,2024,"Paper, pulp & printing",Oil products,0.011458
+IT,Italy,2024,"Paper, pulp & printing",Oil products,1.731664
+LT,Lithuania,2024,"Paper, pulp & printing",Oil products,0.002462
+LU,Luxembourg,2024,"Paper, pulp & printing",Oil products,0.000484
+LV,Latvia,2024,"Paper, pulp & printing",Oil products,0.00878
+MT,Malta,2024,"Paper, pulp & printing",Oil products,0.005027
+NL,Netherlands,2024,"Paper, pulp & printing",Oil products,0.002511
+PL,Poland,2024,"Paper, pulp & printing",Oil products,0.372394
+PT,Portugal,2024,"Paper, pulp & printing",Oil products,0.316093
+RO,Romania,2024,"Paper, pulp & printing",Oil products,0.004019
+SE,Sweden,2024,"Paper, pulp & printing",Oil products,1.609304
+SI,Slovenia,2024,"Paper, pulp & printing",Oil products,0.018563
+SK,Slovakia,2024,"Paper, pulp & printing",Oil products,0.0
+AT,Austria,2024,"Paper, pulp & printing",Renewables & biofuels,9.352775
+BE,Belgium,2024,"Paper, pulp & printing",Renewables & biofuels,3.1197220000000003
+BG,Bulgaria,2024,"Paper, pulp & printing",Renewables & biofuels,1.0770899999999999
+CY,Cyprus,2024,"Paper, pulp & printing",Renewables & biofuels,6.7e-05
+CZ,Czechia,2024,"Paper, pulp & printing",Renewables & biofuels,4.206783000000001
+DE,Germany,2024,"Paper, pulp & printing",Renewables & biofuels,8.114814
+DK,Denmark,2024,"Paper, pulp & printing",Renewables & biofuels,0.09398000000000001
+EE,Estonia,2024,"Paper, pulp & printing",Renewables & biofuels,0.481107
+EL,Greece,2024,"Paper, pulp & printing",Renewables & biofuels,0.035355
+ES,Spain,2024,"Paper, pulp & printing",Renewables & biofuels,7.2161729999999995
+EU27_2020,EU27,2024,"Paper, pulp & printing",Renewables & biofuels,104.484842
+FI,Finland,2024,"Paper, pulp & printing",Renewables & biofuels,38.661171
+FR,France,2024,"Paper, pulp & printing",Renewables & biofuels,8.794846999999999
+HR,Croatia,2024,"Paper, pulp & printing",Renewables & biofuels,0.018944
+HU,Hungary,2024,"Paper, pulp & printing",Renewables & biofuels,0.39
+IE,Ireland,2024,"Paper, pulp & printing",Renewables & biofuels,0.0005859999999999999
+IT,Italy,2024,"Paper, pulp & printing",Renewables & biofuels,0.069699
+LT,Lithuania,2024,"Paper, pulp & printing",Renewables & biofuels,0.23472200000000001
+LU,Luxembourg,2024,"Paper, pulp & printing",Renewables & biofuels,0.0
+LV,Latvia,2024,"Paper, pulp & printing",Renewables & biofuels,0.004873000000000001
+MT,Malta,2024,"Paper, pulp & printing",Renewables & biofuels,0.0
+NL,Netherlands,2024,"Paper, pulp & printing",Renewables & biofuels,0.10559099999999999
+PL,Poland,2024,"Paper, pulp & printing",Renewables & biofuels,7.725613
+PT,Portugal,2024,"Paper, pulp & printing",Renewables & biofuels,11.437593999999999
+RO,Romania,2024,"Paper, pulp & printing",Renewables & biofuels,0.039181
+SE,Sweden,2024,"Paper, pulp & printing",Renewables & biofuels,0.569071
+SI,Slovenia,2024,"Paper, pulp & printing",Renewables & biofuels,0.042862000000000004
+SK,Slovakia,2024,"Paper, pulp & printing",Renewables & biofuels,2.692222
+AT,Austria,2024,"Paper, pulp & printing",Total,17.848442
+BE,Belgium,2024,"Paper, pulp & printing",Total,6.391412999999999
+BG,Bulgaria,2024,"Paper, pulp & printing",Total,1.519318
+CY,Cyprus,2024,"Paper, pulp & printing",Total,0.018081
+CZ,Czechia,2024,"Paper, pulp & printing",Total,7.837042
+DE,Germany,2024,"Paper, pulp & printing",Total,53.108193
+DK,Denmark,2024,"Paper, pulp & printing",Total,0.725074
+EE,Estonia,2024,"Paper, pulp & printing",Total,0.931297
+EL,Greece,2024,"Paper, pulp & printing",Total,0.944491
+ES,Spain,2024,"Paper, pulp & printing",Total,22.049402999999998
+EU27_2020,EU27,2024,"Paper, pulp & printing",Total,293.733004
+FI,Finland,2024,"Paper, pulp & printing",Total,60.101448
+FR,France,2024,"Paper, pulp & printing",Total,25.875287
+HR,Croatia,2024,"Paper, pulp & printing",Total,0.875205
+HU,Hungary,2024,"Paper, pulp & printing",Total,2.900239
+IE,Ireland,2024,"Paper, pulp & printing",Total,0.148681
+IT,Italy,2024,"Paper, pulp & printing",Total,24.571792000000002
+LT,Lithuania,2024,"Paper, pulp & printing",Total,0.583061
+LU,Luxembourg,2024,"Paper, pulp & printing",Total,0.079704
+LV,Latvia,2024,"Paper, pulp & printing",Total,0.061482
+MT,Malta,2024,"Paper, pulp & printing",Total,0.047502
+NL,Netherlands,2024,"Paper, pulp & printing",Total,4.881576
+PL,Poland,2024,"Paper, pulp & printing",Total,17.956202
+PT,Portugal,2024,"Paper, pulp & printing",Total,16.868991
+RO,Romania,2024,"Paper, pulp & printing",Total,1.7623469999999999
+SE,Sweden,2024,"Paper, pulp & printing",Total,20.154743999999997
+SI,Slovenia,2024,"Paper, pulp & printing",Total,1.5064860000000002
+SK,Slovakia,2024,"Paper, pulp & printing",Total,3.985503
+AT,Austria,2024,"Paper, pulp & printing",Non-renewable waste,0.24719300000000002
+BE,Belgium,2024,"Paper, pulp & printing",Non-renewable waste,0.25288900000000003
+BG,Bulgaria,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+CY,Cyprus,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+CZ,Czechia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+DE,Germany,2024,"Paper, pulp & printing",Non-renewable waste,1.5086110000000001
+DK,Denmark,2024,"Paper, pulp & printing",Non-renewable waste,0.000505
+EE,Estonia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+EL,Greece,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+ES,Spain,2024,"Paper, pulp & printing",Non-renewable waste,0.445556
+EU27_2020,EU27,2024,"Paper, pulp & printing",Non-renewable waste,3.615704
+FI,Finland,2024,"Paper, pulp & printing",Non-renewable waste,0.122222
+FR,France,2024,"Paper, pulp & printing",Non-renewable waste,0.167707
+HR,Croatia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+HU,Hungary,2024,"Paper, pulp & printing",Non-renewable waste,0.593889
+IE,Ireland,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+IT,Italy,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+LT,Lithuania,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+LU,Luxembourg,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+LV,Latvia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+MT,Malta,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+NL,Netherlands,2024,"Paper, pulp & printing",Non-renewable waste,0.008073
+PL,Poland,2024,"Paper, pulp & printing",Non-renewable waste,0.221748
+PT,Portugal,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+RO,Romania,2024,"Paper, pulp & printing",Non-renewable waste,0.047311
+SE,Sweden,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+SI,Slovenia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+SK,Slovakia,2024,"Paper, pulp & printing",Non-renewable waste,0.0
+AT,Austria,2024,Transport equipment,Coal & solid fossil,0.0
+BE,Belgium,2024,Transport equipment,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Transport equipment,Coal & solid fossil,0.0
+CY,Cyprus,2024,Transport equipment,Coal & solid fossil,0.0
+CZ,Czechia,2024,Transport equipment,Coal & solid fossil,0.026582
+DE,Germany,2024,Transport equipment,Coal & solid fossil,0.335086
+DK,Denmark,2024,Transport equipment,Coal & solid fossil,0.0
+EE,Estonia,2024,Transport equipment,Coal & solid fossil,0.0
+EL,Greece,2024,Transport equipment,Coal & solid fossil,0.0
+ES,Spain,2024,Transport equipment,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Transport equipment,Coal & solid fossil,0.434313
+FI,Finland,2024,Transport equipment,Coal & solid fossil,0.0
+FR,France,2024,Transport equipment,Coal & solid fossil,0.0
+HR,Croatia,2024,Transport equipment,Coal & solid fossil,0.0
+HU,Hungary,2024,Transport equipment,Coal & solid fossil,0.0
+IE,Ireland,2024,Transport equipment,Coal & solid fossil,0.0
+IT,Italy,2024,Transport equipment,Coal & solid fossil,0.0
+LT,Lithuania,2024,Transport equipment,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Transport equipment,Coal & solid fossil,0.0
+LV,Latvia,2024,Transport equipment,Coal & solid fossil,2.6e-05
+MT,Malta,2024,Transport equipment,Coal & solid fossil,0.0
+NL,Netherlands,2024,Transport equipment,Coal & solid fossil,0.0
+PL,Poland,2024,Transport equipment,Coal & solid fossil,0.067149
+PT,Portugal,2024,Transport equipment,Coal & solid fossil,0.0
+RO,Romania,2024,Transport equipment,Coal & solid fossil,0.0
+SE,Sweden,2024,Transport equipment,Coal & solid fossil,0.0
+SI,Slovenia,2024,Transport equipment,Coal & solid fossil,0.0
+SK,Slovakia,2024,Transport equipment,Coal & solid fossil,0.00547
+AT,Austria,2024,Transport equipment,Electricity,0.7041069999999999
+BE,Belgium,2024,Transport equipment,Electricity,0.5122000000000001
+BG,Bulgaria,2024,Transport equipment,Electricity,0.15867699999999998
+CY,Cyprus,2024,Transport equipment,Electricity,0.002019
+CZ,Czechia,2024,Transport equipment,Electricity,3.3762820000000002
+DE,Germany,2024,Transport equipment,Electricity,13.704
+DK,Denmark,2024,Transport equipment,Electricity,0.091955
+EE,Estonia,2024,Transport equipment,Electricity,0.040119999999999996
+EL,Greece,2024,Transport equipment,Electricity,0.065196
+ES,Spain,2024,Transport equipment,Electricity,3.97123
+EU27_2020,EU27,2024,Transport equipment,Electricity,43.938248
+FI,Finland,2024,Transport equipment,Electricity,0.259
+FR,France,2024,Transport equipment,Electricity,5.87338
+HR,Croatia,2024,Transport equipment,Electricity,0.0636
+HU,Hungary,2024,Transport equipment,Electricity,1.774
+IE,Ireland,2024,Transport equipment,Electricity,0.034538
+IT,Italy,2024,Transport equipment,Electricity,3.652463
+LT,Lithuania,2024,Transport equipment,Electricity,0.0635
+LU,Luxembourg,2024,Transport equipment,Electricity,0.005355
+LV,Latvia,2024,Transport equipment,Electricity,0.031643
+MT,Malta,2024,Transport equipment,Electricity,0.02241
+NL,Netherlands,2024,Transport equipment,Electricity,0.431218
+PL,Poland,2024,Transport equipment,Electricity,3.323269
+PT,Portugal,2024,Transport equipment,Electricity,0.706904
+RO,Romania,2024,Transport equipment,Electricity,1.831524
+SE,Sweden,2024,Transport equipment,Electricity,1.824
+SI,Slovenia,2024,Transport equipment,Electricity,0.189658
+SK,Slovakia,2024,Transport equipment,Electricity,1.226
+AT,Austria,2024,Transport equipment,Natural gas,0.21386000000000002
+BE,Belgium,2024,Transport equipment,Natural gas,0.360448
+BG,Bulgaria,2024,Transport equipment,Natural gas,0.067606
+CY,Cyprus,2024,Transport equipment,Natural gas,0.0
+CZ,Czechia,2024,Transport equipment,Natural gas,2.10717
+DE,Germany,2024,Transport equipment,Natural gas,8.848813
+DK,Denmark,2024,Transport equipment,Natural gas,0.031261
+EE,Estonia,2024,Transport equipment,Natural gas,0.045695
+EL,Greece,2024,Transport equipment,Natural gas,0.0
+ES,Spain,2024,Transport equipment,Natural gas,1.763
+EU27_2020,EU27,2024,Transport equipment,Natural gas,25.263227999999998
+FI,Finland,2024,Transport equipment,Natural gas,0.013025
+FR,France,2024,Transport equipment,Natural gas,3.1963719999999998
+HR,Croatia,2024,Transport equipment,Natural gas,0.025853
+HU,Hungary,2024,Transport equipment,Natural gas,0.7615
+IE,Ireland,2024,Transport equipment,Natural gas,0.019734
+IT,Italy,2024,Transport equipment,Natural gas,3.964376
+LT,Lithuania,2024,Transport equipment,Natural gas,0.01463
+LU,Luxembourg,2024,Transport equipment,Natural gas,0.002971
+LV,Latvia,2024,Transport equipment,Natural gas,0.009074
+MT,Malta,2024,Transport equipment,Natural gas,0.0
+NL,Netherlands,2024,Transport equipment,Natural gas,0.34193799999999996
+PL,Poland,2024,Transport equipment,Natural gas,1.285366
+PT,Portugal,2024,Transport equipment,Natural gas,0.24748599999999998
+RO,Romania,2024,Transport equipment,Natural gas,1.125787
+SE,Sweden,2024,Transport equipment,Natural gas,0.036686
+SI,Slovenia,2024,Transport equipment,Natural gas,0.079321
+SK,Slovakia,2024,Transport equipment,Natural gas,0.701256
+AT,Austria,2024,Transport equipment,Derived heat,0.192548
+BE,Belgium,2024,Transport equipment,Derived heat,0.009472
+BG,Bulgaria,2024,Transport equipment,Derived heat,4.2000000000000004e-05
+CY,Cyprus,2024,Transport equipment,Derived heat,0.0
+CZ,Czechia,2024,Transport equipment,Derived heat,0.455518
+DE,Germany,2024,Transport equipment,Derived heat,2.2775
+DK,Denmark,2024,Transport equipment,Derived heat,0.022762
+EE,Estonia,2024,Transport equipment,Derived heat,0.004783000000000001
+EL,Greece,2024,Transport equipment,Derived heat,0.0
+ES,Spain,2024,Transport equipment,Derived heat,0.0
+EU27_2020,EU27,2024,Transport equipment,Derived heat,5.188805
+FI,Finland,2024,Transport equipment,Derived heat,0.2925
+FR,France,2024,Transport equipment,Derived heat,0.239469
+HR,Croatia,2024,Transport equipment,Derived heat,0.0
+HU,Hungary,2024,Transport equipment,Derived heat,0.11944400000000001
+IE,Ireland,2024,Transport equipment,Derived heat,0.0
+IT,Italy,2024,Transport equipment,Derived heat,0.042786000000000005
+LT,Lithuania,2024,Transport equipment,Derived heat,0.002222
+LU,Luxembourg,2024,Transport equipment,Derived heat,0.0
+LV,Latvia,2024,Transport equipment,Derived heat,0.001701
+MT,Malta,2024,Transport equipment,Derived heat,0.0
+NL,Netherlands,2024,Transport equipment,Derived heat,0.006416000000000001
+PL,Poland,2024,Transport equipment,Derived heat,0.348788
+PT,Portugal,2024,Transport equipment,Derived heat,0.0
+RO,Romania,2024,Transport equipment,Derived heat,0.621518
+SE,Sweden,2024,Transport equipment,Derived heat,0.509931
+SI,Slovenia,2024,Transport equipment,Derived heat,0.0008489999999999999
+SK,Slovakia,2024,Transport equipment,Derived heat,0.040555999999999995
+AT,Austria,2024,Transport equipment,Oil products,0.066804
+BE,Belgium,2024,Transport equipment,Oil products,0.03225
+BG,Bulgaria,2024,Transport equipment,Oil products,0.005784
+CY,Cyprus,2024,Transport equipment,Oil products,0.000653
+CZ,Czechia,2024,Transport equipment,Oil products,0.069417
+DE,Germany,2024,Transport equipment,Oil products,0.650498
+DK,Denmark,2024,Transport equipment,Oil products,0.011026
+EE,Estonia,2024,Transport equipment,Oil products,0.001193
+EL,Greece,2024,Transport equipment,Oil products,0.017884
+ES,Spain,2024,Transport equipment,Oil products,0.138559
+EU27_2020,EU27,2024,Transport equipment,Oil products,1.8452149999999998
+FI,Finland,2024,Transport equipment,Oil products,0.046783
+FR,France,2024,Transport equipment,Oil products,0.131073
+HR,Croatia,2024,Transport equipment,Oil products,0.008305
+HU,Hungary,2024,Transport equipment,Oil products,0.024721
+IE,Ireland,2024,Transport equipment,Oil products,0.008728999999999999
+IT,Italy,2024,Transport equipment,Oil products,0.0
+LT,Lithuania,2024,Transport equipment,Oil products,0.003576
+LU,Luxembourg,2024,Transport equipment,Oil products,0.0019590000000000002
+LV,Latvia,2024,Transport equipment,Oil products,0.007308
+MT,Malta,2024,Transport equipment,Oil products,4.9000000000000005e-05
+NL,Netherlands,2024,Transport equipment,Oil products,0.003346
+PL,Poland,2024,Transport equipment,Oil products,0.25135
+PT,Portugal,2024,Transport equipment,Oil products,0.078519
+RO,Romania,2024,Transport equipment,Oil products,0.047177
+SE,Sweden,2024,Transport equipment,Oil products,0.18604400000000001
+SI,Slovenia,2024,Transport equipment,Oil products,0.027226
+SK,Slovakia,2024,Transport equipment,Oil products,0.024982
+AT,Austria,2024,Transport equipment,Renewables & biofuels,0.019687999999999997
+BE,Belgium,2024,Transport equipment,Renewables & biofuels,0.013888999999999999
+BG,Bulgaria,2024,Transport equipment,Renewables & biofuels,3.2e-05
+CY,Cyprus,2024,Transport equipment,Renewables & biofuels,0.000592
+CZ,Czechia,2024,Transport equipment,Renewables & biofuels,0.0033079999999999997
+DE,Germany,2024,Transport equipment,Renewables & biofuels,0.089722
+DK,Denmark,2024,Transport equipment,Renewables & biofuels,0.0076029999999999995
+EE,Estonia,2024,Transport equipment,Renewables & biofuels,0.004523
+EL,Greece,2024,Transport equipment,Renewables & biofuels,0.0
+ES,Spain,2024,Transport equipment,Renewables & biofuels,0.005823
+EU27_2020,EU27,2024,Transport equipment,Renewables & biofuels,2.648863
+FI,Finland,2024,Transport equipment,Renewables & biofuels,0.027312
+FR,France,2024,Transport equipment,Renewables & biofuels,2.357438
+HR,Croatia,2024,Transport equipment,Renewables & biofuels,5.6e-05
+HU,Hungary,2024,Transport equipment,Renewables & biofuels,0.0025
+IE,Ireland,2024,Transport equipment,Renewables & biofuels,0.000321
+IT,Italy,2024,Transport equipment,Renewables & biofuels,0.0
+LT,Lithuania,2024,Transport equipment,Renewables & biofuels,0.0005560000000000001
+LU,Luxembourg,2024,Transport equipment,Renewables & biofuels,0.0
+LV,Latvia,2024,Transport equipment,Renewables & biofuels,0.00133
+MT,Malta,2024,Transport equipment,Renewables & biofuels,0.0
+NL,Netherlands,2024,Transport equipment,Renewables & biofuels,0.0
+PL,Poland,2024,Transport equipment,Renewables & biofuels,0.021429
+PT,Portugal,2024,Transport equipment,Renewables & biofuels,0.003879
+RO,Romania,2024,Transport equipment,Renewables & biofuels,0.014117000000000001
+SE,Sweden,2024,Transport equipment,Renewables & biofuels,0.073223
+SI,Slovenia,2024,Transport equipment,Renewables & biofuels,0.00041099999999999996
+SK,Slovakia,2024,Transport equipment,Renewables & biofuels,0.001111
+AT,Austria,2024,Transport equipment,Total,1.1970070000000002
+BE,Belgium,2024,Transport equipment,Total,0.9282590000000001
+BG,Bulgaria,2024,Transport equipment,Total,0.232141
+CY,Cyprus,2024,Transport equipment,Total,0.003264
+CZ,Czechia,2024,Transport equipment,Total,6.038277
+DE,Germany,2024,Transport equipment,Total,25.905618999999998
+DK,Denmark,2024,Transport equipment,Total,0.16467500000000002
+EE,Estonia,2024,Transport equipment,Total,0.096314
+EL,Greece,2024,Transport equipment,Total,0.08308
+ES,Spain,2024,Transport equipment,Total,5.878612
+EU27_2020,EU27,2024,Transport equipment,Total,79.319878
+FI,Finland,2024,Transport equipment,Total,0.63862
+FR,France,2024,Transport equipment,Total,11.798816
+HR,Croatia,2024,Transport equipment,Total,0.097813
+HU,Hungary,2024,Transport equipment,Total,2.682165
+IE,Ireland,2024,Transport equipment,Total,0.063323
+IT,Italy,2024,Transport equipment,Total,7.659625
+LT,Lithuania,2024,Transport equipment,Total,0.08448399999999999
+LU,Luxembourg,2024,Transport equipment,Total,0.010285
+LV,Latvia,2024,Transport equipment,Total,0.051082
+MT,Malta,2024,Transport equipment,Total,0.022459
+NL,Netherlands,2024,Transport equipment,Total,0.782918
+PL,Poland,2024,Transport equipment,Total,5.297356
+PT,Portugal,2024,Transport equipment,Total,1.036788
+RO,Romania,2024,Transport equipment,Total,3.640173
+SE,Sweden,2024,Transport equipment,Total,2.629884
+SI,Slovenia,2024,Transport equipment,Total,0.297465
+SK,Slovakia,2024,Transport equipment,Total,1.999374
+AT,Austria,2024,Transport equipment,Non-renewable waste,0.0
+BE,Belgium,2024,Transport equipment,Non-renewable waste,0.0
+BG,Bulgaria,2024,Transport equipment,Non-renewable waste,0.0
+CY,Cyprus,2024,Transport equipment,Non-renewable waste,0.0
+CZ,Czechia,2024,Transport equipment,Non-renewable waste,0.0
+DE,Germany,2024,Transport equipment,Non-renewable waste,0.0
+DK,Denmark,2024,Transport equipment,Non-renewable waste,6.7e-05
+EE,Estonia,2024,Transport equipment,Non-renewable waste,0.0
+EL,Greece,2024,Transport equipment,Non-renewable waste,0.0
+ES,Spain,2024,Transport equipment,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Transport equipment,Non-renewable waste,0.001203
+FI,Finland,2024,Transport equipment,Non-renewable waste,0.0
+FR,France,2024,Transport equipment,Non-renewable waste,0.001083
+HR,Croatia,2024,Transport equipment,Non-renewable waste,0.0
+HU,Hungary,2024,Transport equipment,Non-renewable waste,0.0
+IE,Ireland,2024,Transport equipment,Non-renewable waste,0.0
+IT,Italy,2024,Transport equipment,Non-renewable waste,0.0
+LT,Lithuania,2024,Transport equipment,Non-renewable waste,0.0
+LU,Luxembourg,2024,Transport equipment,Non-renewable waste,0.0
+LV,Latvia,2024,Transport equipment,Non-renewable waste,0.0
+MT,Malta,2024,Transport equipment,Non-renewable waste,0.0
+NL,Netherlands,2024,Transport equipment,Non-renewable waste,0.0
+PL,Poland,2024,Transport equipment,Non-renewable waste,4e-06
+PT,Portugal,2024,Transport equipment,Non-renewable waste,0.0
+RO,Romania,2024,Transport equipment,Non-renewable waste,4.9000000000000005e-05
+SE,Sweden,2024,Transport equipment,Non-renewable waste,0.0
+SI,Slovenia,2024,Transport equipment,Non-renewable waste,0.0
+SK,Slovakia,2024,Transport equipment,Non-renewable waste,0.0
+AT,Austria,2024,Textiles & leather,Coal & solid fossil,0.0
+BE,Belgium,2024,Textiles & leather,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Textiles & leather,Coal & solid fossil,0.00046600000000000005
+CY,Cyprus,2024,Textiles & leather,Coal & solid fossil,0.0
+CZ,Czechia,2024,Textiles & leather,Coal & solid fossil,0.003552
+DE,Germany,2024,Textiles & leather,Coal & solid fossil,0.0
+DK,Denmark,2024,Textiles & leather,Coal & solid fossil,0.0
+EE,Estonia,2024,Textiles & leather,Coal & solid fossil,0.0
+EL,Greece,2024,Textiles & leather,Coal & solid fossil,0.0
+ES,Spain,2024,Textiles & leather,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Textiles & leather,Coal & solid fossil,0.06495000000000001
+FI,Finland,2024,Textiles & leather,Coal & solid fossil,0.0
+FR,France,2024,Textiles & leather,Coal & solid fossil,0.0
+HR,Croatia,2024,Textiles & leather,Coal & solid fossil,0.0
+HU,Hungary,2024,Textiles & leather,Coal & solid fossil,0.0
+IE,Ireland,2024,Textiles & leather,Coal & solid fossil,0.0
+IT,Italy,2024,Textiles & leather,Coal & solid fossil,0.0
+LT,Lithuania,2024,Textiles & leather,Coal & solid fossil,0.002791
+LU,Luxembourg,2024,Textiles & leather,Coal & solid fossil,0.0
+LV,Latvia,2024,Textiles & leather,Coal & solid fossil,0.004029
+MT,Malta,2024,Textiles & leather,Coal & solid fossil,0.0
+NL,Netherlands,2024,Textiles & leather,Coal & solid fossil,0.0
+PL,Poland,2024,Textiles & leather,Coal & solid fossil,0.054112
+PT,Portugal,2024,Textiles & leather,Coal & solid fossil,0.0
+RO,Romania,2024,Textiles & leather,Coal & solid fossil,0.0
+SE,Sweden,2024,Textiles & leather,Coal & solid fossil,0.0
+SI,Slovenia,2024,Textiles & leather,Coal & solid fossil,0.0
+SK,Slovakia,2024,Textiles & leather,Coal & solid fossil,0.0
+AT,Austria,2024,Textiles & leather,Electricity,0.20183299999999998
+BE,Belgium,2024,Textiles & leather,Electricity,0.5868
+BG,Bulgaria,2024,Textiles & leather,Electricity,0.217762
+CY,Cyprus,2024,Textiles & leather,Electricity,0.005612
+CZ,Czechia,2024,Textiles & leather,Electricity,0.57065
+DE,Germany,2024,Textiles & leather,Electricity,1.541
+DK,Denmark,2024,Textiles & leather,Electricity,0.118756
+EE,Estonia,2024,Textiles & leather,Electricity,0.035351999999999995
+EL,Greece,2024,Textiles & leather,Electricity,0.473922
+ES,Spain,2024,Textiles & leather,Electricity,1.33417
+EU27_2020,EU27,2024,Textiles & leather,Electricity,13.957003
+FI,Finland,2024,Textiles & leather,Electricity,0.137
+FR,France,2024,Textiles & leather,Electricity,1.111136
+HR,Croatia,2024,Textiles & leather,Electricity,0.1071
+HU,Hungary,2024,Textiles & leather,Electricity,0.164
+IE,Ireland,2024,Textiles & leather,Electricity,0.029993
+IT,Italy,2024,Textiles & leather,Electricity,4.265149
+LT,Lithuania,2024,Textiles & leather,Electricity,0.1759
+LU,Luxembourg,2024,Textiles & leather,Electricity,0.014154
+LV,Latvia,2024,Textiles & leather,Electricity,0.019667
+MT,Malta,2024,Textiles & leather,Electricity,0.023722999999999998
+NL,Netherlands,2024,Textiles & leather,Electricity,0.37738700000000003
+PL,Poland,2024,Textiles & leather,Electricity,0.497062
+PT,Portugal,2024,Textiles & leather,Electricity,1.182365
+RO,Romania,2024,Textiles & leather,Electricity,0.370411
+SE,Sweden,2024,Textiles & leather,Electricity,0.192
+SI,Slovenia,2024,Textiles & leather,Electricity,0.07209900000000001
+SK,Slovakia,2024,Textiles & leather,Electricity,0.132
+AT,Austria,2024,Textiles & leather,Natural gas,0.322849
+BE,Belgium,2024,Textiles & leather,Natural gas,0.674014
+BG,Bulgaria,2024,Textiles & leather,Natural gas,0.160698
+CY,Cyprus,2024,Textiles & leather,Natural gas,0.0
+CZ,Czechia,2024,Textiles & leather,Natural gas,0.8676
+DE,Germany,2024,Textiles & leather,Natural gas,1.8013460000000001
+DK,Denmark,2024,Textiles & leather,Natural gas,0.059049
+EE,Estonia,2024,Textiles & leather,Natural gas,0.00298
+EL,Greece,2024,Textiles & leather,Natural gas,0.17588800000000002
+ES,Spain,2024,Textiles & leather,Natural gas,1.25775
+EU27_2020,EU27,2024,Textiles & leather,Natural gas,15.382433
+FI,Finland,2024,Textiles & leather,Natural gas,0.032313
+FR,France,2024,Textiles & leather,Natural gas,1.0038099999999999
+HR,Croatia,2024,Textiles & leather,Natural gas,0.063637
+HU,Hungary,2024,Textiles & leather,Natural gas,0.10475
+IE,Ireland,2024,Textiles & leather,Natural gas,0.015303
+IT,Italy,2024,Textiles & leather,Natural gas,5.844127
+LT,Lithuania,2024,Textiles & leather,Natural gas,0.11704300000000001
+LU,Luxembourg,2024,Textiles & leather,Natural gas,0.008697
+LV,Latvia,2024,Textiles & leather,Natural gas,0.033317
+MT,Malta,2024,Textiles & leather,Natural gas,0.0
+NL,Netherlands,2024,Textiles & leather,Natural gas,0.462177
+PL,Poland,2024,Textiles & leather,Natural gas,0.41686900000000005
+PT,Portugal,2024,Textiles & leather,Natural gas,1.373364
+RO,Romania,2024,Textiles & leather,Natural gas,0.437669
+SE,Sweden,2024,Textiles & leather,Natural gas,0.01091
+SI,Slovenia,2024,Textiles & leather,Natural gas,0.059022
+SK,Slovakia,2024,Textiles & leather,Natural gas,0.077251
+AT,Austria,2024,Textiles & leather,Derived heat,0.002523
+BE,Belgium,2024,Textiles & leather,Derived heat,0.0
+BG,Bulgaria,2024,Textiles & leather,Derived heat,0.08257500000000001
+CY,Cyprus,2024,Textiles & leather,Derived heat,0.0
+CZ,Czechia,2024,Textiles & leather,Derived heat,0.077352
+DE,Germany,2024,Textiles & leather,Derived heat,0.098611
+DK,Denmark,2024,Textiles & leather,Derived heat,0.011269
+EE,Estonia,2024,Textiles & leather,Derived heat,0.011368
+EL,Greece,2024,Textiles & leather,Derived heat,0.0
+ES,Spain,2024,Textiles & leather,Derived heat,0.0
+EU27_2020,EU27,2024,Textiles & leather,Derived heat,0.874743
+FI,Finland,2024,Textiles & leather,Derived heat,0.106944
+FR,France,2024,Textiles & leather,Derived heat,0.050692
+HR,Croatia,2024,Textiles & leather,Derived heat,0.0
+HU,Hungary,2024,Textiles & leather,Derived heat,0.006389000000000001
+IE,Ireland,2024,Textiles & leather,Derived heat,0.0
+IT,Italy,2024,Textiles & leather,Derived heat,0.051706
+LT,Lithuania,2024,Textiles & leather,Derived heat,0.024722
+LU,Luxembourg,2024,Textiles & leather,Derived heat,8.5e-05
+LV,Latvia,2024,Textiles & leather,Derived heat,0.002863
+MT,Malta,2024,Textiles & leather,Derived heat,0.0
+NL,Netherlands,2024,Textiles & leather,Derived heat,0.086197
+PL,Poland,2024,Textiles & leather,Derived heat,0.078374
+PT,Portugal,2024,Textiles & leather,Derived heat,0.103101
+RO,Romania,2024,Textiles & leather,Derived heat,0.036682
+SE,Sweden,2024,Textiles & leather,Derived heat,0.031710999999999996
+SI,Slovenia,2024,Textiles & leather,Derived heat,0.00046800000000000005
+SK,Slovakia,2024,Textiles & leather,Derived heat,0.011111000000000001
+AT,Austria,2024,Textiles & leather,Oil products,0.003872
+BE,Belgium,2024,Textiles & leather,Oil products,0.035833
+BG,Bulgaria,2024,Textiles & leather,Oil products,0.013964
+CY,Cyprus,2024,Textiles & leather,Oil products,0.000111
+CZ,Czechia,2024,Textiles & leather,Oil products,0.0365
+DE,Germany,2024,Textiles & leather,Oil products,0.142403
+DK,Denmark,2024,Textiles & leather,Oil products,0.000996
+EE,Estonia,2024,Textiles & leather,Oil products,0.012608000000000001
+EL,Greece,2024,Textiles & leather,Oil products,0.056563
+ES,Spain,2024,Textiles & leather,Oil products,0.13732499999999997
+EU27_2020,EU27,2024,Textiles & leather,Oil products,1.2565979999999999
+FI,Finland,2024,Textiles & leather,Oil products,0.011349999999999999
+FR,France,2024,Textiles & leather,Oil products,0.184478
+HR,Croatia,2024,Textiles & leather,Oil products,0.007118
+HU,Hungary,2024,Textiles & leather,Oil products,0.0
+IE,Ireland,2024,Textiles & leather,Oil products,0.046908
+IT,Italy,2024,Textiles & leather,Oil products,0.327814
+LT,Lithuania,2024,Textiles & leather,Oil products,0.008579
+LU,Luxembourg,2024,Textiles & leather,Oil products,0.000602
+LV,Latvia,2024,Textiles & leather,Oil products,0.002061
+MT,Malta,2024,Textiles & leather,Oil products,0.013273
+NL,Netherlands,2024,Textiles & leather,Oil products,0.0
+PL,Poland,2024,Textiles & leather,Oil products,0.07613400000000001
+PT,Portugal,2024,Textiles & leather,Oil products,0.06769499999999999
+RO,Romania,2024,Textiles & leather,Oil products,0.023018999999999998
+SE,Sweden,2024,Textiles & leather,Oil products,0.038072
+SI,Slovenia,2024,Textiles & leather,Oil products,0.00932
+SK,Slovakia,2024,Textiles & leather,Oil products,0.0
+AT,Austria,2024,Textiles & leather,Renewables & biofuels,0.007713
+BE,Belgium,2024,Textiles & leather,Renewables & biofuels,0.0
+BG,Bulgaria,2024,Textiles & leather,Renewables & biofuels,0.005758
+CY,Cyprus,2024,Textiles & leather,Renewables & biofuels,0.00048499999999999997
+CZ,Czechia,2024,Textiles & leather,Renewables & biofuels,0.00036899999999999997
+DE,Germany,2024,Textiles & leather,Renewables & biofuels,0.014166999999999999
+DK,Denmark,2024,Textiles & leather,Renewables & biofuels,0.0031680000000000002
+EE,Estonia,2024,Textiles & leather,Renewables & biofuels,0.014966
+EL,Greece,2024,Textiles & leather,Renewables & biofuels,0.0
+ES,Spain,2024,Textiles & leather,Renewables & biofuels,0.070521
+EU27_2020,EU27,2024,Textiles & leather,Renewables & biofuels,0.563924
+FI,Finland,2024,Textiles & leather,Renewables & biofuels,0.0016970000000000002
+FR,France,2024,Textiles & leather,Renewables & biofuels,0.028465
+HR,Croatia,2024,Textiles & leather,Renewables & biofuels,0.001583
+HU,Hungary,2024,Textiles & leather,Renewables & biofuels,0.000833
+IE,Ireland,2024,Textiles & leather,Renewables & biofuels,0.000166
+IT,Italy,2024,Textiles & leather,Renewables & biofuels,0.13927799999999999
+LT,Lithuania,2024,Textiles & leather,Renewables & biofuels,0.01
+LU,Luxembourg,2024,Textiles & leather,Renewables & biofuels,0.0
+LV,Latvia,2024,Textiles & leather,Renewables & biofuels,0.004136
+MT,Malta,2024,Textiles & leather,Renewables & biofuels,0.0
+NL,Netherlands,2024,Textiles & leather,Renewables & biofuels,0.0
+PL,Poland,2024,Textiles & leather,Renewables & biofuels,0.004261999999999999
+PT,Portugal,2024,Textiles & leather,Renewables & biofuels,0.239031
+RO,Romania,2024,Textiles & leather,Renewables & biofuels,0.01072
+SE,Sweden,2024,Textiles & leather,Renewables & biofuels,0.002626
+SI,Slovenia,2024,Textiles & leather,Renewables & biofuels,0.00398
+SK,Slovakia,2024,Textiles & leather,Renewables & biofuels,0.0
+AT,Austria,2024,Textiles & leather,Total,0.538789
+BE,Belgium,2024,Textiles & leather,Total,1.2966479999999998
+BG,Bulgaria,2024,Textiles & leather,Total,0.481223
+CY,Cyprus,2024,Textiles & leather,Total,0.006208
+CZ,Czechia,2024,Textiles & leather,Total,1.5560239999999999
+DE,Germany,2024,Textiles & leather,Total,3.597526
+DK,Denmark,2024,Textiles & leather,Total,0.193238
+EE,Estonia,2024,Textiles & leather,Total,0.077274
+EL,Greece,2024,Textiles & leather,Total,0.706373
+ES,Spain,2024,Textiles & leather,Total,2.799766
+EU27_2020,EU27,2024,Textiles & leather,Total,32.100469000000004
+FI,Finland,2024,Textiles & leather,Total,0.289303
+FR,France,2024,Textiles & leather,Total,2.379353
+HR,Croatia,2024,Textiles & leather,Total,0.179439
+HU,Hungary,2024,Textiles & leather,Total,0.275972
+IE,Ireland,2024,Textiles & leather,Total,0.09237000000000001
+IT,Italy,2024,Textiles & leather,Total,10.628075
+LT,Lithuania,2024,Textiles & leather,Total,0.33903500000000003
+LU,Luxembourg,2024,Textiles & leather,Total,0.023538
+LV,Latvia,2024,Textiles & leather,Total,0.06607299999999999
+MT,Malta,2024,Textiles & leather,Total,0.036996
+NL,Netherlands,2024,Textiles & leather,Total,0.92576
+PL,Poland,2024,Textiles & leather,Total,1.12686
+PT,Portugal,2024,Textiles & leather,Total,2.965556
+RO,Romania,2024,Textiles & leather,Total,0.878501
+SE,Sweden,2024,Textiles & leather,Total,0.275318
+SI,Slovenia,2024,Textiles & leather,Total,0.14488900000000002
+SK,Slovakia,2024,Textiles & leather,Total,0.220362
+AT,Austria,2024,Textiles & leather,Non-renewable waste,0.0
+BE,Belgium,2024,Textiles & leather,Non-renewable waste,0.0
+BG,Bulgaria,2024,Textiles & leather,Non-renewable waste,0.0
+CY,Cyprus,2024,Textiles & leather,Non-renewable waste,0.0
+CZ,Czechia,2024,Textiles & leather,Non-renewable waste,0.0
+DE,Germany,2024,Textiles & leather,Non-renewable waste,0.0
+DK,Denmark,2024,Textiles & leather,Non-renewable waste,0.0
+EE,Estonia,2024,Textiles & leather,Non-renewable waste,0.0
+EL,Greece,2024,Textiles & leather,Non-renewable waste,0.0
+ES,Spain,2024,Textiles & leather,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Textiles & leather,Non-renewable waste,0.0008169999999999999
+FI,Finland,2024,Textiles & leather,Non-renewable waste,0.0
+FR,France,2024,Textiles & leather,Non-renewable waste,0.000771
+HR,Croatia,2024,Textiles & leather,Non-renewable waste,0.0
+HU,Hungary,2024,Textiles & leather,Non-renewable waste,0.0
+IE,Ireland,2024,Textiles & leather,Non-renewable waste,0.0
+IT,Italy,2024,Textiles & leather,Non-renewable waste,0.0
+LT,Lithuania,2024,Textiles & leather,Non-renewable waste,0.0
+LU,Luxembourg,2024,Textiles & leather,Non-renewable waste,0.0
+LV,Latvia,2024,Textiles & leather,Non-renewable waste,0.0
+MT,Malta,2024,Textiles & leather,Non-renewable waste,0.0
+NL,Netherlands,2024,Textiles & leather,Non-renewable waste,0.0
+PL,Poland,2024,Textiles & leather,Non-renewable waste,4.6e-05
+PT,Portugal,2024,Textiles & leather,Non-renewable waste,0.0
+RO,Romania,2024,Textiles & leather,Non-renewable waste,0.0
+SE,Sweden,2024,Textiles & leather,Non-renewable waste,0.0
+SI,Slovenia,2024,Textiles & leather,Non-renewable waste,0.0
+SK,Slovakia,2024,Textiles & leather,Non-renewable waste,0.0
+AT,Austria,2024,Wood & wood products,Coal & solid fossil,0.0
+BE,Belgium,2024,Wood & wood products,Coal & solid fossil,0.0
+BG,Bulgaria,2024,Wood & wood products,Coal & solid fossil,0.0
+CY,Cyprus,2024,Wood & wood products,Coal & solid fossil,0.0
+CZ,Czechia,2024,Wood & wood products,Coal & solid fossil,0.000903
+DE,Germany,2024,Wood & wood products,Coal & solid fossil,8.3e-05
+DK,Denmark,2024,Wood & wood products,Coal & solid fossil,0.0
+EE,Estonia,2024,Wood & wood products,Coal & solid fossil,0.0
+EL,Greece,2024,Wood & wood products,Coal & solid fossil,0.0
+ES,Spain,2024,Wood & wood products,Coal & solid fossil,0.0
+EU27_2020,EU27,2024,Wood & wood products,Coal & solid fossil,0.227903
+FI,Finland,2024,Wood & wood products,Coal & solid fossil,0.0
+FR,France,2024,Wood & wood products,Coal & solid fossil,0.0
+HR,Croatia,2024,Wood & wood products,Coal & solid fossil,0.0
+HU,Hungary,2024,Wood & wood products,Coal & solid fossil,0.0025
+IE,Ireland,2024,Wood & wood products,Coal & solid fossil,0.0
+IT,Italy,2024,Wood & wood products,Coal & solid fossil,0.0
+LT,Lithuania,2024,Wood & wood products,Coal & solid fossil,0.0
+LU,Luxembourg,2024,Wood & wood products,Coal & solid fossil,0.0
+LV,Latvia,2024,Wood & wood products,Coal & solid fossil,0.0
+MT,Malta,2024,Wood & wood products,Coal & solid fossil,0.0
+NL,Netherlands,2024,Wood & wood products,Coal & solid fossil,0.0
+PL,Poland,2024,Wood & wood products,Coal & solid fossil,0.224417
+PT,Portugal,2024,Wood & wood products,Coal & solid fossil,0.0
+RO,Romania,2024,Wood & wood products,Coal & solid fossil,0.0
+SE,Sweden,2024,Wood & wood products,Coal & solid fossil,0.0
+SI,Slovenia,2024,Wood & wood products,Coal & solid fossil,0.0
+SK,Slovakia,2024,Wood & wood products,Coal & solid fossil,0.0
+AT,Austria,2024,Wood & wood products,Electricity,1.738151
+BE,Belgium,2024,Wood & wood products,Electricity,0.7011000000000001
+BG,Bulgaria,2024,Wood & wood products,Electricity,0.272505
+CY,Cyprus,2024,Wood & wood products,Electricity,0.007384
+CZ,Czechia,2024,Wood & wood products,Electricity,0.520428
+DE,Germany,2024,Wood & wood products,Electricity,4.395
+DK,Denmark,2024,Wood & wood products,Electricity,0.212892
+EE,Estonia,2024,Wood & wood products,Electricity,0.452943
+EL,Greece,2024,Wood & wood products,Electricity,0.10807800000000001
+ES,Spain,2024,Wood & wood products,Electricity,1.794585
+EU27_2020,EU27,2024,Wood & wood products,Electricity,24.231457
+FI,Finland,2024,Wood & wood products,Electricity,1.661
+FR,France,2024,Wood & wood products,Electricity,2.091783
+HR,Croatia,2024,Wood & wood products,Electricity,0.31810000000000005
+HU,Hungary,2024,Wood & wood products,Electricity,0.392
+IE,Ireland,2024,Wood & wood products,Electricity,0.268494
+IT,Italy,2024,Wood & wood products,Electricity,1.86175
+LT,Lithuania,2024,Wood & wood products,Electricity,0.38839999999999997
+LU,Luxembourg,2024,Wood & wood products,Electricity,0.003779
+LV,Latvia,2024,Wood & wood products,Electricity,0.7718619999999999
+MT,Malta,2024,Wood & wood products,Electricity,0.001482
+NL,Netherlands,2024,Wood & wood products,Electricity,0.26699599999999996
+PL,Poland,2024,Wood & wood products,Electricity,2.333155
+PT,Portugal,2024,Wood & wood products,Electricity,0.816087
+RO,Romania,2024,Wood & wood products,Electricity,0.903233
+SE,Sweden,2024,Wood & wood products,Electricity,1.62
+SI,Slovenia,2024,Wood & wood products,Electricity,0.15127000000000002
+SK,Slovakia,2024,Wood & wood products,Electricity,0.179
+AT,Austria,2024,Wood & wood products,Natural gas,0.6327910000000001
+BE,Belgium,2024,Wood & wood products,Natural gas,0.189555
+BG,Bulgaria,2024,Wood & wood products,Natural gas,0.034561999999999996
+CY,Cyprus,2024,Wood & wood products,Natural gas,0.0
+CZ,Czechia,2024,Wood & wood products,Natural gas,0.163079
+DE,Germany,2024,Wood & wood products,Natural gas,0.830581
+DK,Denmark,2024,Wood & wood products,Natural gas,0.023181
+EE,Estonia,2024,Wood & wood products,Natural gas,0.007947
+EL,Greece,2024,Wood & wood products,Natural gas,0.010206
+ES,Spain,2024,Wood & wood products,Natural gas,0.371
+EU27_2020,EU27,2024,Wood & wood products,Natural gas,4.865287
+FI,Finland,2024,Wood & wood products,Natural gas,0.0
+FR,France,2024,Wood & wood products,Natural gas,0.563774
+HR,Croatia,2024,Wood & wood products,Natural gas,0.013921
+HU,Hungary,2024,Wood & wood products,Natural gas,0.04975
+IE,Ireland,2024,Wood & wood products,Natural gas,0.06584999999999999
+IT,Italy,2024,Wood & wood products,Natural gas,0.754366
+LT,Lithuania,2024,Wood & wood products,Natural gas,0.103652
+LU,Luxembourg,2024,Wood & wood products,Natural gas,0.00015900000000000002
+LV,Latvia,2024,Wood & wood products,Natural gas,0.084753
+MT,Malta,2024,Wood & wood products,Natural gas,0.0
+NL,Netherlands,2024,Wood & wood products,Natural gas,0.14247300000000002
+PL,Poland,2024,Wood & wood products,Natural gas,0.42911099999999996
+PT,Portugal,2024,Wood & wood products,Natural gas,0.08482200000000001
+RO,Romania,2024,Wood & wood products,Natural gas,0.23427
+SE,Sweden,2024,Wood & wood products,Natural gas,0.00793
+SI,Slovenia,2024,Wood & wood products,Natural gas,0.000303
+SK,Slovakia,2024,Wood & wood products,Natural gas,0.067251
+AT,Austria,2024,Wood & wood products,Derived heat,0.641413
+BE,Belgium,2024,Wood & wood products,Derived heat,0.035417000000000004
+BG,Bulgaria,2024,Wood & wood products,Derived heat,0.00018099999999999998
+CY,Cyprus,2024,Wood & wood products,Derived heat,0.0
+CZ,Czechia,2024,Wood & wood products,Derived heat,0.16617400000000002
+DE,Germany,2024,Wood & wood products,Derived heat,0.485
+DK,Denmark,2024,Wood & wood products,Derived heat,0.049042999999999996
+EE,Estonia,2024,Wood & wood products,Derived heat,0.47079000000000004
+EL,Greece,2024,Wood & wood products,Derived heat,0.0
+ES,Spain,2024,Wood & wood products,Derived heat,0.0
+EU27_2020,EU27,2024,Wood & wood products,Derived heat,7.764277
+FI,Finland,2024,Wood & wood products,Derived heat,2.3722220000000003
+FR,France,2024,Wood & wood products,Derived heat,0.092436
+HR,Croatia,2024,Wood & wood products,Derived heat,0.476222
+HU,Hungary,2024,Wood & wood products,Derived heat,0.0
+IE,Ireland,2024,Wood & wood products,Derived heat,0.0
+IT,Italy,2024,Wood & wood products,Derived heat,0.046671
+LT,Lithuania,2024,Wood & wood products,Derived heat,0.08583299999999999
+LU,Luxembourg,2024,Wood & wood products,Derived heat,0.019257
+LV,Latvia,2024,Wood & wood products,Derived heat,0.602127
+MT,Malta,2024,Wood & wood products,Derived heat,0.0
+NL,Netherlands,2024,Wood & wood products,Derived heat,0.000261
+PL,Poland,2024,Wood & wood products,Derived heat,0.746051
+PT,Portugal,2024,Wood & wood products,Derived heat,0.0
+RO,Romania,2024,Wood & wood products,Derived heat,0.023416
+SE,Sweden,2024,Wood & wood products,Derived heat,1.424636
+SI,Slovenia,2024,Wood & wood products,Derived heat,0.012127
+SK,Slovakia,2024,Wood & wood products,Derived heat,0.015
+AT,Austria,2024,Wood & wood products,Oil products,0.045785
+BE,Belgium,2024,Wood & wood products,Oil products,0.222167
+BG,Bulgaria,2024,Wood & wood products,Oil products,0.009344
+CY,Cyprus,2024,Wood & wood products,Oil products,0.000569
+CZ,Czechia,2024,Wood & wood products,Oil products,0.115482
+DE,Germany,2024,Wood & wood products,Oil products,0.155298
+DK,Denmark,2024,Wood & wood products,Oil products,0.005881
+EE,Estonia,2024,Wood & wood products,Oil products,0.040347
+EL,Greece,2024,Wood & wood products,Oil products,0.018216999999999997
+ES,Spain,2024,Wood & wood products,Oil products,0.16542500000000002
+EU27_2020,EU27,2024,Wood & wood products,Oil products,2.38362
+FI,Finland,2024,Wood & wood products,Oil products,0.070994
+FR,France,2024,Wood & wood products,Oil products,0.44271
+HR,Croatia,2024,Wood & wood products,Oil products,0.017893999999999997
+HU,Hungary,2024,Wood & wood products,Oil products,0.08519199999999999
+IE,Ireland,2024,Wood & wood products,Oil products,0.026629999999999997
+IT,Italy,2024,Wood & wood products,Oil products,0.0
+LT,Lithuania,2024,Wood & wood products,Oil products,0.028685
+LU,Luxembourg,2024,Wood & wood products,Oil products,0.001758
+LV,Latvia,2024,Wood & wood products,Oil products,0.147208
+MT,Malta,2024,Wood & wood products,Oil products,3.8e-05
+NL,Netherlands,2024,Wood & wood products,Oil products,0.004939
+PL,Poland,2024,Wood & wood products,Oil products,0.144595
+PT,Portugal,2024,Wood & wood products,Oil products,0.046756
+RO,Romania,2024,Wood & wood products,Oil products,0.279483
+SE,Sweden,2024,Wood & wood products,Oil products,0.27131700000000003
+SI,Slovenia,2024,Wood & wood products,Oil products,0.013536
+SK,Slovakia,2024,Wood & wood products,Oil products,0.023370000000000002
+AT,Austria,2024,Wood & wood products,Renewables & biofuels,3.542652
+BE,Belgium,2024,Wood & wood products,Renewables & biofuels,2.1027220000000004
+BG,Bulgaria,2024,Wood & wood products,Renewables & biofuels,0.590776
+CY,Cyprus,2024,Wood & wood products,Renewables & biofuels,0.000906
+CZ,Czechia,2024,Wood & wood products,Renewables & biofuels,1.562983
+DE,Germany,2024,Wood & wood products,Renewables & biofuels,14.771204
+DK,Denmark,2024,Wood & wood products,Renewables & biofuels,0.329635
+EE,Estonia,2024,Wood & wood products,Renewables & biofuels,1.086872
+EL,Greece,2024,Wood & wood products,Renewables & biofuels,0.20862999999999998
+ES,Spain,2024,Wood & wood products,Renewables & biofuels,7.071545
+EU27_2020,EU27,2024,Wood & wood products,Renewables & biofuels,63.550644
+FI,Finland,2024,Wood & wood products,Renewables & biofuels,2.363701
+FR,France,2024,Wood & wood products,Renewables & biofuels,3.9232910000000003
+HR,Croatia,2024,Wood & wood products,Renewables & biofuels,0.0
+HU,Hungary,2024,Wood & wood products,Renewables & biofuels,0.888611
+IE,Ireland,2024,Wood & wood products,Renewables & biofuels,1.165047
+IT,Italy,2024,Wood & wood products,Renewables & biofuels,2.973798
+LT,Lithuania,2024,Wood & wood products,Renewables & biofuels,0.658611
+LU,Luxembourg,2024,Wood & wood products,Renewables & biofuels,0.225496
+LV,Latvia,2024,Wood & wood products,Renewables & biofuels,5.0299
+MT,Malta,2024,Wood & wood products,Renewables & biofuels,0.0
+NL,Netherlands,2024,Wood & wood products,Renewables & biofuels,0.31435399999999997
+PL,Poland,2024,Wood & wood products,Renewables & biofuels,8.199973
+PT,Portugal,2024,Wood & wood products,Renewables & biofuels,0.539756
+RO,Romania,2024,Wood & wood products,Renewables & biofuels,1.019014
+SE,Sweden,2024,Wood & wood products,Renewables & biofuels,4.115107
+SI,Slovenia,2024,Wood & wood products,Renewables & biofuels,0.421616
+SK,Slovakia,2024,Wood & wood products,Renewables & biofuels,0.444444
+AT,Austria,2024,Wood & wood products,Total,6.691343
+BE,Belgium,2024,Wood & wood products,Total,3.2704050000000002
+BG,Bulgaria,2024,Wood & wood products,Total,0.9073669999999999
+CY,Cyprus,2024,Wood & wood products,Total,0.008859
+CZ,Czechia,2024,Wood & wood products,Total,2.529048
+DE,Germany,2024,Wood & wood products,Total,20.663554
+DK,Denmark,2024,Wood & wood products,Total,0.620633
+EE,Estonia,2024,Wood & wood products,Total,2.058899
+EL,Greece,2024,Wood & wood products,Total,0.34513099999999997
+ES,Spain,2024,Wood & wood products,Total,9.402555
+EU27_2020,EU27,2024,Wood & wood products,Total,103.35157099999999
+FI,Finland,2024,Wood & wood products,Total,6.527826
+FR,France,2024,Wood & wood products,Total,7.113997
+HR,Croatia,2024,Wood & wood products,Total,0.8261369999999999
+HU,Hungary,2024,Wood & wood products,Total,1.418053
+IE,Ireland,2024,Wood & wood products,Total,1.526022
+IT,Italy,2024,Wood & wood products,Total,5.7430829999999995
+LT,Lithuania,2024,Wood & wood products,Total,1.265182
+LU,Luxembourg,2024,Wood & wood products,Total,0.25045
+LV,Latvia,2024,Wood & wood products,Total,6.653034
+MT,Malta,2024,Wood & wood products,Total,0.00152
+NL,Netherlands,2024,Wood & wood products,Total,0.729023
+PL,Poland,2024,Wood & wood products,Total,12.085707000000001
+PT,Portugal,2024,Wood & wood products,Total,1.487421
+RO,Romania,2024,Wood & wood products,Total,2.459416
+SE,Sweden,2024,Wood & wood products,Total,7.438988999999999
+SI,Slovenia,2024,Wood & wood products,Total,0.5988519999999999
+SK,Slovakia,2024,Wood & wood products,Total,0.7290650000000001
+AT,Austria,2024,Wood & wood products,Non-renewable waste,0.09054999999999999
+BE,Belgium,2024,Wood & wood products,Non-renewable waste,0.019444
+BG,Bulgaria,2024,Wood & wood products,Non-renewable waste,0.0
+CY,Cyprus,2024,Wood & wood products,Non-renewable waste,0.0
+CZ,Czechia,2024,Wood & wood products,Non-renewable waste,0.0
+DE,Germany,2024,Wood & wood products,Non-renewable waste,0.026389
+DK,Denmark,2024,Wood & wood products,Non-renewable waste,0.0
+EE,Estonia,2024,Wood & wood products,Non-renewable waste,0.0
+EL,Greece,2024,Wood & wood products,Non-renewable waste,0.0
+ES,Spain,2024,Wood & wood products,Non-renewable waste,0.0
+EU27_2020,EU27,2024,Wood & wood products,Non-renewable waste,0.251287
+FI,Finland,2024,Wood & wood products,Non-renewable waste,0.0
+FR,France,2024,Wood & wood products,Non-renewable waste,3e-06
+HR,Croatia,2024,Wood & wood products,Non-renewable waste,0.0
+HU,Hungary,2024,Wood & wood products,Non-renewable waste,0.0
+IE,Ireland,2024,Wood & wood products,Non-renewable waste,0.0
+IT,Italy,2024,Wood & wood products,Non-renewable waste,0.106497
+LT,Lithuania,2024,Wood & wood products,Non-renewable waste,0.0
+LU,Luxembourg,2024,Wood & wood products,Non-renewable waste,0.0
+LV,Latvia,2024,Wood & wood products,Non-renewable waste,0.0
+MT,Malta,2024,Wood & wood products,Non-renewable waste,0.0
+NL,Netherlands,2024,Wood & wood products,Non-renewable waste,0.0
+PL,Poland,2024,Wood & wood products,Non-renewable waste,0.008404
+PT,Portugal,2024,Wood & wood products,Non-renewable waste,0.0
+RO,Romania,2024,Wood & wood products,Non-renewable waste,0.0
+SE,Sweden,2024,Wood & wood products,Non-renewable waste,0.0
+SI,Slovenia,2024,Wood & wood products,Non-renewable waste,0.0
+SK,Slovakia,2024,Wood & wood products,Non-renewable waste,0.0

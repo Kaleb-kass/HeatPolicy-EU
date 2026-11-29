@@ -1,0 +1,2353 @@
+geo,country,sector,band,TWh
+AT,Austria,Primary Steel,Electricity (non-thermal),1.73366285039
+AT,Austria,Primary Steel,Electric heat,0.0036900191977321
+AT,Austria,Primary Steel,Process heat 100–400 °C,0.0
+AT,Austria,Primary Steel,Process heat 400–1000 °C,0.4796612212432837
+AT,Austria,Primary Steel,Process heat < 100 °C,0.0167643355659299
+AT,Austria,Primary Steel,Process heat > 1000 °C,6.849622102288646
+AT,Austria,Primary Steel,Steam (boilers),0.3582610859919763
+AT,Austria,Secondary Steel,Electricity (non-thermal),0.1823486025637299
+AT,Austria,Secondary Steel,Electric heat,0.2943692209975431
+AT,Austria,Secondary Steel,Process heat 100–400 °C,0.0
+AT,Austria,Secondary Steel,Process heat 400–1000 °C,0.1314487774365575
+AT,Austria,Secondary Steel,Process heat < 100 °C,0.0016777526107794
+AT,Austria,Secondary Steel,Process heat > 1000 °C,0.2045296733936595
+AT,Austria,Secondary Steel,Steam (boilers),0.0294843226935311
+AT,Austria,Chemicals,Electricity (non-thermal),2.684927933946625
+AT,Austria,Chemicals,Electric heat,0.245028103138222
+AT,Austria,Chemicals,Process heat 100–400 °C,0.0
+AT,Austria,Chemicals,Process heat 400–1000 °C,1.775965368199505
+AT,Austria,Chemicals,Process heat < 100 °C,0.3830012596037688
+AT,Austria,Chemicals,Process heat > 1000 °C,0.0
+AT,Austria,Chemicals,Steam (boilers),3.557576860300061
+AT,Austria,Cement,Electricity (non-thermal),0.515064017643516
+AT,Austria,Cement,Electric heat,0.0084948581648448
+AT,Austria,Cement,Process heat 100–400 °C,0.0
+AT,Austria,Cement,Process heat 400–1000 °C,1.25058824947102
+AT,Austria,Cement,Process heat < 100 °C,0.0700124274535939
+AT,Austria,Cement,Process heat > 1000 °C,2.558330173256452
+AT,Austria,Cement,Steam (boilers),0.0
+AT,Austria,Pulp and Paper,Electricity (non-thermal),3.7035618225705607
+AT,Austria,Pulp and Paper,Electric heat,0.0364605306505319
+AT,Austria,Pulp and Paper,Process heat 100–400 °C,0.0
+AT,Austria,Pulp and Paper,Process heat 400–1000 °C,0.3462784675906246
+AT,Austria,Pulp and Paper,Process heat < 100 °C,6.15165114221131
+AT,Austria,Pulp and Paper,Process heat > 1000 °C,0.0
+AT,Austria,Pulp and Paper,Steam (boilers),10.105751075931426
+AT,Austria,"Food, Beverages and Tobacco",Electricity (non-thermal),1.2547748714409557
+AT,Austria,"Food, Beverages and Tobacco",Electric heat,0.8001267589653656
+AT,Austria,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.2310072178593787
+AT,Austria,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+AT,Austria,"Food, Beverages and Tobacco",Process heat < 100 °C,0.9748531846958024
+AT,Austria,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+AT,Austria,"Food, Beverages and Tobacco",Steam (boilers),3.1256177757348698
+AT,Austria,Transport Equipment,Electricity (non-thermal),0.465299781821534
+AT,Austria,Transport Equipment,Electric heat,0.4033162181845804
+AT,Austria,Transport Equipment,Process heat 100–400 °C,0.0
+AT,Austria,Transport Equipment,Process heat 400–1000 °C,0.0
+AT,Austria,Transport Equipment,Process heat < 100 °C,0.2012182909647248
+AT,Austria,Transport Equipment,Process heat > 1000 °C,0.2277276255748218
+AT,Austria,Transport Equipment,Steam (boilers),0.3526601404317122
+AT,Austria,Machinery and Equipment,Electricity (non-thermal),1.9422482343206335
+AT,Austria,Machinery and Equipment,Electric heat,1.8023507656836748
+AT,Austria,Machinery and Equipment,Process heat 100–400 °C,0.0
+AT,Austria,Machinery and Equipment,Process heat 400–1000 °C,0.6187427251980858
+AT,Austria,Machinery and Equipment,Process heat < 100 °C,0.0673155060671831
+AT,Austria,Machinery and Equipment,Process heat > 1000 °C,0.8111192447615043
+AT,Austria,Machinery and Equipment,Steam (boilers),1.0209516285302316
+AT,Austria,Textiles and Leather,Electricity (non-thermal),0.181937639744144
+AT,Austria,Textiles and Leather,Electric heat,0.1339573602660411
+AT,Austria,Textiles and Leather,Process heat 100–400 °C,0.0
+AT,Austria,Textiles and Leather,Process heat 400–1000 °C,0.0
+AT,Austria,Textiles and Leather,Process heat < 100 °C,0.1446982310775787
+AT,Austria,Textiles and Leather,Process heat > 1000 °C,0.0
+AT,Austria,Textiles and Leather,Steam (boilers),0.3103408397037562
+AT,Austria,Wood and Wood Products,Electricity (non-thermal),1.6386151933360251
+AT,Austria,Wood and Wood Products,Electric heat,0.1282028066726645
+AT,Austria,Wood and Wood Products,Process heat 100–400 °C,0.0
+AT,Austria,Wood and Wood Products,Process heat 400–1000 °C,0.0
+AT,Austria,Wood and Wood Products,Process heat < 100 °C,0.3636515252740477
+AT,Austria,Wood and Wood Products,Process heat > 1000 °C,0.0
+AT,Austria,Wood and Wood Products,Steam (boilers),4.874629302884032
+AT,Austria,Non-ferrous Metals,Electricity (non-thermal),0.5477375087476947
+AT,Austria,Non-ferrous Metals,Electric heat,0.5850192445458468
+AT,Austria,Non-ferrous Metals,Process heat 100–400 °C,0.15857548659324
+AT,Austria,Non-ferrous Metals,Process heat 400–1000 °C,0.1697683403770028
+AT,Austria,Non-ferrous Metals,Process heat < 100 °C,0.0036131042765041
+AT,Austria,Non-ferrous Metals,Process heat > 1000 °C,0.8461848215851925
+AT,Austria,Non-ferrous Metals,Steam (boilers),0.3064048857980597
+AT,Austria,Ceramics and Glass,Electricity (non-thermal),0.7618053797431041
+AT,Austria,Ceramics and Glass,Electric heat,0.8671407444383907
+AT,Austria,Ceramics and Glass,Process heat 100–400 °C,0.7002652096238688
+AT,Austria,Ceramics and Glass,Process heat 400–1000 °C,0.0439632282410518
+AT,Austria,Ceramics and Glass,Process heat < 100 °C,0.0384851857884641
+AT,Austria,Ceramics and Glass,Process heat > 1000 °C,4.442247037626023
+AT,Austria,Ceramics and Glass,Steam (boilers),0.1527305711520004
+BE,Belgium,Primary Steel,Electricity (non-thermal),2.26768292538347
+BE,Belgium,Primary Steel,Electric heat,0.007513925060813
+BE,Belgium,Primary Steel,Process heat 100–400 °C,0.0
+BE,Belgium,Primary Steel,Process heat 400–1000 °C,0.5196703990383923
+BE,Belgium,Primary Steel,Process heat < 100 °C,0.0135054692498341
+BE,Belgium,Primary Steel,Process heat > 1000 °C,6.549731751847918
+BE,Belgium,Primary Steel,Steam (boilers),0.39450127000275
+BE,Belgium,Secondary Steel,Electricity (non-thermal),0.617212220556756
+BE,Belgium,Secondary Steel,Electric heat,0.7880854999794665
+BE,Belgium,Secondary Steel,Process heat 100–400 °C,0.0
+BE,Belgium,Secondary Steel,Process heat 400–1000 °C,0.310505419938025
+BE,Belgium,Secondary Steel,Process heat < 100 °C,0.0027334080337234
+BE,Belgium,Secondary Steel,Process heat > 1000 °C,0.4990919047922345
+BE,Belgium,Secondary Steel,Steam (boilers),0.0656588290781415
+BE,Belgium,Chemicals,Electricity (non-thermal),11.712816413262102
+BE,Belgium,Chemicals,Electric heat,0.8865979306054926
+BE,Belgium,Chemicals,Process heat 100–400 °C,0.0
+BE,Belgium,Chemicals,Process heat 400–1000 °C,8.44354634901634
+BE,Belgium,Chemicals,Process heat < 100 °C,1.8641456342170968
+BE,Belgium,Chemicals,Process heat > 1000 °C,0.0
+BE,Belgium,Chemicals,Steam (boilers),18.929446378748523
+BE,Belgium,Cement,Electricity (non-thermal),0.3946620877399284
+BE,Belgium,Cement,Electric heat,0.0041492997118235
+BE,Belgium,Cement,Process heat 100–400 °C,0.0
+BE,Belgium,Cement,Process heat 400–1000 °C,1.9502770178486333
+BE,Belgium,Cement,Process heat < 100 °C,0.3530847567453837
+BE,Belgium,Cement,Process heat > 1000 °C,2.779156104510703
+BE,Belgium,Cement,Steam (boilers),0.0
+BE,Belgium,Pulp and Paper,Electricity (non-thermal),0.8180300852612369
+BE,Belgium,Pulp and Paper,Electric heat,0.0060950801021038
+BE,Belgium,Pulp and Paper,Process heat 100–400 °C,0.0
+BE,Belgium,Pulp and Paper,Process heat 400–1000 °C,0.0649674340128607
+BE,Belgium,Pulp and Paper,Process heat < 100 °C,1.769463231220493
+BE,Belgium,Pulp and Paper,Process heat > 1000 °C,0.0
+BE,Belgium,Pulp and Paper,Steam (boilers),3.409672690942257
+BE,Belgium,"Food, Beverages and Tobacco",Electricity (non-thermal),3.638847569011914
+BE,Belgium,"Food, Beverages and Tobacco",Electric heat,2.2029562368071534
+BE,Belgium,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.786826473392416
+BE,Belgium,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+BE,Belgium,"Food, Beverages and Tobacco",Process heat < 100 °C,3.1265660935491484
+BE,Belgium,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+BE,Belgium,"Food, Beverages and Tobacco",Steam (boilers),9.89512726454646
+BE,Belgium,Transport Equipment,Electricity (non-thermal),0.4052925639905664
+BE,Belgium,Transport Equipment,Electric heat,0.3444074360152362
+BE,Belgium,Transport Equipment,Process heat 100–400 °C,0.0
+BE,Belgium,Transport Equipment,Process heat 400–1000 °C,0.0
+BE,Belgium,Transport Equipment,Process heat < 100 °C,0.1655750174898792
+BE,Belgium,Transport Equipment,Process heat > 1000 °C,0.1837189062377301
+BE,Belgium,Transport Equipment,Steam (boilers),0.1842399988940593
+BE,Belgium,Machinery and Equipment,Electricity (non-thermal),0.9166162210034808
+BE,Belgium,Machinery and Equipment,Electric heat,0.5521837790030185
+BE,Belgium,Machinery and Equipment,Process heat 100–400 °C,0.0
+BE,Belgium,Machinery and Equipment,Process heat 400–1000 °C,0.5717513588052586
+BE,Belgium,Machinery and Equipment,Process heat < 100 °C,0.062740967447414
+BE,Belgium,Machinery and Equipment,Process heat > 1000 °C,0.6223583949481617
+BE,Belgium,Machinery and Equipment,Steam (boilers),0.5187336412890993
+BE,Belgium,Textiles and Leather,Electricity (non-thermal),0.5313079838901024
+BE,Belgium,Textiles and Leather,Electric heat,0.4087920161168325
+BE,Belgium,Textiles and Leather,Process heat 100–400 °C,0.0
+BE,Belgium,Textiles and Leather,Process heat 400–1000 °C,0.0
+BE,Belgium,Textiles and Leather,Process heat < 100 °C,0.2875832742281961
+BE,Belgium,Textiles and Leather,Process heat > 1000 °C,0.0
+BE,Belgium,Textiles and Leather,Steam (boilers),0.6584639256164152
+BE,Belgium,Wood and Wood Products,Electricity (non-thermal),0.7460725920852226
+BE,Belgium,Wood and Wood Products,Electric heat,0.0567274079256669
+BE,Belgium,Wood and Wood Products,Process heat 100–400 °C,0.0
+BE,Belgium,Wood and Wood Products,Process heat 400–1000 °C,0.0
+BE,Belgium,Wood and Wood Products,Process heat < 100 °C,0.1774754186704331
+BE,Belgium,Wood and Wood Products,Process heat > 1000 °C,0.0
+BE,Belgium,Wood and Wood Products,Steam (boilers),2.342598822487693
+BE,Belgium,Non-ferrous Metals,Electricity (non-thermal),0.9364187890851408
+BE,Belgium,Non-ferrous Metals,Electric heat,1.144910378708701
+BE,Belgium,Non-ferrous Metals,Process heat 100–400 °C,0.0
+BE,Belgium,Non-ferrous Metals,Process heat 400–1000 °C,0.1363546211541914
+BE,Belgium,Non-ferrous Metals,Process heat < 100 °C,0.0022971342723001
+BE,Belgium,Non-ferrous Metals,Process heat > 1000 °C,0.8243238120579981
+BE,Belgium,Non-ferrous Metals,Steam (boilers),0.4231404325190655
+BE,Belgium,Ceramics and Glass,Electricity (non-thermal),0.8887441361630433
+BE,Belgium,Ceramics and Glass,Electric heat,0.808544476395094
+BE,Belgium,Ceramics and Glass,Process heat 100–400 °C,0.9164813687244516
+BE,Belgium,Ceramics and Glass,Process heat 400–1000 °C,0.1400480352142446
+BE,Belgium,Ceramics and Glass,Process heat < 100 °C,0.0639211428035627
+BE,Belgium,Ceramics and Glass,Process heat > 1000 °C,6.81528206372644
+BE,Belgium,Ceramics and Glass,Steam (boilers),0.2098195191443644
+BG,Bulgaria,Primary Steel,Electricity (non-thermal),0.0
+BG,Bulgaria,Primary Steel,Electric heat,0.0
+BG,Bulgaria,Primary Steel,Process heat 100–400 °C,0.0
+BG,Bulgaria,Primary Steel,Process heat 400–1000 °C,0.0
+BG,Bulgaria,Primary Steel,Process heat < 100 °C,0.0
+BG,Bulgaria,Primary Steel,Process heat > 1000 °C,0.0
+BG,Bulgaria,Primary Steel,Steam (boilers),0.0
+BG,Bulgaria,Secondary Steel,Electricity (non-thermal),0.1837147122444045
+BG,Bulgaria,Secondary Steel,Electric heat,0.5222052877608315
+BG,Bulgaria,Secondary Steel,Process heat 100–400 °C,0.0
+BG,Bulgaria,Secondary Steel,Process heat 400–1000 °C,0.3619847239537506
+BG,Bulgaria,Secondary Steel,Process heat < 100 °C,0.0026961256723581
+BG,Bulgaria,Secondary Steel,Process heat > 1000 °C,0.1869785676344684
+BG,Bulgaria,Secondary Steel,Steam (boilers),0.069991582734187
+BG,Bulgaria,Chemicals,Electricity (non-thermal),0.5996775324537871
+BG,Bulgaria,Chemicals,Electric heat,0.0102243005051821
+BG,Bulgaria,Chemicals,Process heat 100–400 °C,0.0
+BG,Bulgaria,Chemicals,Process heat 400–1000 °C,0.9830651964450684
+BG,Bulgaria,Chemicals,Process heat < 100 °C,0.2448765861674036
+BG,Bulgaria,Chemicals,Process heat > 1000 °C,0.0
+BG,Bulgaria,Chemicals,Steam (boilers),2.1707834475999794
+BG,Bulgaria,Cement,Electricity (non-thermal),0.1893782159310813
+BG,Bulgaria,Cement,Electric heat,0.0016952680770335
+BG,Bulgaria,Cement,Process heat 100–400 °C,0.0
+BG,Bulgaria,Cement,Process heat 400–1000 °C,0.4067876315761041
+BG,Bulgaria,Cement,Process heat < 100 °C,0.0138184499934643
+BG,Bulgaria,Cement,Process heat > 1000 °C,1.8606056133407296
+BG,Bulgaria,Cement,Steam (boilers),0.0
+BG,Bulgaria,Pulp and Paper,Electricity (non-thermal),0.350058758076433
+BG,Bulgaria,Pulp and Paper,Electric heat,0.0026767584821516
+BG,Bulgaria,Pulp and Paper,Process heat 100–400 °C,0.0
+BG,Bulgaria,Pulp and Paper,Process heat 400–1000 °C,0.0190916222147608
+BG,Bulgaria,Pulp and Paper,Process heat < 100 °C,0.8237841809440234
+BG,Bulgaria,Pulp and Paper,Process heat > 1000 °C,0.0
+BG,Bulgaria,Pulp and Paper,Steam (boilers),0.7748724857845251
+BG,Bulgaria,"Food, Beverages and Tobacco",Electricity (non-thermal),0.687959374237453
+BG,Bulgaria,"Food, Beverages and Tobacco",Electric heat,0.4952008334443178
+BG,Bulgaria,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0883076143396876
+BG,Bulgaria,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+BG,Bulgaria,"Food, Beverages and Tobacco",Process heat < 100 °C,0.442767390755464
+BG,Bulgaria,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+BG,Bulgaria,"Food, Beverages and Tobacco",Steam (boilers),1.5130807872230774
+BG,Bulgaria,Transport Equipment,Electricity (non-thermal),0.0684957600910214
+BG,Bulgaria,Transport Equipment,Electric heat,0.0664532398974601
+BG,Bulgaria,Transport Equipment,Process heat 100–400 °C,0.0
+BG,Bulgaria,Transport Equipment,Process heat 400–1000 °C,0.0
+BG,Bulgaria,Transport Equipment,Process heat < 100 °C,0.0203054391489716
+BG,Bulgaria,Transport Equipment,Process heat > 1000 °C,0.0251852139212344
+BG,Bulgaria,Transport Equipment,Steam (boilers),0.0282153469413122
+BG,Bulgaria,Machinery and Equipment,Electricity (non-thermal),0.5047478456151865
+BG,Bulgaria,Machinery and Equipment,Electric heat,0.4784441543957481
+BG,Bulgaria,Machinery and Equipment,Process heat 100–400 °C,0.0
+BG,Bulgaria,Machinery and Equipment,Process heat 400–1000 °C,0.1453660300357553
+BG,Bulgaria,Machinery and Equipment,Process heat < 100 °C,0.0149944397055775
+BG,Bulgaria,Machinery and Equipment,Process heat > 1000 °C,0.1940175892206842
+BG,Bulgaria,Machinery and Equipment,Steam (boilers),0.2154649410270485
+BG,Bulgaria,Textiles and Leather,Electricity (non-thermal),0.1627645179487494
+BG,Bulgaria,Textiles and Leather,Electric heat,0.1280414820581198
+BG,Bulgaria,Textiles and Leather,Process heat 100–400 °C,0.0
+BG,Bulgaria,Textiles and Leather,Process heat 400–1000 °C,0.0
+BG,Bulgaria,Textiles and Leather,Process heat < 100 °C,0.0921312542839008
+BG,Bulgaria,Textiles and Leather,Process heat > 1000 °C,0.0
+BG,Bulgaria,Textiles and Leather,Steam (boilers),0.2354737457092296
+BG,Bulgaria,Wood and Wood Products,Electricity (non-thermal),0.3024912177749213
+BG,Bulgaria,Wood and Wood Products,Electric heat,0.0267287822146165
+BG,Bulgaria,Wood and Wood Products,Process heat 100–400 °C,0.0
+BG,Bulgaria,Wood and Wood Products,Process heat 400–1000 °C,0.0
+BG,Bulgaria,Wood and Wood Products,Process heat < 100 °C,0.0471573969419475
+BG,Bulgaria,Wood and Wood Products,Process heat > 1000 °C,0.0
+BG,Bulgaria,Wood and Wood Products,Steam (boilers),0.6691696030685146
+BG,Bulgaria,Non-ferrous Metals,Electricity (non-thermal),0.4081280412004006
+BG,Bulgaria,Non-ferrous Metals,Electric heat,0.6655619588061903
+BG,Bulgaria,Non-ferrous Metals,Process heat 100–400 °C,0.00411776032619
+BG,Bulgaria,Non-ferrous Metals,Process heat 400–1000 °C,0.0076206608772826
+BG,Bulgaria,Non-ferrous Metals,Process heat < 100 °C,0.00201778675567
+BG,Bulgaria,Non-ferrous Metals,Process heat > 1000 °C,0.7411462543204527
+BG,Bulgaria,Non-ferrous Metals,Steam (boilers),0.297090537713814
+BG,Bulgaria,Ceramics and Glass,Electricity (non-thermal),0.4243224927867014
+BG,Bulgaria,Ceramics and Glass,Electric heat,0.3739510232129577
+BG,Bulgaria,Ceramics and Glass,Process heat 100–400 °C,0.3964497628023665
+BG,Bulgaria,Ceramics and Glass,Process heat 400–1000 °C,0.0738819463282048
+BG,Bulgaria,Ceramics and Glass,Process heat < 100 °C,0.0292047607493322
+BG,Bulgaria,Ceramics and Glass,Process heat > 1000 °C,3.118021572506368
+BG,Bulgaria,Ceramics and Glass,Steam (boilers),0.0833322626956547
+CY,Cyprus,Primary Steel,Electricity (non-thermal),0.0
+CY,Cyprus,Primary Steel,Electric heat,0.0
+CY,Cyprus,Primary Steel,Process heat 100–400 °C,0.0
+CY,Cyprus,Primary Steel,Process heat 400–1000 °C,0.0
+CY,Cyprus,Primary Steel,Process heat < 100 °C,0.0
+CY,Cyprus,Primary Steel,Process heat > 1000 °C,0.0
+CY,Cyprus,Primary Steel,Steam (boilers),0.0
+CY,Cyprus,Secondary Steel,Electricity (non-thermal),0.0
+CY,Cyprus,Secondary Steel,Electric heat,0.0
+CY,Cyprus,Secondary Steel,Process heat 100–400 °C,0.0
+CY,Cyprus,Secondary Steel,Process heat 400–1000 °C,0.0
+CY,Cyprus,Secondary Steel,Process heat < 100 °C,0.0
+CY,Cyprus,Secondary Steel,Process heat > 1000 °C,0.0
+CY,Cyprus,Secondary Steel,Steam (boilers),0.0
+CY,Cyprus,Chemicals,Electricity (non-thermal),0.0
+CY,Cyprus,Chemicals,Electric heat,0.0
+CY,Cyprus,Chemicals,Process heat 100–400 °C,0.0
+CY,Cyprus,Chemicals,Process heat 400–1000 °C,0.0
+CY,Cyprus,Chemicals,Process heat < 100 °C,0.0
+CY,Cyprus,Chemicals,Process heat > 1000 °C,0.0
+CY,Cyprus,Chemicals,Steam (boilers),0.0
+CY,Cyprus,Cement,Electricity (non-thermal),0.1067494349636998
+CY,Cyprus,Cement,Electric heat,0.0036022505248783
+CY,Cyprus,Cement,Process heat 100–400 °C,0.0
+CY,Cyprus,Cement,Process heat 400–1000 °C,0.3334263922103063
+CY,Cyprus,Cement,Process heat < 100 °C,0.0029331646778939
+CY,Cyprus,Cement,Process heat > 1000 °C,0.9680980267644488
+CY,Cyprus,Cement,Steam (boilers),0.0
+CY,Cyprus,Pulp and Paper,Electricity (non-thermal),0.0
+CY,Cyprus,Pulp and Paper,Electric heat,0.0
+CY,Cyprus,Pulp and Paper,Process heat 100–400 °C,0.0
+CY,Cyprus,Pulp and Paper,Process heat 400–1000 °C,0.0
+CY,Cyprus,Pulp and Paper,Process heat < 100 °C,0.0
+CY,Cyprus,Pulp and Paper,Process heat > 1000 °C,0.0
+CY,Cyprus,Pulp and Paper,Steam (boilers),0.0
+CY,Cyprus,"Food, Beverages and Tobacco",Electricity (non-thermal),0.1067632686402234
+CY,Cyprus,"Food, Beverages and Tobacco",Electric heat,0.0797646393330655
+CY,Cyprus,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0125401287188569
+CY,Cyprus,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+CY,Cyprus,"Food, Beverages and Tobacco",Process heat < 100 °C,0.0597289689225534
+CY,Cyprus,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+CY,Cyprus,"Food, Beverages and Tobacco",Steam (boilers),0.2108299943853006
+CY,Cyprus,Transport Equipment,Electricity (non-thermal),0.0007076378362497
+CY,Cyprus,Transport Equipment,Electric heat,0.0010293621637502
+CY,Cyprus,Transport Equipment,Process heat 100–400 °C,0.0
+CY,Cyprus,Transport Equipment,Process heat 400–1000 °C,0.0
+CY,Cyprus,Transport Equipment,Process heat < 100 °C,0.0
+CY,Cyprus,Transport Equipment,Process heat > 1000 °C,0.0
+CY,Cyprus,Transport Equipment,Steam (boilers),0.0
+CY,Cyprus,Machinery and Equipment,Electricity (non-thermal),0.0085470591851006
+CY,Cyprus,Machinery and Equipment,Electric heat,0.0124329408148993
+CY,Cyprus,Machinery and Equipment,Process heat 100–400 °C,0.0
+CY,Cyprus,Machinery and Equipment,Process heat 400–1000 °C,0.0
+CY,Cyprus,Machinery and Equipment,Process heat < 100 °C,0.0
+CY,Cyprus,Machinery and Equipment,Process heat > 1000 °C,0.0
+CY,Cyprus,Machinery and Equipment,Steam (boilers),0.0
+CY,Cyprus,Textiles and Leather,Electricity (non-thermal),0.0023957619542144
+CY,Cyprus,Textiles and Leather,Electric heat,0.0021642380357177
+CY,Cyprus,Textiles and Leather,Process heat 100–400 °C,0.0
+CY,Cyprus,Textiles and Leather,Process heat 400–1000 °C,0.0
+CY,Cyprus,Textiles and Leather,Process heat < 100 °C,2.8959293132004328e-05
+CY,Cyprus,Textiles and Leather,Process heat > 1000 °C,0.0
+CY,Cyprus,Textiles and Leather,Steam (boilers),0.0001030407169357
+CY,Cyprus,Wood and Wood Products,Electricity (non-thermal),0.0056794573385968
+CY,Cyprus,Wood and Wood Products,Electric heat,0.0005595426554717
+CY,Cyprus,Wood and Wood Products,Process heat 100–400 °C,0.0
+CY,Cyprus,Wood and Wood Products,Process heat 400–1000 °C,0.0
+CY,Cyprus,Wood and Wood Products,Process heat < 100 °C,5.73132424309885e-05
+CY,Cyprus,Wood and Wood Products,Process heat > 1000 °C,0.0
+CY,Cyprus,Wood and Wood Products,Steam (boilers),0.0006436867635004
+CY,Cyprus,Non-ferrous Metals,Electricity (non-thermal),0.0
+CY,Cyprus,Non-ferrous Metals,Electric heat,0.0
+CY,Cyprus,Non-ferrous Metals,Process heat 100–400 °C,0.0
+CY,Cyprus,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+CY,Cyprus,Non-ferrous Metals,Process heat < 100 °C,0.0
+CY,Cyprus,Non-ferrous Metals,Process heat > 1000 °C,0.0
+CY,Cyprus,Non-ferrous Metals,Steam (boilers),0.0
+CY,Cyprus,Ceramics and Glass,Electricity (non-thermal),0.0345438277684291
+CY,Cyprus,Ceramics and Glass,Electric heat,0.041461486751224
+CY,Cyprus,Ceramics and Glass,Process heat 100–400 °C,0.0655662232759067
+CY,Cyprus,Ceramics and Glass,Process heat 400–1000 °C,0.0
+CY,Cyprus,Ceramics and Glass,Process heat < 100 °C,0.0011081086881255
+CY,Cyprus,Ceramics and Glass,Process heat > 1000 °C,0.3643029226008982
+CY,Cyprus,Ceramics and Glass,Steam (boilers),0.0135391617741891
+CZ,Czechia,Primary Steel,Electricity (non-thermal),1.9686476797725692
+CZ,Czechia,Primary Steel,Electric heat,0.0023934042261483
+CZ,Czechia,Primary Steel,Process heat 100–400 °C,0.0
+CZ,Czechia,Primary Steel,Process heat 400–1000 °C,0.4146853473718495
+CZ,Czechia,Primary Steel,Process heat < 100 °C,0.0431706373503683
+CZ,Czechia,Primary Steel,Process heat > 1000 °C,8.441791160515063
+CZ,Czechia,Primary Steel,Steam (boilers),0.9830300291688226
+CZ,Czechia,Secondary Steel,Electricity (non-thermal),0.0665569985457423
+CZ,Czechia,Secondary Steel,Electric heat,0.0853020231539018
+CZ,Czechia,Secondary Steel,Process heat 100–400 °C,0.0
+CZ,Czechia,Secondary Steel,Process heat 400–1000 °C,0.0502199308575432
+CZ,Czechia,Secondary Steel,Process heat < 100 °C,0.0011955158061698
+CZ,Czechia,Secondary Steel,Process heat > 1000 °C,0.0497733549253948
+CZ,Czechia,Secondary Steel,Steam (boilers),0.0223863653059086
+CZ,Czechia,Chemicals,Electricity (non-thermal),2.1391194910364084
+CZ,Czechia,Chemicals,Electric heat,0.1319862231648996
+CZ,Czechia,Chemicals,Process heat 100–400 °C,0.0
+CZ,Czechia,Chemicals,Process heat 400–1000 °C,2.006232308917723
+CZ,Czechia,Chemicals,Process heat < 100 °C,0.4362843376019802
+CZ,Czechia,Chemicals,Process heat > 1000 °C,0.0
+CZ,Czechia,Chemicals,Steam (boilers),4.277810953952844
+CZ,Czechia,Cement,Electricity (non-thermal),0.4127196342962297
+CZ,Czechia,Cement,Electric heat,0.0051422113104684
+CZ,Czechia,Cement,Process heat 100–400 °C,0.0
+CZ,Czechia,Cement,Process heat 400–1000 °C,2.18767365309331
+CZ,Czechia,Cement,Process heat < 100 °C,0.1159164504973565
+CZ,Czechia,Cement,Process heat > 1000 °C,1.4835144576284642
+CZ,Czechia,Cement,Steam (boilers),0.0
+CZ,Czechia,Pulp and Paper,Electricity (non-thermal),1.5639330959511648
+CZ,Czechia,Pulp and Paper,Electric heat,0.015419273633644
+CZ,Czechia,Pulp and Paper,Process heat 100–400 °C,0.0
+CZ,Czechia,Pulp and Paper,Process heat 400–1000 °C,0.0788413165742268
+CZ,Czechia,Pulp and Paper,Process heat < 100 °C,3.57999850567315
+CZ,Czechia,Pulp and Paper,Process heat > 1000 °C,0.0
+CZ,Czechia,Pulp and Paper,Steam (boilers),2.9356208403392667
+CZ,Czechia,"Food, Beverages and Tobacco",Electricity (non-thermal),1.184696582775742
+CZ,Czechia,"Food, Beverages and Tobacco",Electric heat,0.7092191444241488
+CZ,Czechia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.2792211269280494
+CZ,Czechia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+CZ,Czechia,"Food, Beverages and Tobacco",Process heat < 100 °C,1.1074236493488685
+CZ,Czechia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+CZ,Czechia,"Food, Beverages and Tobacco",Steam (boilers),3.5227085721034403
+CZ,Czechia,Transport Equipment,Electricity (non-thermal),1.7620394138802522
+CZ,Czechia,Transport Equipment,Electric heat,1.4233745861301212
+CZ,Czechia,Transport Equipment,Process heat 100–400 °C,0.0
+CZ,Czechia,Transport Equipment,Process heat 400–1000 °C,0.0
+CZ,Czechia,Transport Equipment,Process heat < 100 °C,0.8536012139742526
+CZ,Czechia,Transport Equipment,Process heat > 1000 °C,0.9182640295734462
+CZ,Czechia,Transport Equipment,Steam (boilers),1.157696064334761
+CZ,Czechia,Machinery and Equipment,Electricity (non-thermal),2.456269393255148
+CZ,Czechia,Machinery and Equipment,Electric heat,2.039612606754569
+CZ,Czechia,Machinery and Equipment,Process heat 100–400 °C,0.0
+CZ,Czechia,Machinery and Equipment,Process heat 400–1000 °C,1.0030252823969166
+CZ,Czechia,Machinery and Equipment,Process heat < 100 °C,0.1254197717621774
+CZ,Czechia,Machinery and Equipment,Process heat > 1000 °C,1.2304016841854135
+CZ,Czechia,Machinery and Equipment,Steam (boilers),1.5483283904295704
+CZ,Czechia,Textiles and Leather,Electricity (non-thermal),0.3732506026592613
+CZ,Czechia,Textiles and Leather,Electric heat,0.2661663973481148
+CZ,Czechia,Textiles and Leather,Process heat 100–400 °C,0.0
+CZ,Czechia,Textiles and Leather,Process heat 400–1000 °C,0.0
+CZ,Czechia,Textiles and Leather,Process heat < 100 °C,0.4284059657856487
+CZ,Czechia,Textiles and Leather,Process heat > 1000 °C,0.0
+CZ,Czechia,Textiles and Leather,Steam (boilers),0.8826203294026643
+CZ,Czechia,Wood and Wood Products,Electricity (non-thermal),0.5424301955587647
+CZ,Czechia,Wood and Wood Products,Electric heat,0.03995380444953
+CZ,Czechia,Wood and Wood Products,Process heat 100–400 °C,0.0
+CZ,Czechia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+CZ,Czechia,Wood and Wood Products,Process heat < 100 °C,0.1534522598475811
+CZ,Czechia,Wood and Wood Products,Process heat > 1000 °C,0.0
+CZ,Czechia,Wood and Wood Products,Steam (boilers),2.0079204625677534
+CZ,Czechia,Non-ferrous Metals,Electricity (non-thermal),0.1903634356734646
+CZ,Czechia,Non-ferrous Metals,Electric heat,0.2267701734926366
+CZ,Czechia,Non-ferrous Metals,Process heat 100–400 °C,0.0491720548325805
+CZ,Czechia,Non-ferrous Metals,Process heat 400–1000 °C,0.0554936562579458
+CZ,Czechia,Non-ferrous Metals,Process heat < 100 °C,0.0016178515418432
+CZ,Czechia,Non-ferrous Metals,Process heat > 1000 °C,0.5011036678233328
+CZ,Czechia,Non-ferrous Metals,Steam (boilers),0.1034518922366338
+CZ,Czechia,Ceramics and Glass,Electricity (non-thermal),1.0278316638961391
+CZ,Czechia,Ceramics and Glass,Electric heat,0.9920154904883838
+CZ,Czechia,Ceramics and Glass,Process heat 100–400 °C,0.7941337372715637
+CZ,Czechia,Ceramics and Glass,Process heat 400–1000 °C,0.1236562867912834
+CZ,Czechia,Ceramics and Glass,Process heat < 100 °C,0.0728072824306299
+CZ,Czechia,Ceramics and Glass,Process heat > 1000 °C,5.991008008568731
+CZ,Czechia,Ceramics and Glass,Steam (boilers),0.2252326718888441
+DE,Germany,Primary Steel,Electricity (non-thermal),12.502565231091705
+DE,Germany,Primary Steel,Electric heat,0.0518035033851099
+DE,Germany,Primary Steel,Process heat 100–400 °C,0.0
+DE,Germany,Primary Steel,Process heat 400–1000 °C,3.2001035464836383
+DE,Germany,Primary Steel,Process heat < 100 °C,0.0718453670739406
+DE,Germany,Primary Steel,Process heat > 1000 °C,46.2145125724787
+DE,Germany,Primary Steel,Steam (boilers),3.353381283094822
+DE,Germany,Secondary Steel,Electricity (non-thermal),3.888002372798417
+DE,Germany,Secondary Steel,Electric heat,5.3102001537287125
+DE,Germany,Secondary Steel,Process heat 100–400 °C,0.0
+DE,Germany,Secondary Steel,Process heat 400–1000 °C,2.623878770695866
+DE,Germany,Secondary Steel,Process heat < 100 °C,0.0163852441804085
+DE,Germany,Secondary Steel,Process heat > 1000 °C,2.8581901268522985
+DE,Germany,Secondary Steel,Steam (boilers),0.6289078643832783
+DE,Germany,Chemicals,Electricity (non-thermal),34.23149839071001
+DE,Germany,Chemicals,Electric heat,1.8044194928570976
+DE,Germany,Chemicals,Process heat 100–400 °C,0.0
+DE,Germany,Chemicals,Process heat 400–1000 °C,21.598192689490396
+DE,Germany,Chemicals,Process heat < 100 °C,4.887632616017191
+DE,Germany,Chemicals,Process heat > 1000 °C,0.0
+DE,Germany,Chemicals,Steam (boilers),44.97717671289474
+DE,Germany,Cement,Electricity (non-thermal),2.479477536992123
+DE,Germany,Cement,Electric heat,0.0353968527482438
+DE,Germany,Cement,Process heat 100–400 °C,0.0
+DE,Germany,Cement,Process heat 400–1000 °C,8.575138023729526
+DE,Germany,Cement,Process heat < 100 °C,1.158214771968537
+DE,Germany,Cement,Process heat > 1000 °C,16.28241047256793
+DE,Germany,Cement,Steam (boilers),0.0
+DE,Germany,Pulp and Paper,Electricity (non-thermal),12.661792912663028
+DE,Germany,Pulp and Paper,Electric heat,0.480456134366455
+DE,Germany,Pulp and Paper,Process heat 100–400 °C,0.0
+DE,Germany,Pulp and Paper,Process heat 400–1000 °C,2.9017328395211157
+DE,Germany,Pulp and Paper,Process heat < 100 °C,8.32285891240253
+DE,Germany,Pulp and Paper,Process heat > 1000 °C,0.0
+DE,Germany,Pulp and Paper,Steam (boilers),33.78966710288959
+DE,Germany,"Food, Beverages and Tobacco",Electricity (non-thermal),11.154670477736335
+DE,Germany,"Food, Beverages and Tobacco",Electric heat,6.7307674283482575
+DE,Germany,"Food, Beverages and Tobacco",Process heat 100–400 °C,2.448246978047845
+DE,Germany,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+DE,Germany,"Food, Beverages and Tobacco",Process heat < 100 °C,9.646977864088642
+DE,Germany,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+DE,Germany,"Food, Beverages and Tobacco",Steam (boilers),30.54606650742773
+DE,Germany,Transport Equipment,Electricity (non-thermal),8.641533206383578
+DE,Germany,Transport Equipment,Electric heat,6.227466793625205
+DE,Germany,Transport Equipment,Process heat 100–400 °C,0.0
+DE,Germany,Transport Equipment,Process heat 400–1000 °C,0.0
+DE,Germany,Transport Equipment,Process heat < 100 °C,4.987024405989431
+DE,Germany,Transport Equipment,Process heat > 1000 °C,5.181098066654397
+DE,Germany,Transport Equipment,Steam (boilers),6.258020924794125
+DE,Germany,Machinery and Equipment,Electricity (non-thermal),17.253665084137804
+DE,Germany,Machinery and Equipment,Electric heat,13.79833491587343
+DE,Germany,Machinery and Equipment,Process heat 100–400 °C,0.0
+DE,Germany,Machinery and Equipment,Process heat 400–1000 °C,7.423203516881014
+DE,Germany,Machinery and Equipment,Process heat < 100 °C,0.8001189064587184
+DE,Germany,Machinery and Equipment,Process heat > 1000 °C,8.895780594619138
+DE,Germany,Machinery and Equipment,Steam (boilers),9.94979228978564
+DE,Germany,Textiles and Leather,Electricity (non-thermal),1.0246402365992346
+DE,Germany,Textiles and Leather,Electric heat,0.7553597634070357
+DE,Germany,Textiles and Leather,Process heat 100–400 °C,0.0
+DE,Germany,Textiles and Leather,Process heat 400–1000 °C,0.0
+DE,Germany,Textiles and Leather,Process heat < 100 °C,0.8205711945309451
+DE,Germany,Textiles and Leather,Process heat > 1000 °C,0.0
+DE,Germany,Textiles and Leather,Steam (boilers),1.7753095100285263
+DE,Germany,Wood and Wood Products,Electricity (non-thermal),4.652416152450672
+DE,Germany,Wood and Wood Products,Electric heat,0.3915838475577125
+DE,Germany,Wood and Wood Products,Process heat 100–400 °C,0.0
+DE,Germany,Wood and Wood Products,Process heat 400–1000 °C,0.0
+DE,Germany,Wood and Wood Products,Process heat < 100 °C,0.9965087463753256
+DE,Germany,Wood and Wood Products,Process heat > 1000 °C,0.0
+DE,Germany,Wood and Wood Products,Steam (boilers),16.494020368708554
+DE,Germany,Non-ferrous Metals,Electricity (non-thermal),5.1036566704127
+DE,Germany,Non-ferrous Metals,Electric heat,10.030956804648662
+DE,Germany,Non-ferrous Metals,Process heat 100–400 °C,1.5916005251193035
+DE,Germany,Non-ferrous Metals,Process heat 400–1000 °C,0.3542008947186823
+DE,Germany,Non-ferrous Metals,Process heat < 100 °C,0.0266383738835483
+DE,Germany,Non-ferrous Metals,Process heat > 1000 °C,7.567917594575819
+DE,Germany,Non-ferrous Metals,Steam (boilers),1.2252692578023296
+DE,Germany,Ceramics and Glass,Electricity (non-thermal),5.256037820596738
+DE,Germany,Ceramics and Glass,Electric heat,5.039087789670738
+DE,Germany,Ceramics and Glass,Process heat 100–400 °C,4.686593044622499
+DE,Germany,Ceramics and Glass,Process heat 400–1000 °C,0.6831162233407388
+DE,Germany,Ceramics and Glass,Process heat < 100 °C,0.2855247682765366
+DE,Germany,Ceramics and Glass,Process heat > 1000 °C,34.670635053231564
+DE,Germany,Ceramics and Glass,Steam (boilers),1.0576116771353856
+DK,Denmark,Primary Steel,Electricity (non-thermal),0.0
+DK,Denmark,Primary Steel,Electric heat,0.0
+DK,Denmark,Primary Steel,Process heat 100–400 °C,0.0
+DK,Denmark,Primary Steel,Process heat 400–1000 °C,0.0
+DK,Denmark,Primary Steel,Process heat < 100 °C,0.0
+DK,Denmark,Primary Steel,Process heat > 1000 °C,0.0
+DK,Denmark,Primary Steel,Steam (boilers),0.0
+DK,Denmark,Secondary Steel,Electricity (non-thermal),0.09842005910546
+DK,Denmark,Secondary Steel,Electric heat,0.3229999408972948
+DK,Denmark,Secondary Steel,Process heat 100–400 °C,0.0
+DK,Denmark,Secondary Steel,Process heat 400–1000 °C,0.2935584380246662
+DK,Denmark,Secondary Steel,Process heat < 100 °C,0.0276601535241497
+DK,Denmark,Secondary Steel,Process heat > 1000 °C,0.2257759240045734
+DK,Denmark,Secondary Steel,Steam (boilers),0.0816663286295695
+DK,Denmark,Chemicals,Electricity (non-thermal),0.0
+DK,Denmark,Chemicals,Electric heat,0.0
+DK,Denmark,Chemicals,Process heat 100–400 °C,0.0
+DK,Denmark,Chemicals,Process heat 400–1000 °C,0.0
+DK,Denmark,Chemicals,Process heat < 100 °C,0.0
+DK,Denmark,Chemicals,Process heat > 1000 °C,0.0
+DK,Denmark,Chemicals,Steam (boilers),0.0
+DK,Denmark,Cement,Electricity (non-thermal),0.1834301146179516
+DK,Denmark,Cement,Electric heat,0.0006340580289702
+DK,Denmark,Cement,Process heat 100–400 °C,0.0
+DK,Denmark,Cement,Process heat 400–1000 °C,0.3054826421340241
+DK,Denmark,Cement,Process heat < 100 °C,0.1439031581542863
+DK,Denmark,Cement,Process heat > 1000 °C,1.674765494371064
+DK,Denmark,Cement,Steam (boilers),0.0
+DK,Denmark,Pulp and Paper,Electricity (non-thermal),0.1944821017960429
+DK,Denmark,Pulp and Paper,Electric heat,0.0090775848648152
+DK,Denmark,Pulp and Paper,Process heat 100–400 °C,0.0
+DK,Denmark,Pulp and Paper,Process heat 400–1000 °C,0.0626288863431535
+DK,Denmark,Pulp and Paper,Process heat < 100 °C,0.0750772754900065
+DK,Denmark,Pulp and Paper,Process heat > 1000 °C,0.0
+DK,Denmark,Pulp and Paper,Steam (boilers),0.3458093530660236
+DK,Denmark,"Food, Beverages and Tobacco",Electricity (non-thermal),1.571650352375057
+DK,Denmark,"Food, Beverages and Tobacco",Electric heat,1.0071981144613344
+DK,Denmark,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.2573065100161473
+DK,Denmark,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+DK,Denmark,"Food, Beverages and Tobacco",Process heat < 100 °C,1.2863593629862229
+DK,Denmark,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+DK,Denmark,"Food, Beverages and Tobacco",Steam (boilers),3.6574795839674903
+DK,Denmark,Transport Equipment,Electricity (non-thermal),0.0500233146162816
+DK,Denmark,Transport Equipment,Electric heat,0.0410786853942572
+DK,Denmark,Transport Equipment,Process heat 100–400 °C,0.0
+DK,Denmark,Transport Equipment,Process heat 400–1000 °C,0.0
+DK,Denmark,Transport Equipment,Process heat < 100 °C,0.0265540385228961
+DK,Denmark,Transport Equipment,Process heat > 1000 °C,0.0246959949761831
+DK,Denmark,Transport Equipment,Steam (boilers),0.0356100572707112
+DK,Denmark,Machinery and Equipment,Electricity (non-thermal),0.7283542699634725
+DK,Denmark,Machinery and Equipment,Electric heat,0.624150730044215
+DK,Denmark,Machinery and Equipment,Process heat 100–400 °C,0.0
+DK,Denmark,Machinery and Equipment,Process heat 400–1000 °C,0.2796997809461206
+DK,Denmark,Machinery and Equipment,Process heat < 100 °C,0.0840145710940127
+DK,Denmark,Machinery and Equipment,Process heat > 1000 °C,0.3443890060358574
+DK,Denmark,Machinery and Equipment,Steam (boilers),0.5430430557385137
+DK,Denmark,Textiles and Leather,Electricity (non-thermal),0.0676297660477538
+DK,Denmark,Textiles and Leather,Electric heat,0.0526902339587693
+DK,Denmark,Textiles and Leather,Process heat 100–400 °C,0.0
+DK,Denmark,Textiles and Leather,Process heat 400–1000 °C,0.0
+DK,Denmark,Textiles and Leather,Process heat < 100 °C,0.0337113059067232
+DK,Denmark,Textiles and Leather,Process heat > 1000 °C,0.0
+DK,Denmark,Textiles and Leather,Steam (boilers),0.0740882900370237
+DK,Denmark,Wood and Wood Products,Electricity (non-thermal),0.2106065956281871
+DK,Denmark,Wood and Wood Products,Electric heat,0.0125124043641314
+DK,Denmark,Wood and Wood Products,Process heat 100–400 °C,0.0
+DK,Denmark,Wood and Wood Products,Process heat 400–1000 °C,0.0
+DK,Denmark,Wood and Wood Products,Process heat < 100 °C,0.0469495589802516
+DK,Denmark,Wood and Wood Products,Process heat > 1000 °C,0.0
+DK,Denmark,Wood and Wood Products,Steam (boilers),0.4081796991997143
+DK,Denmark,Non-ferrous Metals,Electricity (non-thermal),0.0
+DK,Denmark,Non-ferrous Metals,Electric heat,0.0
+DK,Denmark,Non-ferrous Metals,Process heat 100–400 °C,0.0
+DK,Denmark,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+DK,Denmark,Non-ferrous Metals,Process heat < 100 °C,0.0
+DK,Denmark,Non-ferrous Metals,Process heat > 1000 °C,0.0
+DK,Denmark,Non-ferrous Metals,Steam (boilers),0.0
+DK,Denmark,Ceramics and Glass,Electricity (non-thermal),0.3581711450733376
+DK,Denmark,Ceramics and Glass,Electric heat,0.388623682288701
+DK,Denmark,Ceramics and Glass,Process heat 100–400 °C,0.5013417523125262
+DK,Denmark,Ceramics and Glass,Process heat 400–1000 °C,0.0153663867493961
+DK,Denmark,Ceramics and Glass,Process heat < 100 °C,0.1516537847240262
+DK,Denmark,Ceramics and Glass,Process heat > 1000 °C,3.101346377701149
+DK,Denmark,Ceramics and Glass,Steam (boilers),0.1447137198154201
+EE,Estonia,Primary Steel,Electricity (non-thermal),0.0
+EE,Estonia,Primary Steel,Electric heat,0.0
+EE,Estonia,Primary Steel,Process heat 100–400 °C,0.0
+EE,Estonia,Primary Steel,Process heat 400–1000 °C,0.0
+EE,Estonia,Primary Steel,Process heat < 100 °C,0.0
+EE,Estonia,Primary Steel,Process heat > 1000 °C,0.0
+EE,Estonia,Primary Steel,Steam (boilers),0.0
+EE,Estonia,Secondary Steel,Electricity (non-thermal),0.0
+EE,Estonia,Secondary Steel,Electric heat,0.0
+EE,Estonia,Secondary Steel,Process heat 100–400 °C,0.0
+EE,Estonia,Secondary Steel,Process heat 400–1000 °C,0.0
+EE,Estonia,Secondary Steel,Process heat < 100 °C,0.0
+EE,Estonia,Secondary Steel,Process heat > 1000 °C,0.0
+EE,Estonia,Secondary Steel,Steam (boilers),0.0
+EE,Estonia,Chemicals,Electricity (non-thermal),0.0686230572394935
+EE,Estonia,Chemicals,Electric heat,0.0112086346860814
+EE,Estonia,Chemicals,Process heat 100–400 °C,0.0
+EE,Estonia,Chemicals,Process heat 400–1000 °C,0.034941517220261
+EE,Estonia,Chemicals,Process heat < 100 °C,0.0073689717011478
+EE,Estonia,Chemicals,Process heat > 1000 °C,0.0
+EE,Estonia,Chemicals,Steam (boilers),0.1489271103635615
+EE,Estonia,Cement,Electricity (non-thermal),0.120784827998181
+EE,Estonia,Cement,Electric heat,0.0043270011343018
+EE,Estonia,Cement,Process heat 100–400 °C,0.0
+EE,Estonia,Cement,Process heat 400–1000 °C,0.0233512162100196
+EE,Estonia,Cement,Process heat < 100 °C,0.0260844145574439
+EE,Estonia,Cement,Process heat > 1000 °C,0.1280197489681967
+EE,Estonia,Cement,Steam (boilers),0.0
+EE,Estonia,Pulp and Paper,Electricity (non-thermal),0.3060043603921246
+EE,Estonia,Pulp and Paper,Electric heat,0.0067579653958346
+EE,Estonia,Pulp and Paper,Process heat 100–400 °C,0.0
+EE,Estonia,Pulp and Paper,Process heat 400–1000 °C,0.0069934907990839
+EE,Estonia,Pulp and Paper,Process heat < 100 °C,0.2772538202127104
+EE,Estonia,Pulp and Paper,Process heat > 1000 °C,0.0
+EE,Estonia,Pulp and Paper,Steam (boilers),0.0730434692567151
+EE,Estonia,"Food, Beverages and Tobacco",Electricity (non-thermal),0.1851649662140652
+EE,Estonia,"Food, Beverages and Tobacco",Electric heat,0.1412668330066363
+EE,Estonia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.016964757244928
+EE,Estonia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+EE,Estonia,"Food, Beverages and Tobacco",Process heat < 100 °C,0.0967528284970869
+EE,Estonia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+EE,Estonia,"Food, Beverages and Tobacco",Steam (boilers),0.3327406150372834
+EE,Estonia,Transport Equipment,Electricity (non-thermal),0.0254577442638687
+EE,Estonia,Transport Equipment,Electric heat,0.0317122557436762
+EE,Estonia,Transport Equipment,Process heat 100–400 °C,0.0
+EE,Estonia,Transport Equipment,Process heat 400–1000 °C,0.0
+EE,Estonia,Transport Equipment,Process heat < 100 °C,0.0031696830681146
+EE,Estonia,Transport Equipment,Process heat > 1000 °C,0.00637412755873
+EE,Estonia,Transport Equipment,Steam (boilers),0.0290391893656102
+EE,Estonia,Machinery and Equipment,Electricity (non-thermal),0.1246375368622589
+EE,Estonia,Machinery and Equipment,Electric heat,0.1490724631450316
+EE,Estonia,Machinery and Equipment,Process heat 100–400 °C,0.0
+EE,Estonia,Machinery and Equipment,Process heat 400–1000 °C,0.0187420495540926
+EE,Estonia,Machinery and Equipment,Process heat < 100 °C,0.0014433598638397
+EE,Estonia,Machinery and Equipment,Process heat > 1000 °C,0.0345348853814915
+EE,Estonia,Machinery and Equipment,Steam (boilers),0.1300607051932855
+EE,Estonia,Textiles and Leather,Electricity (non-thermal),0.0402628226494484
+EE,Estonia,Textiles and Leather,Electric heat,0.0339671773605381
+EE,Estonia,Textiles and Leather,Process heat 100–400 °C,0.0
+EE,Estonia,Textiles and Leather,Process heat 400–1000 °C,0.0
+EE,Estonia,Textiles and Leather,Process heat < 100 °C,0.0133788619610049
+EE,Estonia,Textiles and Leather,Process heat > 1000 °C,0.0
+EE,Estonia,Textiles and Leather,Steam (boilers),0.0396041380290084
+EE,Estonia,Wood and Wood Products,Electricity (non-thermal),0.4755691707069561
+EE,Estonia,Wood and Wood Products,Electric heat,0.0437508292814422
+EE,Estonia,Wood and Wood Products,Process heat 100–400 °C,0.0
+EE,Estonia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+EE,Estonia,Wood and Wood Products,Process heat < 100 °C,0.0234663785522169
+EE,Estonia,Wood and Wood Products,Process heat > 1000 °C,0.0
+EE,Estonia,Wood and Wood Products,Steam (boilers),0.2636976214593847
+EE,Estonia,Non-ferrous Metals,Electricity (non-thermal),0.0052420664659945
+EE,Estonia,Non-ferrous Metals,Electric heat,0.0083779335319154
+EE,Estonia,Non-ferrous Metals,Process heat 100–400 °C,0.0
+EE,Estonia,Non-ferrous Metals,Process heat 400–1000 °C,0.0001832770551621
+EE,Estonia,Non-ferrous Metals,Process heat < 100 °C,1.403116595155605e-05
+EE,Estonia,Non-ferrous Metals,Process heat > 1000 °C,0.004534757373719
+EE,Estonia,Non-ferrous Metals,Steam (boilers),0.0014239344072572
+EE,Estonia,Ceramics and Glass,Electricity (non-thermal),0.0286164274678571
+EE,Estonia,Ceramics and Glass,Electric heat,0.0207517433911271
+EE,Estonia,Ceramics and Glass,Process heat 100–400 °C,0.0001679026391109
+EE,Estonia,Ceramics and Glass,Process heat 400–1000 °C,0.0011335955025537
+EE,Estonia,Ceramics and Glass,Process heat < 100 °C,1.3753955595326208e-05
+EE,Estonia,Ceramics and Glass,Process heat > 1000 °C,0.014446280469622
+EE,Estonia,Ceramics and Glass,Steam (boilers),7.308770599025634e-05
+EL,Greece,Primary Steel,Electricity (non-thermal),0.0
+EL,Greece,Primary Steel,Electric heat,0.0
+EL,Greece,Primary Steel,Process heat 100–400 °C,0.0
+EL,Greece,Primary Steel,Process heat 400–1000 °C,0.0
+EL,Greece,Primary Steel,Process heat < 100 °C,0.0
+EL,Greece,Primary Steel,Process heat > 1000 °C,0.0
+EL,Greece,Primary Steel,Steam (boilers),0.0
+EL,Greece,Secondary Steel,Electricity (non-thermal),0.5243976644422612
+EL,Greece,Secondary Steel,Electric heat,0.5999823355676346
+EL,Greece,Secondary Steel,Process heat 100–400 °C,0.0
+EL,Greece,Secondary Steel,Process heat 400–1000 °C,0.237450661582804
+EL,Greece,Secondary Steel,Process heat < 100 °C,0.0010751651366296
+EL,Greece,Secondary Steel,Process heat > 1000 °C,0.2721046918743126
+EL,Greece,Secondary Steel,Steam (boilers),0.0577294813963571
+EL,Greece,Chemicals,Electricity (non-thermal),0.2881015985903149
+EL,Greece,Chemicals,Electric heat,0.0432378469232184
+EL,Greece,Chemicals,Process heat 100–400 °C,0.0
+EL,Greece,Chemicals,Process heat 400–1000 °C,0.1278268698152774
+EL,Greece,Chemicals,Process heat < 100 °C,0.0195600876554181
+EL,Greece,Chemicals,Process heat > 1000 °C,0.0
+EL,Greece,Chemicals,Steam (boilers),0.253926221857134
+EL,Greece,Cement,Electricity (non-thermal),0.671498629887086
+EL,Greece,Cement,Electric heat,0.0253760520649767
+EL,Greece,Cement,Process heat 100–400 °C,0.0
+EL,Greece,Cement,Process heat 400–1000 °C,2.350202811221926
+EL,Greece,Cement,Process heat < 100 °C,0.0089990754623553
+EL,Greece,Cement,Process heat > 1000 °C,2.269913514993954
+EL,Greece,Cement,Steam (boilers),0.0
+EL,Greece,Pulp and Paper,Electricity (non-thermal),0.2007194672028104
+EL,Greece,Pulp and Paper,Electric heat,0.0176612547949608
+EL,Greece,Pulp and Paper,Process heat 100–400 °C,0.0
+EL,Greece,Pulp and Paper,Process heat 400–1000 °C,0.0746348029226841
+EL,Greece,Pulp and Paper,Process heat < 100 °C,0.0525634354274373
+EL,Greece,Pulp and Paper,Process heat > 1000 °C,0.0
+EL,Greece,Pulp and Paper,Steam (boilers),0.345853233606186
+EL,Greece,"Food, Beverages and Tobacco",Electricity (non-thermal),1.057786916614908
+EL,Greece,"Food, Beverages and Tobacco",Electric heat,0.7334853616063829
+EL,Greece,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.1785482682330594
+EL,Greece,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+EL,Greece,"Food, Beverages and Tobacco",Process heat < 100 °C,0.7674419610444092
+EL,Greece,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+EL,Greece,"Food, Beverages and Tobacco",Steam (boilers),2.641749492501241
+EL,Greece,Transport Equipment,Electricity (non-thermal),0.0230636882880375
+EL,Greece,Transport Equipment,Electric heat,0.0273613117007747
+EL,Greece,Transport Equipment,Process heat 100–400 °C,0.0
+EL,Greece,Transport Equipment,Process heat 400–1000 °C,0.0
+EL,Greece,Transport Equipment,Process heat < 100 °C,0.0033260594013432
+EL,Greece,Transport Equipment,Process heat > 1000 °C,0.0022663283793411
+EL,Greece,Transport Equipment,Steam (boilers),0.0085896122305033
+EL,Greece,Machinery and Equipment,Electricity (non-thermal),0.3273829247515443
+EL,Greece,Machinery and Equipment,Electric heat,0.2870890752557917
+EL,Greece,Machinery and Equipment,Process heat 100–400 °C,0.0
+EL,Greece,Machinery and Equipment,Process heat 400–1000 °C,0.1217378097766424
+EL,Greece,Machinery and Equipment,Process heat < 100 °C,0.0071680204777425
+EL,Greece,Machinery and Equipment,Process heat > 1000 °C,0.1366808617934344
+EL,Greece,Machinery and Equipment,Steam (boilers),0.1608923079448443
+EL,Greece,Textiles and Leather,Electricity (non-thermal),0.1377801058558395
+EL,Greece,Textiles and Leather,Electric heat,0.1051168941517746
+EL,Greece,Textiles and Leather,Process heat 100–400 °C,0.0
+EL,Greece,Textiles and Leather,Process heat 400–1000 °C,0.0
+EL,Greece,Textiles and Leather,Process heat < 100 °C,0.0897805297305531
+EL,Greece,Textiles and Leather,Process heat > 1000 °C,0.0
+EL,Greece,Textiles and Leather,Steam (boilers),0.2057184702618323
+EL,Greece,Wood and Wood Products,Electricity (non-thermal),0.1012949620682404
+EL,Greece,Wood and Wood Products,Electric heat,0.0094880379413686
+EL,Greece,Wood and Wood Products,Process heat 100–400 °C,0.0
+EL,Greece,Wood and Wood Products,Process heat 400–1000 °C,0.0
+EL,Greece,Wood and Wood Products,Process heat < 100 °C,0.0159806654461469
+EL,Greece,Wood and Wood Products,Process heat > 1000 °C,0.0
+EL,Greece,Wood and Wood Products,Steam (boilers),0.2686063345442441
+EL,Greece,Non-ferrous Metals,Electricity (non-thermal),1.0161651917259689
+EL,Greece,Non-ferrous Metals,Electric heat,2.763684808283975
+EL,Greece,Non-ferrous Metals,Process heat 100–400 °C,0.842243408416887
+EL,Greece,Non-ferrous Metals,Process heat 400–1000 °C,0.0610316546107689
+EL,Greece,Non-ferrous Metals,Process heat < 100 °C,0.008787623900487
+EL,Greece,Non-ferrous Metals,Process heat > 1000 °C,2.2455006074703467
+EL,Greece,Non-ferrous Metals,Steam (boilers),0.1934597055915659
+EL,Greece,Ceramics and Glass,Electricity (non-thermal),0.2281462474555864
+EL,Greece,Ceramics and Glass,Electric heat,0.287200070583821
+EL,Greece,Ceramics and Glass,Process heat 100–400 °C,0.2160744560435622
+EL,Greece,Ceramics and Glass,Process heat 400–1000 °C,0.0081527968873191
+EL,Greece,Ceramics and Glass,Process heat < 100 °C,0.0029760948406221
+EL,Greece,Ceramics and Glass,Process heat > 1000 °C,1.3235508102717397
+EL,Greece,Ceramics and Glass,Steam (boilers),0.0456664402870513
+ES,Spain,Primary Steel,Electricity (non-thermal),2.493672903134849
+ES,Spain,Primary Steel,Electric heat,0.0019670079260926
+ES,Spain,Primary Steel,Process heat 100–400 °C,0.0
+ES,Spain,Primary Steel,Process heat 400–1000 °C,0.4253738141590604
+ES,Spain,Primary Steel,Process heat < 100 °C,0.1343849406538426
+ES,Spain,Primary Steel,Process heat > 1000 °C,6.2865996528955455
+ES,Spain,Primary Steel,Steam (boilers),0.4032967059000253
+ES,Spain,Secondary Steel,Electricity (non-thermal),3.907912410877344
+ES,Spain,Secondary Steel,Electric heat,4.655795408009406
+ES,Spain,Secondary Steel,Process heat 100–400 °C,0.0
+ES,Spain,Secondary Steel,Process heat 400–1000 °C,1.6616198554687234
+ES,Spain,Secondary Steel,Process heat < 100 °C,0.1453469377867252
+ES,Spain,Secondary Steel,Process heat > 1000 °C,1.747673883212749
+ES,Spain,Secondary Steel,Steam (boilers),0.3586987778736895
+ES,Spain,Chemicals,Electricity (non-thermal),5.808015105455527
+ES,Spain,Chemicals,Electric heat,0.1361998486208959
+ES,Spain,Chemicals,Process heat 100–400 °C,0.0
+ES,Spain,Chemicals,Process heat 400–1000 °C,6.325383919968331
+ES,Spain,Chemicals,Process heat < 100 °C,1.804579171709291
+ES,Spain,Chemicals,Process heat > 1000 °C,0.0
+ES,Spain,Chemicals,Steam (boilers),10.9604379019037
+ES,Spain,Cement,Electricity (non-thermal),0.928667795300844
+ES,Spain,Cement,Electric heat,0.003970892363298
+ES,Spain,Cement,Process heat 100–400 °C,0.0
+ES,Spain,Cement,Process heat 400–1000 °C,5.7079038971675065
+ES,Spain,Cement,Process heat < 100 °C,0.3524150434306509
+ES,Spain,Cement,Process heat > 1000 °C,5.450850056589752
+ES,Spain,Cement,Steam (boilers),0.0
+ES,Spain,Pulp and Paper,Electricity (non-thermal),4.290171325413709
+ES,Spain,Pulp and Paper,Electric heat,0.0697642600085611
+ES,Spain,Pulp and Paper,Process heat 100–400 °C,0.0
+ES,Spain,Pulp and Paper,Process heat 400–1000 °C,0.5624789866349662
+ES,Spain,Pulp and Paper,Process heat < 100 °C,4.605364399492591
+ES,Spain,Pulp and Paper,Process heat > 1000 °C,0.0
+ES,Spain,Pulp and Paper,Steam (boilers),9.312625925498311
+ES,Spain,"Food, Beverages and Tobacco",Electricity (non-thermal),6.473557096373814
+ES,Spain,"Food, Beverages and Tobacco",Electric heat,4.471221777418665
+ES,Spain,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.9263962149937875
+ES,Spain,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+ES,Spain,"Food, Beverages and Tobacco",Process heat < 100 °C,4.785298577887938
+ES,Spain,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+ES,Spain,"Food, Beverages and Tobacco",Steam (boilers),15.235515947765764
+ES,Spain,Transport Equipment,Electricity (non-thermal),2.1367567965476715
+ES,Spain,Transport Equipment,Electric heat,1.9282432034568209
+ES,Spain,Transport Equipment,Process heat 100–400 °C,0.0
+ES,Spain,Transport Equipment,Process heat 400–1000 °C,0.0
+ES,Spain,Transport Equipment,Process heat < 100 °C,0.8121240142197599
+ES,Spain,Transport Equipment,Process heat > 1000 °C,0.8712912631163268
+ES,Spain,Transport Equipment,Steam (boilers),0.9200643593457356
+ES,Spain,Machinery and Equipment,Electricity (non-thermal),3.0589923410753053
+ES,Spain,Machinery and Equipment,Electric heat,1.9330076589362983
+ES,Spain,Machinery and Equipment,Process heat 100–400 °C,0.0
+ES,Spain,Machinery and Equipment,Process heat 400–1000 °C,1.7728206845685417
+ES,Spain,Machinery and Equipment,Process heat < 100 °C,0.2854598323656364
+ES,Spain,Machinery and Equipment,Process heat > 1000 °C,1.9500330071456584
+ES,Spain,Machinery and Equipment,Steam (boilers),1.6352626319870858
+ES,Spain,Textiles and Leather,Electricity (non-thermal),0.7695742522647819
+ES,Spain,Textiles and Leather,Electric heat,0.5594257477420663
+ES,Spain,Textiles and Leather,Process heat 100–400 °C,0.0
+ES,Spain,Textiles and Leather,Process heat 400–1000 °C,0.0
+ES,Spain,Textiles and Leather,Process heat < 100 °C,0.683060209822659
+ES,Spain,Textiles and Leather,Process heat > 1000 °C,0.0
+ES,Spain,Textiles and Leather,Steam (boilers),1.4021190029660189
+ES,Spain,Wood and Wood Products,Electricity (non-thermal),1.59999797762352
+ES,Spain,Wood and Wood Products,Electric heat,0.0910020223847416
+ES,Spain,Wood and Wood Products,Process heat 100–400 °C,0.0
+ES,Spain,Wood and Wood Products,Process heat 400–1000 °C,0.0
+ES,Spain,Wood and Wood Products,Process heat < 100 °C,0.4973093480963166
+ES,Spain,Wood and Wood Products,Process heat > 1000 °C,0.0
+ES,Spain,Wood and Wood Products,Steam (boilers),5.371063366726246
+ES,Spain,Non-ferrous Metals,Electricity (non-thermal),2.804819430262915
+ES,Spain,Non-ferrous Metals,Electric heat,4.263265858624882
+ES,Spain,Non-ferrous Metals,Process heat 100–400 °C,1.0059182007777907
+ES,Spain,Non-ferrous Metals,Process heat 400–1000 °C,0.1233190521300562
+ES,Spain,Non-ferrous Metals,Process heat < 100 °C,0.0986666170541285
+ES,Spain,Non-ferrous Metals,Process heat > 1000 °C,4.475897455021597
+ES,Spain,Non-ferrous Metals,Steam (boilers),0.5288732396488496
+ES,Spain,Ceramics and Glass,Electricity (non-thermal),3.2645360829706096
+ES,Spain,Ceramics and Glass,Electric heat,2.9508252293724158
+ES,Spain,Ceramics and Glass,Process heat 100–400 °C,3.1547089653012788
+ES,Spain,Ceramics and Glass,Process heat 400–1000 °C,0.4775117318240863
+ES,Spain,Ceramics and Glass,Process heat < 100 °C,0.6066743640740839
+ES,Spain,Ceramics and Glass,Process heat > 1000 °C,24.66870440677518
+ES,Spain,Ceramics and Glass,Steam (boilers),0.7102247244826544
+EU27,EU27,Primary Steel,Electricity (non-thermal),39.96809568775421
+EU27,EU27,Primary Steel,Electric heat,0.1564631112648232
+EU27,EU27,Primary Steel,Process heat 100–400 °C,0.0
+EU27,EU27,Primary Steel,Process heat 400–1000 °C,8.866952589889458
+EU27,EU27,Primary Steel,Process heat < 100 °C,0.3501054163113852
+EU27,EU27,Primary Steel,Process heat > 1000 °C,133.17077418868962
+EU27,EU27,Primary Steel,Steam (boilers),10.861299525698325
+EU27,EU27,Secondary Steel,Electricity (non-thermal),21.897683540361182
+EU27,EU27,Secondary Steel,Electric heat,32.15686338709819
+EU27,EU27,Secondary Steel,Process heat 100–400 °C,0.0
+EU27,EU27,Secondary Steel,Process heat 400–1000 °C,15.485246925196728
+EU27,EU27,Secondary Steel,Process heat < 100 °C,0.2628502927873494
+EU27,EU27,Secondary Steel,Process heat > 1000 °C,14.964038582622472
+EU27,EU27,Secondary Steel,Steam (boilers),3.935101260475386
+EU27,EU27,Chemicals,Electricity (non-thermal),103.09269802216714
+EU27,EU27,Chemicals,Electric heat,6.414757727896753
+EU27,EU27,Chemicals,Process heat 100–400 °C,0.0
+EU27,EU27,Chemicals,Process heat 400–1000 °C,80.6662738341779
+EU27,EU27,Chemicals,Process heat < 100 °C,19.1452277358372
+EU27,EU27,Chemicals,Process heat > 1000 °C,0.0
+EU27,EU27,Chemicals,Steam (boilers),185.4036407804693
+EU27,EU27,Cement,Electricity (non-thermal),14.634681801828192
+EU27,EU27,Cement,Electric heat,0.2580130113706773
+EU27,EU27,Cement,Process heat 100–400 °C,0.0
+EU27,EU27,Cement,Process heat 400–1000 °C,54.64930388781128
+EU27,EU27,Cement,Process heat < 100 °C,4.371290031680143
+EU27,EU27,Cement,Process heat > 1000 °C,76.48564518335175
+EU27,EU27,Cement,Steam (boilers),0.0
+EU27,EU27,Pulp and Paper,Electricity (non-thermal),73.78427644297616
+EU27,EU27,Pulp and Paper,Electric heat,1.678461282099713
+EU27,EU27,Pulp and Paper,Process heat 100–400 °C,0.0
+EU27,EU27,Pulp and Paper,Process heat 400–1000 °C,7.951098663709941
+EU27,EU27,Pulp and Paper,Process heat < 100 °C,118.42825768196828
+EU27,EU27,Pulp and Paper,Process heat > 1000 °C,0.0
+EU27,EU27,Pulp and Paper,Steam (boilers),160.6874194507978
+EU27,EU27,"Food, Beverages and Tobacco",Electricity (non-thermal),65.96766455916496
+EU27,EU27,"Food, Beverages and Tobacco",Electric heat,43.55199179116148
+EU27,EU27,"Food, Beverages and Tobacco",Process heat 100–400 °C,11.660076169774245
+EU27,EU27,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+EU27,EU27,"Food, Beverages and Tobacco",Process heat < 100 °C,50.54550220056106
+EU27,EU27,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+EU27,EU27,"Food, Beverages and Tobacco",Steam (boilers),163.87458014617894
+EU27,EU27,Transport Equipment,Electricity (non-thermal),24.44667400849139
+EU27,EU27,Transport Equipment,Electric heat,21.094286991595137
+EU27,EU27,Transport Equipment,Process heat 100–400 °C,0.0
+EU27,EU27,Transport Equipment,Process heat 400–1000 °C,0.0
+EU27,EU27,Transport Equipment,Process heat < 100 °C,10.724019479012446
+EU27,EU27,Transport Equipment,Process heat > 1000 °C,11.49993845789958
+EU27,EU27,Transport Equipment,Steam (boilers),14.823866742727716
+EU27,EU27,Machinery and Equipment,Electricity (non-thermal),60.1187506873319
+EU27,EU27,Machinery and Equipment,Electric heat,49.16138831281933
+EU27,EU27,Machinery and Equipment,Process heat 100–400 °C,0.0
+EU27,EU27,Machinery and Equipment,Process heat 400–1000 °C,24.95441957185664
+EU27,EU27,Machinery and Equipment,Process heat < 100 °C,2.791794232324671
+EU27,EU27,Machinery and Equipment,Process heat > 1000 °C,29.835461084924717
+EU27,EU27,Machinery and Equipment,Steam (boilers),33.17790522144918
+EU27,EU27,Textiles and Leather,Electricity (non-thermal),9.163436104279317
+EU27,EU27,Textiles and Leather,Electric heat,6.810176895900475
+EU27,EU27,Textiles and Leather,Process heat 100–400 °C,0.0
+EU27,EU27,Textiles and Leather,Process heat 400–1000 °C,0.0
+EU27,EU27,Textiles and Leather,Process heat < 100 °C,7.375275678939498
+EU27,EU27,Textiles and Leather,Process heat > 1000 °C,0.0
+EU27,EU27,Textiles and Leather,Steam (boilers),16.02238329085346
+EU27,EU27,Wood and Wood Products,Electricity (non-thermal),26.056421702731157
+EU27,EU27,Wood and Wood Products,Electric heat,2.1936562972735154
+EU27,EU27,Wood and Wood Products,Process heat 100–400 °C,0.0
+EU27,EU27,Wood and Wood Products,Process heat 400–1000 °C,0.0
+EU27,EU27,Wood and Wood Products,Process heat < 100 °C,4.83514314032798
+EU27,EU27,Wood and Wood Products,Process heat > 1000 °C,0.0
+EU27,EU27,Wood and Wood Products,Steam (boilers),75.75819995739866
+EU27,EU27,Non-ferrous Metals,Electricity (non-thermal),19.02934435807379
+EU27,EU27,Non-ferrous Metals,Electric heat,40.50320393873745
+EU27,EU27,Non-ferrous Metals,Process heat 100–400 °C,8.738173492632175
+EU27,EU27,Non-ferrous Metals,Process heat 400–1000 °C,1.9130076818113315
+EU27,EU27,Non-ferrous Metals,Process heat < 100 °C,0.2255930121731472
+EU27,EU27,Non-ferrous Metals,Process heat > 1000 °C,33.231714682775795
+EU27,EU27,Non-ferrous Metals,Steam (boilers),6.811998550929063
+EU27,EU27,Ceramics and Glass,Electricity (non-thermal),26.142942165324136
+EU27,EU27,Ceramics and Glass,Electric heat,25.347106021443263
+EU27,EU27,Ceramics and Glass,Process heat 100–400 °C,21.729021234840545
+EU27,EU27,Ceramics and Glass,Process heat 400–1000 °C,3.273201617612502
+EU27,EU27,Ceramics and Glass,Process heat < 100 °C,1.8488495173370143
+EU27,EU27,Ceramics and Glass,Process heat > 1000 °C,164.609536290042
+EU27,EU27,Ceramics and Glass,Steam (boilers),6.266392291692217
+FI,Finland,Primary Steel,Electricity (non-thermal),2.296274276694048
+FI,Finland,Primary Steel,Electric heat,0.0137236857602987
+FI,Finland,Primary Steel,Process heat 100–400 °C,0.0
+FI,Finland,Primary Steel,Process heat 400–1000 °C,0.1783375331057028
+FI,Finland,Primary Steel,Process heat < 100 °C,0.0030832448529284
+FI,Finland,Primary Steel,Process heat > 1000 °C,4.0863402636368615
+FI,Finland,Primary Steel,Steam (boilers),0.9495428628216972
+FI,Finland,Secondary Steel,Electricity (non-thermal),0.6763038650160705
+FI,Finland,Secondary Steel,Electric heat,0.7269510903232212
+FI,Finland,Secondary Steel,Process heat 100–400 °C,0.0
+FI,Finland,Secondary Steel,Process heat 400–1000 °C,0.1859219884390442
+FI,Finland,Secondary Steel,Process heat < 100 °C,0.0006078790499666
+FI,Finland,Secondary Steel,Process heat > 1000 °C,0.1153724438573653
+FI,Finland,Secondary Steel,Steam (boilers),0.1539478664427987
+FI,Finland,Chemicals,Electricity (non-thermal),2.4137451037915363
+FI,Finland,Chemicals,Electric heat,0.5348790503166678
+FI,Finland,Chemicals,Process heat 100–400 °C,0.0
+FI,Finland,Chemicals,Process heat 400–1000 °C,1.0645386998164157
+FI,Finland,Chemicals,Process heat < 100 °C,0.1070239707754126
+FI,Finland,Chemicals,Process heat > 1000 °C,0.0
+FI,Finland,Chemicals,Steam (boilers),2.9508518515150963
+FI,Finland,Cement,Electricity (non-thermal),0.1900372463860113
+FI,Finland,Cement,Electric heat,0.0068612541782755
+FI,Finland,Cement,Process heat 100–400 °C,0.0
+FI,Finland,Cement,Process heat 400–1000 °C,0.5024819156855753
+FI,Finland,Cement,Process heat < 100 °C,0.1256177477931115
+FI,Finland,Cement,Process heat > 1000 °C,0.4858599724486556
+FI,Finland,Cement,Steam (boilers),0.0
+FI,Finland,Pulp and Paper,Electricity (non-thermal),14.932129528702047
+FI,Finland,Pulp and Paper,Electric heat,0.2434310482893532
+FI,Finland,Pulp and Paper,Process heat 100–400 °C,0.0
+FI,Finland,Pulp and Paper,Process heat 400–1000 °C,0.6115003623586148
+FI,Finland,Pulp and Paper,Process heat < 100 °C,34.25823550291208
+FI,Finland,Pulp and Paper,Process heat > 1000 °C,0.0
+FI,Finland,Pulp and Paper,Steam (boilers),21.529017119615084
+FI,Finland,"Food, Beverages and Tobacco",Electricity (non-thermal),1.1078168991460071
+FI,Finland,"Food, Beverages and Tobacco",Electric heat,1.0560147679097225
+FI,Finland,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0383558292401451
+FI,Finland,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+FI,Finland,"Food, Beverages and Tobacco",Process heat < 100 °C,0.5232931006893144
+FI,Finland,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+FI,Finland,"Food, Beverages and Tobacco",Steam (boilers),2.3809154030148107
+FI,Finland,Transport Equipment,Electricity (non-thermal),0.1257611776985387
+FI,Finland,Transport Equipment,Electric heat,0.1372388223100588
+FI,Finland,Transport Equipment,Process heat 100–400 °C,0.0
+FI,Finland,Transport Equipment,Process heat 400–1000 °C,0.0
+FI,Finland,Transport Equipment,Process heat < 100 °C,0.0335118970286807
+FI,Finland,Transport Equipment,Process heat > 1000 °C,0.0401161333969154
+FI,Finland,Transport Equipment,Steam (boilers),0.2792299695658063
+FI,Finland,Machinery and Equipment,Electricity (non-thermal),1.001162424198475
+FI,Finland,Machinery and Equipment,Electric heat,1.2488375758098162
+FI,Finland,Machinery and Equipment,Process heat 100–400 °C,0.0
+FI,Finland,Machinery and Equipment,Process heat 400–1000 °C,0.1358412349031162
+FI,Finland,Machinery and Equipment,Process heat < 100 °C,0.0075954667848748
+FI,Finland,Machinery and Equipment,Process heat > 1000 °C,0.1648643258465099
+FI,Finland,Machinery and Equipment,Steam (boilers),1.2484199724572076
+FI,Finland,Textiles and Leather,Electricity (non-thermal),0.0594845862305788
+FI,Finland,Textiles and Leather,Electric heat,0.0475154137807631
+FI,Finland,Textiles and Leather,Process heat 100–400 °C,0.0
+FI,Finland,Textiles and Leather,Process heat 400–1000 °C,0.0
+FI,Finland,Textiles and Leather,Process heat < 100 °C,0.0376087408877188
+FI,Finland,Textiles and Leather,Process heat > 1000 °C,0.0
+FI,Finland,Textiles and Leather,Steam (boilers),0.1123042591009391
+FI,Finland,Wood and Wood Products,Electricity (non-thermal),1.497243900829205
+FI,Finland,Wood and Wood Products,Electric heat,0.1507560991770745
+FI,Finland,Wood and Wood Products,Process heat 100–400 °C,0.0
+FI,Finland,Wood and Wood Products,Process heat 400–1000 °C,0.0
+FI,Finland,Wood and Wood Products,Process heat < 100 °C,0.1174051024792141
+FI,Finland,Wood and Wood Products,Process heat > 1000 °C,0.0
+FI,Finland,Wood and Wood Products,Steam (boilers),4.998246897514507
+FI,Finland,Non-ferrous Metals,Electricity (non-thermal),0.7438077447398533
+FI,Finland,Non-ferrous Metals,Electric heat,1.2111922552703376
+FI,Finland,Non-ferrous Metals,Process heat 100–400 °C,0.0017383026403402
+FI,Finland,Non-ferrous Metals,Process heat 400–1000 °C,0.0038948151830156
+FI,Finland,Non-ferrous Metals,Process heat < 100 °C,0.0002841202398914
+FI,Finland,Non-ferrous Metals,Process heat > 1000 °C,0.3108845490301676
+FI,Finland,Non-ferrous Metals,Steam (boilers),0.5785072128963935
+FI,Finland,Ceramics and Glass,Electricity (non-thermal),0.25382964068193
+FI,Finland,Ceramics and Glass,Electric heat,0.3082718587464036
+FI,Finland,Ceramics and Glass,Process heat 100–400 °C,0.1597645061623425
+FI,Finland,Ceramics and Glass,Process heat 400–1000 °C,0.0093836417503853
+FI,Finland,Ceramics and Glass,Process heat < 100 °C,0.002375374409177
+FI,Finland,Ceramics and Glass,Process heat > 1000 °C,1.0495970967818775
+FI,Finland,Ceramics and Glass,Steam (boilers),0.3642027449762532
+FR,France,Primary Steel,Electricity (non-thermal),6.555290988393882
+FR,France,Primary Steel,Electric heat,0.0262951213245959
+FR,France,Primary Steel,Process heat 100–400 °C,0.0
+FR,France,Primary Steel,Process heat 400–1000 °C,0.4726998983866618
+FR,France,Primary Steel,Process heat < 100 °C,0.008915953177809
+FR,France,Primary Steel,Process heat > 1000 °C,9.241186652485592
+FR,France,Primary Steel,Steam (boilers),0.6302256623822984
+FR,France,Secondary Steel,Electricity (non-thermal),1.998930794409593
+FR,France,Secondary Steel,Electric heat,1.9279477499410416
+FR,France,Secondary Steel,Process heat 100–400 °C,0.0
+FR,France,Secondary Steel,Process heat 400–1000 °C,0.4785756911144923
+FR,France,Secondary Steel,Process heat < 100 °C,0.0021753939314251
+FR,France,Secondary Steel,Process heat > 1000 °C,0.4991548738840436
+FR,France,Secondary Steel,Steam (boilers),0.1264492205685534
+FR,France,Chemicals,Electricity (non-thermal),10.041307791618872
+FR,France,Chemicals,Electric heat,0.4625431607102458
+FR,France,Chemicals,Process heat 100–400 °C,0.0
+FR,France,Chemicals,Process heat 400–1000 °C,7.263551461801421
+FR,France,Chemicals,Process heat < 100 °C,1.7133277566607832
+FR,France,Chemicals,Process heat > 1000 °C,0.0
+FR,France,Chemicals,Steam (boilers),14.454587182971371
+FR,France,Cement,Electricity (non-thermal),1.7044527215648189
+FR,France,Cement,Electric heat,0.0268906156182904
+FR,France,Cement,Process heat 100–400 °C,0.0
+FR,France,Cement,Process heat 400–1000 °C,5.470592366042363
+FR,France,Cement,Process heat < 100 °C,0.458909429426096
+FR,France,Cement,Process heat > 1000 °C,8.308602183841023
+FR,France,Cement,Steam (boilers),0.0
+FR,France,Pulp and Paper,Electricity (non-thermal),4.724102050011115
+FR,France,Pulp and Paper,Electric heat,0.0732955702886822
+FR,France,Pulp and Paper,Process heat 100–400 °C,0.0
+FR,France,Pulp and Paper,Process heat 400–1000 °C,0.6297549298508894
+FR,France,Pulp and Paper,Process heat < 100 °C,5.962982152409648
+FR,France,Pulp and Paper,Process heat > 1000 °C,0.0
+FR,France,Pulp and Paper,Steam (boilers),14.59498144157072
+FR,France,"Food, Beverages and Tobacco",Electricity (non-thermal),12.974127078078002
+FR,France,"Food, Beverages and Tobacco",Electric heat,9.002933067070884
+FR,France,"Food, Beverages and Tobacco",Process heat 100–400 °C,1.871137005925774
+FR,France,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+FR,France,"Food, Beverages and Tobacco",Process heat < 100 °C,8.70691577186078
+FR,France,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+FR,France,"Food, Beverages and Tobacco",Steam (boilers),29.10433807706456
+FR,France,Transport Equipment,Electricity (non-thermal),3.3856327294337203
+FR,France,Transport Equipment,Electric heat,2.7396742705705703
+FR,France,Transport Equipment,Process heat 100–400 °C,0.0
+FR,France,Transport Equipment,Process heat 400–1000 °C,0.0
+FR,France,Transport Equipment,Process heat < 100 °C,1.5425135413460906
+FR,France,Transport Equipment,Process heat > 1000 °C,1.684593462772244
+FR,France,Transport Equipment,Steam (boilers),1.721696995877375
+FR,France,Machinery and Equipment,Electricity (non-thermal),6.312960522765936
+FR,France,Machinery and Equipment,Electric heat,5.2340884772452645
+FR,France,Machinery and Equipment,Process heat 100–400 °C,0.0
+FR,France,Machinery and Equipment,Process heat 400–1000 °C,2.4686767507752285
+FR,France,Machinery and Equipment,Process heat < 100 °C,0.2474684708587025
+FR,France,Machinery and Equipment,Process heat > 1000 °C,2.99930149835306
+FR,France,Machinery and Equipment,Steam (boilers),2.992413280001809
+FR,France,Textiles and Leather,Electricity (non-thermal),0.768206432024103
+FR,France,Textiles and Leather,Electric heat,0.585826567983494
+FR,France,Textiles and Leather,Process heat 100–400 °C,0.0
+FR,France,Textiles and Leather,Process heat 400–1000 °C,0.0
+FR,France,Textiles and Leather,Process heat < 100 °C,0.4705754833508981
+FR,France,Textiles and Leather,Process heat > 1000 °C,0.0
+FR,France,Textiles and Leather,Steam (boilers),1.0722045166415035
+FR,France,Wood and Wood Products,Electricity (non-thermal),2.1794551972082186
+FR,France,Wood and Wood Products,Electric heat,0.1780068027858752
+FR,France,Wood and Wood Products,Process heat 100–400 °C,0.0
+FR,France,Wood and Wood Products,Process heat 400–1000 °C,0.0
+FR,France,Wood and Wood Products,Process heat < 100 °C,0.4002715369084581
+FR,France,Wood and Wood Products,Process heat > 1000 °C,0.0
+FR,France,Wood and Wood Products,Steam (boilers),4.993662463097447
+FR,France,Non-ferrous Metals,Electricity (non-thermal),1.8028358567976248
+FR,France,Non-ferrous Metals,Electric heat,6.457713143210471
+FR,France,Non-ferrous Metals,Process heat 100–400 °C,0.4305147377192594
+FR,France,Non-ferrous Metals,Process heat 400–1000 °C,0.0994942523414331
+FR,France,Non-ferrous Metals,Process heat < 100 °C,0.009635292674724
+FR,France,Non-ferrous Metals,Process heat > 1000 °C,1.9789477987390147
+FR,France,Non-ferrous Metals,Steam (boilers),0.5515029185174781
+FR,France,Ceramics and Glass,Electricity (non-thermal),3.02646393219582
+FR,France,Ceramics and Glass,Electric heat,3.2651857306108765
+FR,France,Ceramics and Glass,Process heat 100–400 °C,2.7679651309540203
+FR,France,Ceramics and Glass,Process heat 400–1000 °C,0.2354435700213668
+FR,France,Ceramics and Glass,Process heat < 100 °C,0.1402517058593801
+FR,France,Ceramics and Glass,Process heat > 1000 °C,18.253980824426023
+FR,France,Ceramics and Glass,Steam (boilers),0.628912789439929
+HR,Croatia,Primary Steel,Electricity (non-thermal),0.0
+HR,Croatia,Primary Steel,Electric heat,0.0
+HR,Croatia,Primary Steel,Process heat 100–400 °C,0.0
+HR,Croatia,Primary Steel,Process heat 400–1000 °C,0.0
+HR,Croatia,Primary Steel,Process heat < 100 °C,0.0
+HR,Croatia,Primary Steel,Process heat > 1000 °C,0.0
+HR,Croatia,Primary Steel,Steam (boilers),0.0
+HR,Croatia,Secondary Steel,Electricity (non-thermal),0.0711612872428435
+HR,Croatia,Secondary Steel,Electric heat,0.1376387127622366
+HR,Croatia,Secondary Steel,Process heat 100–400 °C,0.0
+HR,Croatia,Secondary Steel,Process heat 400–1000 °C,0.0719884614786279
+HR,Croatia,Secondary Steel,Process heat < 100 °C,0.0003321727562748
+HR,Croatia,Secondary Steel,Process heat > 1000 °C,0.0252600081557279
+HR,Croatia,Secondary Steel,Steam (boilers),0.0196403576042891
+HR,Croatia,Chemicals,Electricity (non-thermal),0.1786978488111649
+HR,Croatia,Chemicals,Electric heat,0.0037951590996108
+HR,Croatia,Chemicals,Process heat 100–400 °C,0.0
+HR,Croatia,Chemicals,Process heat 400–1000 °C,0.2105251270480814
+HR,Croatia,Chemicals,Process heat < 100 °C,0.0563514249663728
+HR,Croatia,Chemicals,Process heat > 1000 °C,0.0
+HR,Croatia,Chemicals,Steam (boilers),0.3865729591427681
+HR,Croatia,Cement,Electricity (non-thermal),0.3445723437858748
+HR,Croatia,Cement,Electric heat,0.0078297532547651
+HR,Croatia,Cement,Process heat 100–400 °C,0.0
+HR,Croatia,Cement,Process heat 400–1000 °C,0.3844633588575656
+HR,Croatia,Cement,Process heat < 100 °C,0.0095978786012655
+HR,Croatia,Cement,Process heat > 1000 °C,2.107766132853333
+HR,Croatia,Cement,Steam (boilers),0.0
+HR,Croatia,Pulp and Paper,Electricity (non-thermal),0.1318169388293381
+HR,Croatia,Pulp and Paper,Electric heat,0.0025033676450106
+HR,Croatia,Pulp and Paper,Process heat 100–400 °C,0.0
+HR,Croatia,Pulp and Paper,Process heat 400–1000 °C,0.0228732795699584
+HR,Croatia,Pulp and Paper,Process heat < 100 °C,0.1322063487274705
+HR,Croatia,Pulp and Paper,Process heat > 1000 °C,0.0
+HR,Croatia,Pulp and Paper,Steam (boilers),0.4399870579001235
+HR,Croatia,"Food, Beverages and Tobacco",Electricity (non-thermal),0.3937251102337363
+HR,Croatia,"Food, Beverages and Tobacco",Electric heat,0.2600123101144409
+HR,Croatia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0664948646282367
+HR,Croatia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+HR,Croatia,"Food, Beverages and Tobacco",Process heat < 100 °C,0.2890278650264142
+HR,Croatia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+HR,Croatia,"Food, Beverages and Tobacco",Steam (boilers),0.9461698499971714
+HR,Croatia,Transport Equipment,Electricity (non-thermal),0.0362657098877622
+HR,Croatia,Transport Equipment,Electric heat,0.0306342901192987
+HR,Croatia,Transport Equipment,Process heat 100–400 °C,0.0
+HR,Croatia,Transport Equipment,Process heat 400–1000 °C,0.0
+HR,Croatia,Transport Equipment,Process heat < 100 °C,0.0149635789539089
+HR,Croatia,Transport Equipment,Process heat > 1000 °C,0.0165392158764714
+HR,Croatia,Transport Equipment,Steam (boilers),0.0165182051625586
+HR,Croatia,Machinery and Equipment,Electricity (non-thermal),0.2246868012588336
+HR,Croatia,Machinery and Equipment,Electric heat,0.1771131987481269
+HR,Croatia,Machinery and Equipment,Process heat 100–400 °C,0.0
+HR,Croatia,Machinery and Equipment,Process heat 400–1000 °C,0.0984450779216882
+HR,Croatia,Machinery and Equipment,Process heat < 100 °C,0.0097763832682896
+HR,Croatia,Machinery and Equipment,Process heat > 1000 °C,0.1164804643380385
+HR,Croatia,Machinery and Equipment,Steam (boilers),0.1214520744650229
+HR,Croatia,Textiles and Leather,Electricity (non-thermal),0.0772533048246704
+HR,Croatia,Textiles and Leather,Electric heat,0.0612466951850832
+HR,Croatia,Textiles and Leather,Process heat 100–400 °C,0.0
+HR,Croatia,Textiles and Leather,Process heat 400–1000 °C,0.0
+HR,Croatia,Textiles and Leather,Process heat < 100 °C,0.0337851219680139
+HR,Croatia,Textiles and Leather,Process heat > 1000 °C,0.0
+HR,Croatia,Textiles and Leather,Steam (boilers),0.0823918780222324
+HR,Croatia,Wood and Wood Products,Electricity (non-thermal),0.326144263120911
+HR,Croatia,Wood and Wood Products,Electric heat,0.0314557368730774
+HR,Croatia,Wood and Wood Products,Process heat 100–400 °C,0.0
+HR,Croatia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+HR,Croatia,Wood and Wood Products,Process heat < 100 °C,0.0342953354836681
+HR,Croatia,Wood and Wood Products,Process heat > 1000 °C,0.0
+HR,Croatia,Wood and Wood Products,Steam (boilers),0.7475656645223436
+HR,Croatia,Non-ferrous Metals,Electricity (non-thermal),0.0733838242997297
+HR,Croatia,Non-ferrous Metals,Electric heat,0.0344161756967051
+HR,Croatia,Non-ferrous Metals,Process heat 100–400 °C,0.0589253027150294
+HR,Croatia,Non-ferrous Metals,Process heat 400–1000 °C,0.0440796041733321
+HR,Croatia,Non-ferrous Metals,Process heat < 100 °C,0.00038244238412
+HR,Croatia,Non-ferrous Metals,Process heat > 1000 °C,0.0125359865724207
+HR,Croatia,Non-ferrous Metals,Steam (boilers),0.0353536641586625
+HR,Croatia,Ceramics and Glass,Electricity (non-thermal),0.180941612875183
+HR,Croatia,Ceramics and Glass,Electric heat,0.2097562900745921
+HR,Croatia,Ceramics and Glass,Process heat 100–400 °C,0.1687408133024461
+HR,Croatia,Ceramics and Glass,Process heat 400–1000 °C,0.0101995933917036
+HR,Croatia,Ceramics and Glass,Process heat < 100 °C,0.0062695986920738
+HR,Croatia,Ceramics and Glass,Process heat > 1000 °C,1.044096933228923
+HR,Croatia,Ceramics and Glass,Steam (boilers),0.0342096910822724
+HU,Hungary,Primary Steel,Electricity (non-thermal),0.4062981312240397
+HU,Hungary,Primary Steel,Electric heat,0.0009505895603601
+HU,Hungary,Primary Steel,Process heat 100–400 °C,0.0
+HU,Hungary,Primary Steel,Process heat 400–1000 °C,0.0557067577081622
+HU,Hungary,Primary Steel,Process heat < 100 °C,0.0020836580359428
+HU,Hungary,Primary Steel,Process heat > 1000 °C,1.104997059337869
+HU,Hungary,Primary Steel,Steam (boilers),0.3807978296044456
+HU,Hungary,Secondary Steel,Electricity (non-thermal),0.0723570751565613
+HU,Hungary,Secondary Steel,Electric heat,0.0717954135755348
+HU,Hungary,Secondary Steel,Process heat 100–400 °C,0.0
+HU,Hungary,Secondary Steel,Process heat 400–1000 °C,0.034420570997846
+HU,Hungary,Secondary Steel,Process heat < 100 °C,0.0003161783330499
+HU,Hungary,Secondary Steel,Process heat > 1000 °C,0.0459682992682589
+HU,Hungary,Secondary Steel,Steam (boilers),0.0475171149697151
+HU,Hungary,Chemicals,Electricity (non-thermal),2.4812066206314127
+HU,Hungary,Chemicals,Electric heat,0.1423912225861673
+HU,Hungary,Chemicals,Process heat 100–400 °C,0.0
+HU,Hungary,Chemicals,Process heat 400–1000 °C,1.502449704977193
+HU,Hungary,Chemicals,Process heat < 100 °C,0.3274925247030777
+HU,Hungary,Chemicals,Process heat > 1000 °C,0.0
+HU,Hungary,Chemicals,Steam (boilers),4.430781940881342
+HU,Hungary,Cement,Electricity (non-thermal),0.3009487012766255
+HU,Hungary,Cement,Electric heat,0.0073090470538198
+HU,Hungary,Cement,Process heat 100–400 °C,0.0
+HU,Hungary,Cement,Process heat 400–1000 °C,1.0805981457250795
+HU,Hungary,Cement,Process heat < 100 °C,0.1157898307863214
+HU,Hungary,Cement,Process heat > 1000 °C,0.816004659934334
+HU,Hungary,Cement,Steam (boilers),0.0
+HU,Hungary,Pulp and Paper,Electricity (non-thermal),0.4723418339013279
+HU,Hungary,Pulp and Paper,Electric heat,0.0180565534186087
+HU,Hungary,Pulp and Paper,Process heat 100–400 °C,0.0
+HU,Hungary,Pulp and Paper,Process heat 400–1000 °C,0.1064882571867416
+HU,Hungary,Pulp and Paper,Process heat < 100 °C,0.3570137600554972
+HU,Hungary,Pulp and Paper,Process heat > 1000 °C,0.0
+HU,Hungary,Pulp and Paper,Steam (boilers),1.6496641677588246
+HU,Hungary,"Food, Beverages and Tobacco",Electricity (non-thermal),1.6350108751512096
+HU,Hungary,"Food, Beverages and Tobacco",Electric heat,1.082091097866356
+HU,Hungary,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.2847245295736768
+HU,Hungary,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+HU,Hungary,"Food, Beverages and Tobacco",Process heat < 100 °C,1.263574049353862
+HU,Hungary,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+HU,Hungary,"Food, Beverages and Tobacco",Steam (boilers),4.177901213741559
+HU,Hungary,Transport Equipment,Electricity (non-thermal),0.8704539727350484
+HU,Hungary,Transport Equipment,Electric heat,0.8175460272684694
+HU,Hungary,Transport Equipment,Process heat 100–400 °C,0.0
+HU,Hungary,Transport Equipment,Process heat 400–1000 °C,0.0
+HU,Hungary,Transport Equipment,Process heat < 100 °C,0.2960382724551162
+HU,Hungary,Transport Equipment,Process heat > 1000 °C,0.3541730357388496
+HU,Hungary,Transport Equipment,Steam (boilers),0.4362320415632738
+HU,Hungary,Machinery and Equipment,Electricity (non-thermal),1.8813368803015629
+HU,Hungary,Machinery and Equipment,Electric heat,1.4876631197045111
+HU,Hungary,Machinery and Equipment,Process heat 100–400 °C,0.0
+HU,Hungary,Machinery and Equipment,Process heat 400–1000 °C,0.8000518010648043
+HU,Hungary,Machinery and Equipment,Process heat < 100 °C,0.0902578936022719
+HU,Hungary,Machinery and Equipment,Process heat > 1000 °C,0.9555324173824558
+HU,Hungary,Machinery and Equipment,Steam (boilers),0.936064582371638
+HU,Hungary,Textiles and Leather,Electricity (non-thermal),0.1232753572267348
+HU,Hungary,Textiles and Leather,Electric heat,0.0947246427813465
+HU,Hungary,Textiles and Leather,Process heat 100–400 °C,0.0
+HU,Hungary,Textiles and Leather,Process heat 400–1000 °C,0.0
+HU,Hungary,Textiles and Leather,Process heat < 100 °C,0.0680340859441597
+HU,Hungary,Textiles and Leather,Process heat > 1000 °C,0.0
+HU,Hungary,Textiles and Leather,Steam (boilers),0.1558118152167465
+HU,Hungary,Wood and Wood Products,Electricity (non-thermal),0.4706324315961884
+HU,Hungary,Wood and Wood Products,Electric heat,0.0393675683923912
+HU,Hungary,Wood and Wood Products,Process heat 100–400 °C,0.0
+HU,Hungary,Wood and Wood Products,Process heat 400–1000 °C,0.0
+HU,Hungary,Wood and Wood Products,Process heat < 100 °C,0.0900770614563252
+HU,Hungary,Wood and Wood Products,Process heat > 1000 °C,0.0
+HU,Hungary,Wood and Wood Products,Steam (boilers),1.1574540788937704
+HU,Hungary,Non-ferrous Metals,Electricity (non-thermal),0.3712904728576789
+HU,Hungary,Non-ferrous Metals,Electric heat,0.0147095271386325
+HU,Hungary,Non-ferrous Metals,Process heat 100–400 °C,0.2403075751351283
+HU,Hungary,Non-ferrous Metals,Process heat 400–1000 °C,0.0143141957872429
+HU,Hungary,Non-ferrous Metals,Process heat < 100 °C,0.0020459316944667
+HU,Hungary,Non-ferrous Metals,Process heat > 1000 °C,0.5422724051697835
+HU,Hungary,Non-ferrous Metals,Steam (boilers),0.0133461042713997
+HU,Hungary,Ceramics and Glass,Electricity (non-thermal),0.5835006852918353
+HU,Hungary,Ceramics and Glass,Electric heat,0.6642415663711796
+HU,Hungary,Ceramics and Glass,Process heat 100–400 °C,0.3936832487609368
+HU,Hungary,Ceramics and Glass,Process heat 400–1000 °C,0.034164015992624
+HU,Hungary,Ceramics and Glass,Process heat < 100 °C,0.0160706425575622
+HU,Hungary,Ceramics and Glass,Process heat > 1000 °C,2.759304447845231
+HU,Hungary,Ceramics and Glass,Steam (boilers),0.0956907414318084
+IE,Ireland,Primary Steel,Electricity (non-thermal),0.0
+IE,Ireland,Primary Steel,Electric heat,0.0
+IE,Ireland,Primary Steel,Process heat 100–400 °C,0.0
+IE,Ireland,Primary Steel,Process heat 400–1000 °C,0.0
+IE,Ireland,Primary Steel,Process heat < 100 °C,0.0
+IE,Ireland,Primary Steel,Process heat > 1000 °C,0.0
+IE,Ireland,Primary Steel,Steam (boilers),0.0
+IE,Ireland,Secondary Steel,Electricity (non-thermal),0.0
+IE,Ireland,Secondary Steel,Electric heat,0.0
+IE,Ireland,Secondary Steel,Process heat 100–400 °C,0.0
+IE,Ireland,Secondary Steel,Process heat 400–1000 °C,0.0
+IE,Ireland,Secondary Steel,Process heat < 100 °C,0.0
+IE,Ireland,Secondary Steel,Process heat > 1000 °C,0.0
+IE,Ireland,Secondary Steel,Steam (boilers),0.0
+IE,Ireland,Chemicals,Electricity (non-thermal),0.0
+IE,Ireland,Chemicals,Electric heat,0.0
+IE,Ireland,Chemicals,Process heat 100–400 °C,0.0
+IE,Ireland,Chemicals,Process heat 400–1000 °C,0.0
+IE,Ireland,Chemicals,Process heat < 100 °C,0.0
+IE,Ireland,Chemicals,Process heat > 1000 °C,0.0
+IE,Ireland,Chemicals,Steam (boilers),0.0
+IE,Ireland,Cement,Electricity (non-thermal),0.2859306063518622
+IE,Ireland,Cement,Electric heat,0.0079026921232494
+IE,Ireland,Cement,Process heat 100–400 °C,0.0
+IE,Ireland,Cement,Process heat 400–1000 °C,1.571683835451837
+IE,Ireland,Cement,Process heat < 100 °C,0.047474120800615
+IE,Ireland,Cement,Process heat > 1000 °C,1.0657968520199146
+IE,Ireland,Cement,Steam (boilers),0.0
+IE,Ireland,Pulp and Paper,Electricity (non-thermal),0.0155588550366613
+IE,Ireland,Pulp and Paper,Electric heat,0.0005793352355712
+IE,Ireland,Pulp and Paper,Process heat 100–400 °C,0.0
+IE,Ireland,Pulp and Paper,Process heat 400–1000 °C,0.0039882685563027
+IE,Ireland,Pulp and Paper,Process heat < 100 °C,0.0106783249673477
+IE,Ireland,Pulp and Paper,Process heat > 1000 °C,0.0
+IE,Ireland,Pulp and Paper,Steam (boilers),0.0670534612177998
+IE,Ireland,"Food, Beverages and Tobacco",Electricity (non-thermal),0.7808398570482236
+IE,Ireland,"Food, Beverages and Tobacco",Electric heat,0.3806081411374696
+IE,Ireland,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.310954765186486
+IE,Ireland,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+IE,Ireland,"Food, Beverages and Tobacco",Process heat < 100 °C,1.037442212542094
+IE,Ireland,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+IE,Ireland,"Food, Beverages and Tobacco",Steam (boilers),3.107442024085727
+IE,Ireland,Transport Equipment,Electricity (non-thermal),0.0175946797709528
+IE,Ireland,Transport Equipment,Electric heat,0.012615320232907
+IE,Ireland,Transport Equipment,Process heat 100–400 °C,0.0
+IE,Ireland,Transport Equipment,Process heat 400–1000 °C,0.0
+IE,Ireland,Transport Equipment,Process heat < 100 °C,0.0096858289923269
+IE,Ireland,Transport Equipment,Process heat > 1000 °C,0.009967602168686
+IE,Ireland,Transport Equipment,Steam (boilers),0.0090885688351271
+IE,Ireland,Machinery and Equipment,Electricity (non-thermal),0.6570286823052021
+IE,Ireland,Machinery and Equipment,Electric heat,0.7645953176845405
+IE,Ireland,Machinery and Equipment,Process heat 100–400 °C,0.0
+IE,Ireland,Machinery and Equipment,Process heat 400–1000 °C,0.0851217868827533
+IE,Ireland,Machinery and Equipment,Process heat < 100 °C,0.0080961913300921
+IE,Ireland,Machinery and Equipment,Process heat > 1000 °C,0.1543919529282034
+IE,Ireland,Machinery and Equipment,Steam (boilers),0.2206850688692082
+IE,Ireland,Textiles and Leather,Electricity (non-thermal),0.0252720435417621
+IE,Ireland,Textiles and Leather,Electric heat,0.017383956467893
+IE,Ireland,Textiles and Leather,Process heat 100–400 °C,0.0
+IE,Ireland,Textiles and Leather,Process heat 400–1000 °C,0.0
+IE,Ireland,Textiles and Leather,Process heat < 100 °C,0.0691590355576803
+IE,Ireland,Textiles and Leather,Process heat > 1000 °C,0.0
+IE,Ireland,Textiles and Leather,Steam (boilers),0.1370359644326643
+IE,Ireland,Wood and Wood Products,Electricity (non-thermal),0.3085409214256088
+IE,Ireland,Wood and Wood Products,Electric heat,0.0241730785823566
+IE,Ireland,Wood and Wood Products,Process heat 100–400 °C,0.0
+IE,Ireland,Wood and Wood Products,Process heat 400–1000 °C,0.0
+IE,Ireland,Wood and Wood Products,Process heat < 100 °C,0.0850418105020422
+IE,Ireland,Wood and Wood Products,Process heat > 1000 °C,0.0
+IE,Ireland,Wood and Wood Products,Steam (boilers),1.4231851894899925
+IE,Ireland,Non-ferrous Metals,Electricity (non-thermal),0.6787262278212746
+IE,Ireland,Non-ferrous Metals,Electric heat,0.0293197721724783
+IE,Ireland,Non-ferrous Metals,Process heat 100–400 °C,1.7560574964084903
+IE,Ireland,Non-ferrous Metals,Process heat 400–1000 °C,0.0096375663510019
+IE,Ireland,Non-ferrous Metals,Process heat < 100 °C,0.010693943111171
+IE,Ireland,Non-ferrous Metals,Process heat > 1000 °C,2.9124466278903927
+IE,Ireland,Non-ferrous Metals,Steam (boilers),0.0195703662451896
+IE,Ireland,Ceramics and Glass,Electricity (non-thermal),0.2304027045968718
+IE,Ireland,Ceramics and Glass,Electric heat,0.2541239969193599
+IE,Ireland,Ceramics and Glass,Process heat 100–400 °C,0.2312333111537633
+IE,Ireland,Ceramics and Glass,Process heat 400–1000 °C,0.0168139790510526
+IE,Ireland,Ceramics and Glass,Process heat < 100 °C,0.0070677014900248
+IE,Ireland,Ceramics and Glass,Process heat > 1000 °C,1.5831702027248749
+IE,Ireland,Ceramics and Glass,Steam (boilers),0.0517489973165709
+IT,Italy,Primary Steel,Electricity (non-thermal),1.6370745662007662
+IT,Italy,Primary Steel,Electric heat,0.0077588612788113
+IT,Italy,Primary Steel,Process heat 100–400 °C,0.0
+IT,Italy,Primary Steel,Process heat 400–1000 °C,0.613295290087107
+IT,Italy,Primary Steel,Process heat < 100 °C,0.0123927032114523
+IT,Italy,Primary Steel,Process heat > 1000 °C,8.19547388756605
+IT,Italy,Primary Steel,Steam (boilers),0.544635376648507
+IT,Italy,Secondary Steel,Electricity (non-thermal),6.033788514751903
+IT,Italy,Secondary Steel,Electric heat,10.679206613733689
+IT,Italy,Secondary Steel,Process heat 100–400 °C,0.0
+IT,Italy,Secondary Steel,Process heat 400–1000 °C,5.467718560805031
+IT,Italy,Secondary Steel,Process heat < 100 °C,0.0384111497968685
+IT,Italy,Secondary Steel,Process heat > 1000 °C,5.328223940133375
+IT,Italy,Secondary Steel,Steam (boilers),1.38818403556976
+IT,Italy,Chemicals,Electricity (non-thermal),7.347962871676541
+IT,Italy,Chemicals,Electric heat,0.5005630784219468
+IT,Italy,Chemicals,Process heat 100–400 °C,0.0
+IT,Italy,Chemicals,Process heat 400–1000 °C,5.158084137521201
+IT,Italy,Chemicals,Process heat < 100 °C,1.192069936241207
+IT,Italy,Chemicals,Process heat > 1000 °C,0.0
+IT,Italy,Chemicals,Steam (boilers),10.268351443120828
+IT,Italy,Cement,Electricity (non-thermal),1.575714568408907
+IT,Italy,Cement,Electric heat,0.0239007365425961
+IT,Italy,Cement,Process heat 100–400 °C,0.0
+IT,Italy,Cement,Process heat 400–1000 °C,5.8245056164238935
+IT,Italy,Cement,Process heat < 100 °C,0.471171757685621
+IT,Italy,Cement,Process heat > 1000 °C,8.652990275040503
+IT,Italy,Cement,Steam (boilers),0.0
+IT,Italy,Pulp and Paper,Electricity (non-thermal),4.118147170418222
+IT,Italy,Pulp and Paper,Electric heat,0.0391221463265681
+IT,Italy,Pulp and Paper,Process heat 100–400 °C,0.0
+IT,Italy,Pulp and Paper,Process heat 400–1000 °C,0.71573894853741
+IT,Italy,Pulp and Paper,Process heat < 100 °C,4.361152162851461
+IT,Italy,Pulp and Paper,Process heat > 1000 °C,0.0
+IT,Italy,Pulp and Paper,Steam (boilers),22.850936658575588
+IT,Italy,"Food, Beverages and Tobacco",Electricity (non-thermal),8.313605620486609
+IT,Italy,"Food, Beverages and Tobacco",Electric heat,5.850599444380387
+IT,Italy,"Food, Beverages and Tobacco",Process heat 100–400 °C,1.1313348759115114
+IT,Italy,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+IT,Italy,"Food, Beverages and Tobacco",Process heat < 100 °C,5.455029012658043
+IT,Italy,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+IT,Italy,"Food, Beverages and Tobacco",Steam (boilers),18.332036958382336
+IT,Italy,Transport Equipment,Electricity (non-thermal),1.732507229403869
+IT,Italy,Transport Equipment,Electric heat,2.5201837705900973
+IT,Italy,Transport Equipment,Process heat 100–400 °C,0.0
+IT,Italy,Transport Equipment,Process heat 400–1000 °C,0.0
+IT,Italy,Transport Equipment,Process heat < 100 °C,0.0
+IT,Italy,Transport Equipment,Process heat > 1000 °C,0.0
+IT,Italy,Transport Equipment,Steam (boilers),0.5419860000060339
+IT,Italy,Machinery and Equipment,Electricity (non-thermal),13.001128440464331
+IT,Italy,Machinery and Equipment,Electric heat,9.990178559539366
+IT,Italy,Machinery and Equipment,Process heat 100–400 °C,0.0
+IT,Italy,Machinery and Equipment,Process heat 400–1000 °C,5.821038919298214
+IT,Italy,Machinery and Equipment,Process heat < 100 °C,0.6133704943263184
+IT,Italy,Machinery and Equipment,Process heat > 1000 °C,6.8378256722950095
+IT,Italy,Machinery and Equipment,Steam (boilers),6.570105612258285
+IT,Italy,Textiles and Leather,Electricity (non-thermal),2.85076619246114
+IT,Italy,Textiles and Leather,Electric heat,2.1045518075466263
+IT,Italy,Textiles and Leather,Process heat 100–400 °C,0.0
+IT,Italy,Textiles and Leather,Process heat 400–1000 °C,0.0
+IT,Italy,Textiles and Leather,Process heat < 100 °C,2.2436281303053964
+IT,Italy,Textiles and Leather,Process heat > 1000 °C,0.0
+IT,Italy,Textiles and Leather,Steam (boilers),4.846488621022664
+IT,Italy,Wood and Wood Products,Electricity (non-thermal),3.451796786112023
+IT,Italy,Wood and Wood Products,Electric heat,0.3156952138790415
+IT,Italy,Wood and Wood Products,Process heat 100–400 °C,0.0
+IT,Italy,Wood and Wood Products,Process heat 400–1000 °C,0.0
+IT,Italy,Wood and Wood Products,Process heat < 100 °C,0.2606177985573467
+IT,Italy,Wood and Wood Products,Process heat > 1000 °C,0.0
+IT,Italy,Wood and Wood Products,Steam (boilers),3.1546897644578884
+IT,Italy,Non-ferrous Metals,Electricity (non-thermal),1.2662397218733612
+IT,Italy,Non-ferrous Metals,Electric heat,1.47644257478743
+IT,Italy,Non-ferrous Metals,Process heat 100–400 °C,0.4440343843520754
+IT,Italy,Non-ferrous Metals,Process heat 400–1000 °C,0.522689027942369
+IT,Italy,Non-ferrous Metals,Process heat < 100 °C,0.0163826361675255
+IT,Italy,Non-ferrous Metals,Process heat > 1000 °C,4.71366323098298
+IT,Italy,Non-ferrous Metals,Steam (boilers),0.8723327645443254
+IT,Italy,Ceramics and Glass,Electricity (non-thermal),4.126000075972232
+IT,Italy,Ceramics and Glass,Electric heat,4.040607619064959
+IT,Italy,Ceramics and Glass,Process heat 100–400 °C,3.293992490762075
+IT,Italy,Ceramics and Glass,Process heat 400–1000 °C,0.4685533248861722
+IT,Italy,Ceramics and Glass,Process heat < 100 °C,0.1919371482397892
+IT,Italy,Ceramics and Glass,Process heat > 1000 °C,24.98180738883146
+IT,Italy,Ceramics and Glass,Steam (boilers),1.361149093763785
+LT,Lithuania,Primary Steel,Electricity (non-thermal),0.0
+LT,Lithuania,Primary Steel,Electric heat,0.0
+LT,Lithuania,Primary Steel,Process heat 100–400 °C,0.0
+LT,Lithuania,Primary Steel,Process heat 400–1000 °C,0.0
+LT,Lithuania,Primary Steel,Process heat < 100 °C,0.0
+LT,Lithuania,Primary Steel,Process heat > 1000 °C,0.0
+LT,Lithuania,Primary Steel,Steam (boilers),0.0
+LT,Lithuania,Secondary Steel,Electricity (non-thermal),0.0
+LT,Lithuania,Secondary Steel,Electric heat,0.0
+LT,Lithuania,Secondary Steel,Process heat 100–400 °C,0.0
+LT,Lithuania,Secondary Steel,Process heat 400–1000 °C,0.0
+LT,Lithuania,Secondary Steel,Process heat < 100 °C,0.0
+LT,Lithuania,Secondary Steel,Process heat > 1000 °C,0.0
+LT,Lithuania,Secondary Steel,Steam (boilers),0.0
+LT,Lithuania,Chemicals,Electricity (non-thermal),0.7677791990258751
+LT,Lithuania,Chemicals,Electric heat,0.0255740550818471
+LT,Lithuania,Chemicals,Process heat 100–400 °C,0.0
+LT,Lithuania,Chemicals,Process heat 400–1000 °C,0.8548556383980979
+LT,Lithuania,Chemicals,Process heat < 100 °C,0.2346260185033052
+LT,Lithuania,Chemicals,Process heat > 1000 °C,0.0
+LT,Lithuania,Chemicals,Steam (boilers),2.3508504015890765
+LT,Lithuania,Cement,Electricity (non-thermal),0.1667972428205645
+LT,Lithuania,Cement,Electric heat,0.00369861728056
+LT,Lithuania,Cement,Process heat 100–400 °C,0.0
+LT,Lithuania,Cement,Process heat 400–1000 °C,0.2043190284117725
+LT,Lithuania,Cement,Process heat < 100 °C,0.042663500711146
+LT,Lithuania,Cement,Process heat > 1000 °C,1.1201502521944622
+LT,Lithuania,Cement,Steam (boilers),0.0
+LT,Lithuania,Pulp and Paper,Electricity (non-thermal),0.1278779741679153
+LT,Lithuania,Pulp and Paper,Electric heat,0.0088095406636052
+LT,Lithuania,Pulp and Paper,Process heat 100–400 °C,0.0
+LT,Lithuania,Pulp and Paper,Process heat 400–1000 °C,0.0430831504600588
+LT,Lithuania,Pulp and Paper,Process heat < 100 °C,0.0499835987365913
+LT,Lithuania,Pulp and Paper,Process heat > 1000 °C,0.0
+LT,Lithuania,Pulp and Paper,Steam (boilers),0.3207653213254655
+LT,Lithuania,"Food, Beverages and Tobacco",Electricity (non-thermal),0.4740082699056917
+LT,Lithuania,"Food, Beverages and Tobacco",Electric heat,0.3327586481386292
+LT,Lithuania,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0657315956067681
+LT,Lithuania,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+LT,Lithuania,"Food, Beverages and Tobacco",Process heat < 100 °C,0.3184066909093516
+LT,Lithuania,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+LT,Lithuania,"Food, Beverages and Tobacco",Steam (boilers),1.065564234511907
+LT,Lithuania,Transport Equipment,Electricity (non-thermal),0.0274570363796961
+LT,Lithuania,Transport Equipment,Electric heat,0.0282429636256581
+LT,Lithuania,Transport Equipment,Process heat 100–400 °C,0.0
+LT,Lithuania,Transport Equipment,Process heat 400–1000 °C,0.0
+LT,Lithuania,Transport Equipment,Process heat < 100 °C,0.0071477882971232
+LT,Lithuania,Transport Equipment,Process heat > 1000 °C,0.0093045048714308
+LT,Lithuania,Transport Equipment,Steam (boilers),0.0122214308424895
+LT,Lithuania,Machinery and Equipment,Electricity (non-thermal),0.1340826889741865
+LT,Lithuania,Machinery and Equipment,Electric heat,0.1405173110327213
+LT,Lithuania,Machinery and Equipment,Process heat 100–400 °C,0.0
+LT,Lithuania,Machinery and Equipment,Process heat 400–1000 °C,0.0304624774086693
+LT,Lithuania,Machinery and Equipment,Process heat < 100 °C,0.003835319539226
+LT,Lithuania,Machinery and Equipment,Process heat > 1000 °C,0.0456429689055433
+LT,Lithuania,Machinery and Equipment,Steam (boilers),0.0698703358073204
+LT,Lithuania,Textiles and Leather,Electricity (non-thermal),0.0882120425631415
+LT,Lithuania,Textiles and Leather,Electric heat,0.0655879574472186
+LT,Lithuania,Textiles and Leather,Process heat 100–400 °C,0.0
+LT,Lithuania,Textiles and Leather,Process heat 400–1000 °C,0.0
+LT,Lithuania,Textiles and Leather,Process heat < 100 °C,0.0709806406070856
+LT,Lithuania,Textiles and Leather,Process heat > 1000 °C,0.0
+LT,Lithuania,Textiles and Leather,Steam (boilers),0.159791237180727
+LT,Lithuania,Wood and Wood Products,Electricity (non-thermal),0.3740398657481417
+LT,Lithuania,Wood and Wood Products,Electric heat,0.0311601342456561
+LT,Lithuania,Wood and Wood Products,Process heat 100–400 °C,0.0
+LT,Lithuania,Wood and Wood Products,Process heat 400–1000 °C,0.0
+LT,Lithuania,Wood and Wood Products,Process heat < 100 °C,0.0630681228968936
+LT,Lithuania,Wood and Wood Products,Process heat > 1000 °C,0.0
+LT,Lithuania,Wood and Wood Products,Steam (boilers),0.825253944742219
+LT,Lithuania,Non-ferrous Metals,Electricity (non-thermal),0.0
+LT,Lithuania,Non-ferrous Metals,Electric heat,0.0
+LT,Lithuania,Non-ferrous Metals,Process heat 100–400 °C,0.0
+LT,Lithuania,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+LT,Lithuania,Non-ferrous Metals,Process heat < 100 °C,0.0
+LT,Lithuania,Non-ferrous Metals,Process heat > 1000 °C,0.0
+LT,Lithuania,Non-ferrous Metals,Steam (boilers),0.0
+LT,Lithuania,Ceramics and Glass,Electricity (non-thermal),0.0574336883120722
+LT,Lithuania,Ceramics and Glass,Electric heat,0.0492704515796063
+LT,Lithuania,Ceramics and Glass,Process heat 100–400 °C,0.0260635323880998
+LT,Lithuania,Ceramics and Glass,Process heat 400–1000 °C,0.0096769468784256
+LT,Lithuania,Ceramics and Glass,Process heat < 100 °C,0.0023122240769236
+LT,Lithuania,Ceramics and Glass,Process heat > 1000 °C,0.2546563964343908
+LT,Lithuania,Ceramics and Glass,Steam (boilers),0.0051565965598493
+LU,Luxembourg,Primary Steel,Electricity (non-thermal),0.0
+LU,Luxembourg,Primary Steel,Electric heat,0.0
+LU,Luxembourg,Primary Steel,Process heat 100–400 °C,0.0
+LU,Luxembourg,Primary Steel,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Primary Steel,Process heat < 100 °C,0.0
+LU,Luxembourg,Primary Steel,Process heat > 1000 °C,0.0
+LU,Luxembourg,Primary Steel,Steam (boilers),0.0
+LU,Luxembourg,Secondary Steel,Electricity (non-thermal),0.4026193851217086
+LU,Luxembourg,Secondary Steel,Electric heat,1.1677416148859074
+LU,Luxembourg,Secondary Steel,Process heat 100–400 °C,0.0
+LU,Luxembourg,Secondary Steel,Process heat 400–1000 °C,0.883660602168282
+LU,Luxembourg,Secondary Steel,Process heat < 100 °C,0.0068486464042689
+LU,Luxembourg,Secondary Steel,Process heat > 1000 °C,0.5498281685583888
+LU,Luxembourg,Secondary Steel,Steam (boilers),0.1635075828614445
+LU,Luxembourg,Chemicals,Electricity (non-thermal),0.0
+LU,Luxembourg,Chemicals,Electric heat,0.0
+LU,Luxembourg,Chemicals,Process heat 100–400 °C,0.0
+LU,Luxembourg,Chemicals,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Chemicals,Process heat < 100 °C,0.0
+LU,Luxembourg,Chemicals,Process heat > 1000 °C,0.0
+LU,Luxembourg,Chemicals,Steam (boilers),0.0
+LU,Luxembourg,Cement,Electricity (non-thermal),0.0233902459292631
+LU,Luxembourg,Cement,Electric heat,2.51928304643606e-05
+LU,Luxembourg,Cement,Process heat 100–400 °C,0.0
+LU,Luxembourg,Cement,Process heat 400–1000 °C,0.4576635546563702
+LU,Luxembourg,Cement,Process heat < 100 °C,0.0123332889336067
+LU,Luxembourg,Cement,Process heat > 1000 °C,0.3103527343314406
+LU,Luxembourg,Cement,Steam (boilers),0.0
+LU,Luxembourg,Pulp and Paper,Electricity (non-thermal),0.0
+LU,Luxembourg,Pulp and Paper,Electric heat,0.0
+LU,Luxembourg,Pulp and Paper,Process heat 100–400 °C,0.0
+LU,Luxembourg,Pulp and Paper,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Pulp and Paper,Process heat < 100 °C,0.0
+LU,Luxembourg,Pulp and Paper,Process heat > 1000 °C,0.0
+LU,Luxembourg,Pulp and Paper,Steam (boilers),0.0
+LU,Luxembourg,"Food, Beverages and Tobacco",Electricity (non-thermal),0.0637507637244364
+LU,Luxembourg,"Food, Beverages and Tobacco",Electric heat,0.0497779565263203
+LU,Luxembourg,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0046733365683366
+LU,Luxembourg,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+LU,Luxembourg,"Food, Beverages and Tobacco",Process heat < 100 °C,0.0293340678168357
+LU,Luxembourg,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+LU,Luxembourg,"Food, Beverages and Tobacco",Steam (boilers),0.1005788753640707
+LU,Luxembourg,Transport Equipment,Electricity (non-thermal),0.0024581984829377
+LU,Luxembourg,Transport Equipment,Electric heat,0.0020788015131739
+LU,Luxembourg,Transport Equipment,Process heat 100–400 °C,0.0
+LU,Luxembourg,Transport Equipment,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Transport Equipment,Process heat < 100 °C,0.001070097073507
+LU,Luxembourg,Transport Equipment,Process heat > 1000 °C,0.0007843875444353
+LU,Luxembourg,Transport Equipment,Steam (boilers),0.0011855153859458
+LU,Luxembourg,Machinery and Equipment,Electricity (non-thermal),0.1286254881177901
+LU,Luxembourg,Machinery and Equipment,Electric heat,0.0986585118858937
+LU,Luxembourg,Machinery and Equipment,Process heat 100–400 °C,0.0
+LU,Luxembourg,Machinery and Equipment,Process heat 400–1000 °C,0.0570520499757379
+LU,Luxembourg,Machinery and Equipment,Process heat < 100 °C,0.0061616213973796
+LU,Luxembourg,Machinery and Equipment,Process heat > 1000 °C,0.066730345324155
+LU,Luxembourg,Machinery and Equipment,Steam (boilers),0.0619719832990433
+LU,Luxembourg,Textiles and Leather,Electricity (non-thermal),0.0088968097911329
+LU,Luxembourg,Textiles and Leather,Electric heat,0.0066891902193879
+LU,Luxembourg,Textiles and Leather,Process heat 100–400 °C,0.0
+LU,Luxembourg,Textiles and Leather,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Textiles and Leather,Process heat < 100 °C,0.0058100607100477
+LU,Luxembourg,Textiles and Leather,Process heat > 1000 °C,0.0
+LU,Luxembourg,Textiles and Leather,Steam (boilers),0.0128229392794313
+LU,Luxembourg,Wood and Wood Products,Electricity (non-thermal),0.0049993434997428
+LU,Luxembourg,Wood and Wood Products,Electric heat,0.0002736565061301
+LU,Luxembourg,Wood and Wood Products,Process heat 100–400 °C,0.0
+LU,Luxembourg,Wood and Wood Products,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Wood and Wood Products,Process heat < 100 °C,0.0028444974232135
+LU,Luxembourg,Wood and Wood Products,Process heat > 1000 °C,0.0
+LU,Luxembourg,Wood and Wood Products,Steam (boilers),0.1087625025709135
+LU,Luxembourg,Non-ferrous Metals,Electricity (non-thermal),0.0
+LU,Luxembourg,Non-ferrous Metals,Electric heat,0.0
+LU,Luxembourg,Non-ferrous Metals,Process heat 100–400 °C,0.0
+LU,Luxembourg,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+LU,Luxembourg,Non-ferrous Metals,Process heat < 100 °C,0.0
+LU,Luxembourg,Non-ferrous Metals,Process heat > 1000 °C,0.0
+LU,Luxembourg,Non-ferrous Metals,Steam (boilers),0.0
+LU,Luxembourg,Ceramics and Glass,Electricity (non-thermal),0.0334913212607555
+LU,Luxembourg,Ceramics and Glass,Electric heat,0.0153542399884046
+LU,Luxembourg,Ceramics and Glass,Process heat 100–400 °C,0.0050584662437547
+LU,Luxembourg,Ceramics and Glass,Process heat 400–1000 °C,0.0314424479649635
+LU,Luxembourg,Ceramics and Glass,Process heat < 100 °C,0.0045460052828114
+LU,Luxembourg,Ceramics and Glass,Process heat > 1000 °C,0.4051689080923747
+LU,Luxembourg,Ceramics and Glass,Steam (boilers),0.0010885944857897
+LV,Latvia,Primary Steel,Electricity (non-thermal),0.0
+LV,Latvia,Primary Steel,Electric heat,0.0
+LV,Latvia,Primary Steel,Process heat 100–400 °C,0.0
+LV,Latvia,Primary Steel,Process heat 400–1000 °C,0.0
+LV,Latvia,Primary Steel,Process heat < 100 °C,0.0
+LV,Latvia,Primary Steel,Process heat > 1000 °C,0.0
+LV,Latvia,Primary Steel,Steam (boilers),0.0
+LV,Latvia,Secondary Steel,Electricity (non-thermal),0.0
+LV,Latvia,Secondary Steel,Electric heat,0.0
+LV,Latvia,Secondary Steel,Process heat 100–400 °C,0.0
+LV,Latvia,Secondary Steel,Process heat 400–1000 °C,0.0
+LV,Latvia,Secondary Steel,Process heat < 100 °C,0.0
+LV,Latvia,Secondary Steel,Process heat > 1000 °C,0.0
+LV,Latvia,Secondary Steel,Steam (boilers),0.0
+LV,Latvia,Chemicals,Electricity (non-thermal),0.0167455175918367
+LV,Latvia,Chemicals,Electric heat,0.0008901240165454
+LV,Latvia,Chemicals,Process heat 100–400 °C,0.0
+LV,Latvia,Chemicals,Process heat 400–1000 °C,0.0154362728824001
+LV,Latvia,Chemicals,Process heat < 100 °C,0.0034462474335732
+LV,Latvia,Chemicals,Process heat > 1000 °C,0.0
+LV,Latvia,Chemicals,Steam (boilers),0.0320423702209442
+LV,Latvia,Cement,Electricity (non-thermal),0.0633314012832226
+LV,Latvia,Cement,Electric heat,0.0011991315639201
+LV,Latvia,Cement,Process heat 100–400 °C,0.0
+LV,Latvia,Cement,Process heat 400–1000 °C,0.1199901079940329
+LV,Latvia,Cement,Process heat < 100 °C,0.0025126916368189
+LV,Latvia,Cement,Process heat > 1000 °C,0.6578288413719393
+LV,Latvia,Cement,Steam (boilers),0.0
+LV,Latvia,Pulp and Paper,Electricity (non-thermal),0.0104253941744859
+LV,Latvia,Pulp and Paper,Electric heat,0.0005874232357826
+LV,Latvia,Pulp and Paper,Process heat 100–400 °C,0.0
+LV,Latvia,Pulp and Paper,Process heat 400–1000 °C,0.0033212660988558
+LV,Latvia,Pulp and Paper,Process heat < 100 °C,0.0047760556893508
+LV,Latvia,Pulp and Paper,Process heat > 1000 °C,0.0
+LV,Latvia,Pulp and Paper,Steam (boilers),0.0304792020844561
+LV,Latvia,"Food, Beverages and Tobacco",Electricity (non-thermal),0.1773697157768453
+LV,Latvia,"Food, Beverages and Tobacco",Electric heat,0.1184533168223303
+LV,Latvia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0306893013156592
+LV,Latvia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+LV,Latvia,"Food, Beverages and Tobacco",Process heat < 100 °C,0.1362942585496377
+LV,Latvia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+LV,Latvia,"Food, Beverages and Tobacco",Steam (boilers),0.4563145285109031
+LV,Latvia,Transport Equipment,Electricity (non-thermal),0.0211387352848181
+LV,Latvia,Transport Equipment,Electric heat,0.0206612647204265
+LV,Latvia,Transport Equipment,Process heat 100–400 °C,0.0
+LV,Latvia,Transport Equipment,Process heat 400–1000 °C,0.0
+LV,Latvia,Transport Equipment,Process heat < 100 °C,0.0062736783710987
+LV,Latvia,Transport Equipment,Process heat > 1000 °C,0.0075732374356772
+LV,Latvia,Transport Equipment,Steam (boilers),0.0092021699430267
+LV,Latvia,Machinery and Equipment,Electricity (non-thermal),0.051925160374446
+LV,Latvia,Machinery and Equipment,Electric heat,0.0426368396304189
+LV,Latvia,Machinery and Equipment,Process heat 100–400 °C,0.0
+LV,Latvia,Machinery and Equipment,Process heat 400–1000 °C,0.0230655748513179
+LV,Latvia,Machinery and Equipment,Process heat < 100 °C,0.0023757291641404
+LV,Latvia,Machinery and Equipment,Process heat > 1000 °C,0.0279370237977074
+LV,Latvia,Machinery and Equipment,Steam (boilers),0.0518528260463198
+LV,Latvia,Textiles and Leather,Electricity (non-thermal),0.0148514985990101
+LV,Latvia,Textiles and Leather,Electric heat,0.0105135014082247
+LV,Latvia,Textiles and Leather,Process heat 100–400 °C,0.0
+LV,Latvia,Textiles and Leather,Process heat 400–1000 °C,0.0
+LV,Latvia,Textiles and Leather,Process heat < 100 °C,0.0194881791935362
+LV,Latvia,Textiles and Leather,Process heat > 1000 °C,0.0
+LV,Latvia,Textiles and Leather,Steam (boilers),0.0405374182345088
+LV,Latvia,Wood and Wood Products,Electricity (non-thermal),0.8405694436008193
+LV,Latvia,Wood and Wood Products,Electric heat,0.0708205564092688
+LV,Latvia,Wood and Wood Products,Process heat 100–400 °C,0.0
+LV,Latvia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+LV,Latvia,Wood and Wood Products,Process heat < 100 °C,0.210435518087128
+LV,Latvia,Wood and Wood Products,Process heat > 1000 °C,0.0
+LV,Latvia,Wood and Wood Products,Steam (boilers),4.994672078836099
+LV,Latvia,Non-ferrous Metals,Electricity (non-thermal),0.0
+LV,Latvia,Non-ferrous Metals,Electric heat,0.0
+LV,Latvia,Non-ferrous Metals,Process heat 100–400 °C,0.0
+LV,Latvia,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+LV,Latvia,Non-ferrous Metals,Process heat < 100 °C,0.0
+LV,Latvia,Non-ferrous Metals,Process heat > 1000 °C,0.0
+LV,Latvia,Non-ferrous Metals,Steam (boilers),0.0
+LV,Latvia,Ceramics and Glass,Electricity (non-thermal),0.1182515170611853
+LV,Latvia,Ceramics and Glass,Electric heat,0.1042369501009363
+LV,Latvia,Ceramics and Glass,Process heat 100–400 °C,0.0779618743069504
+LV,Latvia,Ceramics and Glass,Process heat 400–1000 °C,0.0182587723204481
+LV,Latvia,Ceramics and Glass,Process heat < 100 °C,0.004634970267297
+LV,Latvia,Ceramics and Glass,Process heat > 1000 °C,0.7838700360682166
+LV,Latvia,Ceramics and Glass,Steam (boilers),0.0244085801355808
+MT,Malta,Primary Steel,Electricity (non-thermal),0.0
+MT,Malta,Primary Steel,Electric heat,0.0
+MT,Malta,Primary Steel,Process heat 100–400 °C,0.0
+MT,Malta,Primary Steel,Process heat 400–1000 °C,0.0
+MT,Malta,Primary Steel,Process heat < 100 °C,0.0
+MT,Malta,Primary Steel,Process heat > 1000 °C,0.0
+MT,Malta,Primary Steel,Steam (boilers),0.0
+MT,Malta,Secondary Steel,Electricity (non-thermal),0.0
+MT,Malta,Secondary Steel,Electric heat,0.0
+MT,Malta,Secondary Steel,Process heat 100–400 °C,0.0
+MT,Malta,Secondary Steel,Process heat 400–1000 °C,0.0
+MT,Malta,Secondary Steel,Process heat < 100 °C,0.0
+MT,Malta,Secondary Steel,Process heat > 1000 °C,0.0
+MT,Malta,Secondary Steel,Steam (boilers),0.0
+MT,Malta,Chemicals,Electricity (non-thermal),0.0
+MT,Malta,Chemicals,Electric heat,0.0
+MT,Malta,Chemicals,Process heat 100–400 °C,0.0
+MT,Malta,Chemicals,Process heat 400–1000 °C,0.0
+MT,Malta,Chemicals,Process heat < 100 °C,0.0
+MT,Malta,Chemicals,Process heat > 1000 °C,0.0
+MT,Malta,Chemicals,Steam (boilers),0.0
+MT,Malta,Cement,Electricity (non-thermal),0.0
+MT,Malta,Cement,Electric heat,0.0
+MT,Malta,Cement,Process heat 100–400 °C,0.0
+MT,Malta,Cement,Process heat 400–1000 °C,0.0
+MT,Malta,Cement,Process heat < 100 °C,0.0
+MT,Malta,Cement,Process heat > 1000 °C,0.0
+MT,Malta,Cement,Steam (boilers),0.0
+MT,Malta,Pulp and Paper,Electricity (non-thermal),0.0
+MT,Malta,Pulp and Paper,Electric heat,0.0
+MT,Malta,Pulp and Paper,Process heat 100–400 °C,0.0
+MT,Malta,Pulp and Paper,Process heat 400–1000 °C,0.0
+MT,Malta,Pulp and Paper,Process heat < 100 °C,0.0
+MT,Malta,Pulp and Paper,Process heat > 1000 °C,0.0
+MT,Malta,Pulp and Paper,Steam (boilers),0.0
+MT,Malta,"Food, Beverages and Tobacco",Electricity (non-thermal),0.0375574040515941
+MT,Malta,"Food, Beverages and Tobacco",Electric heat,0.0344483672022737
+MT,Malta,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0007424529064339
+MT,Malta,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+MT,Malta,"Food, Beverages and Tobacco",Process heat < 100 °C,0.0089485745397405
+MT,Malta,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+MT,Malta,"Food, Beverages and Tobacco",Steam (boilers),0.0367642012999576
+MT,Malta,Transport Equipment,Electricity (non-thermal),0.008398667281591
+MT,Malta,Transport Equipment,Electric heat,0.0122073327090544
+MT,Malta,Transport Equipment,Process heat 100–400 °C,0.0
+MT,Malta,Transport Equipment,Process heat 400–1000 °C,0.0
+MT,Malta,Transport Equipment,Process heat < 100 °C,1.321641341961366e-09
+MT,Malta,Transport Equipment,Process heat > 1000 °C,9.251489393729555e-10
+MT,Malta,Transport Equipment,Steam (boilers),3.699776256418036e-05
+MT,Malta,Machinery and Equipment,Electricity (non-thermal),0.0457876067370263
+MT,Malta,Machinery and Equipment,Electric heat,0.0641753932552215
+MT,Malta,Machinery and Equipment,Process heat 100–400 °C,0.0
+MT,Malta,Machinery and Equipment,Process heat 400–1000 °C,0.0004053068927854
+MT,Malta,Machinery and Equipment,Process heat < 100 °C,9.957750851759637e-07
+MT,Malta,Machinery and Equipment,Process heat > 1000 °C,0.0002837148249498
+MT,Malta,Machinery and Equipment,Steam (boilers),0.0076049825149315
+MT,Malta,Textiles and Leather,Electricity (non-thermal),0.0163952101905788
+MT,Malta,Textiles and Leather,Electric heat,0.01485878980317
+MT,Malta,Textiles and Leather,Process heat 100–400 °C,0.0
+MT,Malta,Textiles and Leather,Process heat 400–1000 °C,0.0
+MT,Malta,Textiles and Leather,Process heat < 100 °C,0.0022976438369865
+MT,Malta,Textiles and Leather,Process heat > 1000 °C,0.0
+MT,Malta,Textiles and Leather,Steam (boilers),0.0081853561692645
+MT,Malta,Wood and Wood Products,Electricity (non-thermal),0.0
+MT,Malta,Wood and Wood Products,Electric heat,0.0
+MT,Malta,Wood and Wood Products,Process heat 100–400 °C,0.0
+MT,Malta,Wood and Wood Products,Process heat 400–1000 °C,0.0
+MT,Malta,Wood and Wood Products,Process heat < 100 °C,0.0
+MT,Malta,Wood and Wood Products,Process heat > 1000 °C,0.0
+MT,Malta,Wood and Wood Products,Steam (boilers),0.0
+MT,Malta,Non-ferrous Metals,Electricity (non-thermal),0.0
+MT,Malta,Non-ferrous Metals,Electric heat,0.0
+MT,Malta,Non-ferrous Metals,Process heat 100–400 °C,0.0
+MT,Malta,Non-ferrous Metals,Process heat 400–1000 °C,0.0
+MT,Malta,Non-ferrous Metals,Process heat < 100 °C,0.0
+MT,Malta,Non-ferrous Metals,Process heat > 1000 °C,0.0
+MT,Malta,Non-ferrous Metals,Steam (boilers),0.0
+MT,Malta,Ceramics and Glass,Electricity (non-thermal),0.0
+MT,Malta,Ceramics and Glass,Electric heat,0.0
+MT,Malta,Ceramics and Glass,Process heat 100–400 °C,0.0
+MT,Malta,Ceramics and Glass,Process heat 400–1000 °C,0.0
+MT,Malta,Ceramics and Glass,Process heat < 100 °C,0.0
+MT,Malta,Ceramics and Glass,Process heat > 1000 °C,0.0
+MT,Malta,Ceramics and Glass,Steam (boilers),0.0
+NL,Netherlands,Primary Steel,Electricity (non-thermal),1.8824466070597
+NL,Netherlands,Primary Steel,Electric heat,0.0055105157735084
+NL,Netherlands,Primary Steel,Process heat 100–400 °C,0.0
+NL,Netherlands,Primary Steel,Process heat 400–1000 °C,0.3859669761779012
+NL,Netherlands,Primary Steel,Process heat < 100 °C,0.0074009725155618
+NL,Netherlands,Primary Steel,Process heat > 1000 °C,6.301512730056374
+NL,Netherlands,Primary Steel,Steam (boilers),0.3620971984169513
+NL,Netherlands,Secondary Steel,Electricity (non-thermal),0.0
+NL,Netherlands,Secondary Steel,Electric heat,0.0
+NL,Netherlands,Secondary Steel,Process heat 100–400 °C,0.0
+NL,Netherlands,Secondary Steel,Process heat 400–1000 °C,0.0
+NL,Netherlands,Secondary Steel,Process heat < 100 °C,0.0
+NL,Netherlands,Secondary Steel,Process heat > 1000 °C,0.0
+NL,Netherlands,Secondary Steel,Steam (boilers),0.0
+NL,Netherlands,Chemicals,Electricity (non-thermal),12.061470902116309
+NL,Netherlands,Chemicals,Electric heat,0.3341669771953679
+NL,Netherlands,Chemicals,Process heat 100–400 °C,0.0
+NL,Netherlands,Chemicals,Process heat 400–1000 °C,14.435469178068567
+NL,Netherlands,Chemicals,Process heat < 100 °C,4.101284384285252
+NL,Netherlands,Chemicals,Process heat > 1000 °C,0.0
+NL,Netherlands,Chemicals,Steam (boilers),46.3938745540944
+NL,Netherlands,Cement,Electricity (non-thermal),0.126175402519035
+NL,Netherlands,Cement,Electric heat,0.0009297755967358
+NL,Netherlands,Cement,Process heat 100–400 °C,0.0
+NL,Netherlands,Cement,Process heat 400–1000 °C,0.8855549443869349
+NL,Netherlands,Cement,Process heat < 100 °C,0.0074040942151438
+NL,Netherlands,Cement,Process heat > 1000 °C,0.6005162429802116
+NL,Netherlands,Cement,Steam (boilers),0.0
+NL,Netherlands,Pulp and Paper,Electricity (non-thermal),1.0325584618473571
+NL,Netherlands,Pulp and Paper,Electric heat,0.0372479215001113
+NL,Netherlands,Pulp and Paper,Process heat 100–400 °C,0.0
+NL,Netherlands,Pulp and Paper,Process heat 400–1000 °C,0.3044372808136255
+NL,Netherlands,Pulp and Paper,Process heat < 100 °C,0.5507092450707891
+NL,Netherlands,Pulp and Paper,Process heat > 1000 °C,0.0
+NL,Netherlands,Pulp and Paper,Steam (boilers),3.2262079452394965
+NL,Netherlands,"Food, Beverages and Tobacco",Electricity (non-thermal),4.04178240602904
+NL,Netherlands,"Food, Beverages and Tobacco",Electric heat,2.2858898702371038
+NL,Netherlands,"Food, Beverages and Tobacco",Process heat 100–400 °C,1.0284895718576357
+NL,Netherlands,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+NL,Netherlands,"Food, Beverages and Tobacco",Process heat < 100 °C,3.8247117687067456
+NL,Netherlands,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+NL,Netherlands,"Food, Beverages and Tobacco",Steam (boilers),11.775895383169464
+NL,Netherlands,Transport Equipment,Electricity (non-thermal),0.3508549584588419
+NL,Netherlands,Transport Equipment,Electric heat,0.2481210415493483
+NL,Netherlands,Transport Equipment,Process heat 100–400 °C,0.0
+NL,Netherlands,Transport Equipment,Process heat 400–1000 °C,0.0
+NL,Netherlands,Transport Equipment,Process heat < 100 °C,0.1971677805985098
+NL,Netherlands,Transport Equipment,Process heat > 1000 °C,0.2033534912130851
+NL,Netherlands,Transport Equipment,Steam (boilers),0.1849977281802147
+NL,Netherlands,Machinery and Equipment,Electricity (non-thermal),1.814756289325708
+NL,Netherlands,Machinery and Equipment,Electric heat,1.3159877106814828
+NL,Netherlands,Machinery and Equipment,Process heat 100–400 °C,0.0
+NL,Netherlands,Machinery and Equipment,Process heat 400–1000 °C,0.8820426667014543
+NL,Netherlands,Machinery and Equipment,Process heat < 100 °C,0.0947062170228871
+NL,Netherlands,Machinery and Equipment,Process heat > 1000 °C,1.0165044364504434
+NL,Netherlands,Machinery and Equipment,Steam (boilers),0.9155146798180256
+NL,Netherlands,Textiles and Leather,Electricity (non-thermal),0.2585008198494262
+NL,Netherlands,Textiles and Leather,Electric heat,0.1893341801589748
+NL,Netherlands,Textiles and Leather,Process heat 100–400 °C,0.0
+NL,Netherlands,Textiles and Leather,Process heat 400–1000 °C,0.0
+NL,Netherlands,Textiles and Leather,Process heat < 100 °C,0.2175977919825745
+NL,Netherlands,Textiles and Leather,Process heat > 1000 °C,0.0
+NL,Netherlands,Textiles and Leather,Steam (boilers),0.465402208009024
+NL,Netherlands,Wood and Wood Products,Electricity (non-thermal),0.3432338798943536
+NL,Netherlands,Wood and Wood Products,Electric heat,0.0290551200988368
+NL,Netherlands,Wood and Wood Products,Process heat 100–400 °C,0.0
+NL,Netherlands,Wood and Wood Products,Process heat 400–1000 °C,0.0
+NL,Netherlands,Wood and Wood Products,Process heat < 100 °C,0.0461739283291443
+NL,Netherlands,Wood and Wood Products,Process heat > 1000 °C,0.0
+NL,Netherlands,Wood and Wood Products,Steam (boilers),0.555818071677665
+NL,Netherlands,Non-ferrous Metals,Electricity (non-thermal),0.6548675355867779
+NL,Netherlands,Non-ferrous Metals,Electric heat,1.500071464418507
+NL,Netherlands,Non-ferrous Metals,Process heat 100–400 °C,0.0180825097283611
+NL,Netherlands,Non-ferrous Metals,Process heat 400–1000 °C,0.0248446341869046
+NL,Netherlands,Non-ferrous Metals,Process heat < 100 °C,0.0019471477005687
+NL,Netherlands,Non-ferrous Metals,Process heat > 1000 °C,0.5219406357711596
+NL,Netherlands,Non-ferrous Metals,Steam (boilers),0.1945800726077203
+NL,Netherlands,Ceramics and Glass,Electricity (non-thermal),0.6217806611972856
+NL,Netherlands,Ceramics and Glass,Electric heat,0.4560801606985366
+NL,Netherlands,Ceramics and Glass,Process heat 100–400 °C,0.2956695641513035
+NL,Netherlands,Ceramics and Glass,Process heat 400–1000 °C,0.1731418964351937
+NL,Netherlands,Ceramics and Glass,Process heat < 100 °C,0.0370796942780711
+NL,Netherlands,Ceramics and Glass,Process heat > 1000 °C,3.637623091905272
+NL,Netherlands,Ceramics and Glass,Steam (boilers),0.0579684716362764
+PL,Poland,Primary Steel,Electricity (non-thermal),2.202261167771626
+PL,Poland,Primary Steel,Electric heat,0.0106513062282087
+PL,Poland,Primary Steel,Process heat 100–400 °C,0.0
+PL,Poland,Primary Steel,Process heat 400–1000 °C,0.7114207309714783
+PL,Poland,Primary Steel,Process heat < 100 °C,0.0136538524691605
+PL,Poland,Primary Steel,Process heat > 1000 °C,8.769474024220246
+PL,Poland,Primary Steel,Steam (boilers),0.9391850977058492
+PL,Poland,Secondary Steel,Electricity (non-thermal),1.370272137528806
+PL,Poland,Secondary Steel,Electric heat,2.035563576827521
+PL,Poland,Secondary Steel,Process heat 100–400 °C,0.0
+PL,Poland,Secondary Steel,Process heat 400–1000 °C,0.9751199931723236
+PL,Poland,Secondary Steel,Process heat < 100 °C,0.0058689716027012
+PL,Poland,Secondary Steel,Process heat > 1000 °C,1.1175321882374631
+PL,Poland,Secondary Steel,Steam (boilers),0.3319769532646149
+PL,Poland,Chemicals,Electricity (non-thermal),4.066097648156619
+PL,Poland,Chemicals,Electric heat,0.2656141004722992
+PL,Poland,Chemicals,Process heat 100–400 °C,0.0
+PL,Poland,Chemicals,Process heat 400–1000 °C,4.499570984067841
+PL,Poland,Chemicals,Process heat < 100 °C,0.7901177836772786
+PL,Poland,Chemicals,Process heat > 1000 °C,0.0
+PL,Poland,Chemicals,Steam (boilers),9.203318009834918
+PL,Poland,Cement,Electricity (non-thermal),1.5552729140208812
+PL,Poland,Cement,Electric heat,0.0231406501872951
+PL,Poland,Cement,Process heat 100–400 °C,0.0
+PL,Poland,Cement,Process heat 400–1000 °C,5.978692450539499
+PL,Poland,Cement,Process heat < 100 °C,0.6098322589272953
+PL,Poland,Cement,Process heat > 1000 °C,9.323537223915036
+PL,Poland,Cement,Steam (boilers),0.0
+PL,Poland,Pulp and Paper,Electricity (non-thermal),3.798215783112169
+PL,Poland,Pulp and Paper,Electric heat,0.106256927017285
+PL,Poland,Pulp and Paper,Process heat 100–400 °C,0.0
+PL,Poland,Pulp and Paper,Process heat 400–1000 °C,0.4640002101832861
+PL,Poland,Pulp and Paper,Process heat < 100 °C,4.415799478157161
+PL,Poland,Pulp and Paper,Process heat > 1000 °C,0.0
+PL,Poland,Pulp and Paper,Steam (boilers),8.741140775827422
+PL,Poland,"Food, Beverages and Tobacco",Electricity (non-thermal),4.611705055185023
+PL,Poland,"Food, Beverages and Tobacco",Electric heat,2.7994761055487887
+PL,Poland,"Food, Beverages and Tobacco",Process heat 100–400 °C,1.0265607303231703
+PL,Poland,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+PL,Poland,"Food, Beverages and Tobacco",Process heat < 100 °C,3.9326338123709057
+PL,Poland,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+PL,Poland,"Food, Beverages and Tobacco",Steam (boilers),12.509218296572117
+PL,Poland,Transport Equipment,Electricity (non-thermal),1.4895377939782417
+PL,Poland,Transport Equipment,Electric heat,1.4101762060272949
+PL,Poland,Transport Equipment,Process heat 100–400 °C,0.0
+PL,Poland,Transport Equipment,Process heat 400–1000 °C,0.0
+PL,Poland,Transport Equipment,Process heat < 100 °C,0.5143662815537753
+PL,Poland,Transport Equipment,Process heat > 1000 °C,0.6222622873810606
+PL,Poland,Transport Equipment,Steam (boilers),0.9070444310596294
+PL,Poland,Machinery and Equipment,Electricity (non-thermal),2.840313613291018
+PL,Poland,Machinery and Equipment,Electric heat,2.3568023867188126
+PL,Poland,Machinery and Equipment,Process heat 100–400 °C,0.0
+PL,Poland,Machinery and Equipment,Process heat 400–1000 °C,1.1605010743319657
+PL,Poland,Machinery and Equipment,Process heat < 100 °C,0.113000855418167
+PL,Poland,Machinery and Equipment,Process heat > 1000 °C,1.4090768568843182
+PL,Poland,Machinery and Equipment,Steam (boilers),1.663113213355716
+PL,Poland,Textiles and Leather,Electricity (non-thermal),0.3457607986737792
+PL,Poland,Textiles and Leather,Electric heat,0.2577782013349731
+PL,Poland,Textiles and Leather,Process heat 100–400 °C,0.0
+PL,Poland,Textiles and Leather,Process heat 400–1000 °C,0.0
+PL,Poland,Textiles and Leather,Process heat < 100 °C,0.2777088152918871
+PL,Poland,Textiles and Leather,Process heat > 1000 °C,0.0
+PL,Poland,Textiles and Leather,Steam (boilers),0.6240311846993604
+PL,Poland,Wood and Wood Products,Electricity (non-thermal),2.4648333140955163
+PL,Poland,Wood and Wood Products,Electric heat,0.2096976859117292
+PL,Poland,Wood and Wood Products,Process heat 100–400 °C,0.0
+PL,Poland,Wood and Wood Products,Process heat 400–1000 °C,0.0
+PL,Poland,Wood and Wood Products,Process heat < 100 °C,0.658351472533738
+PL,Poland,Wood and Wood Products,Process heat > 1000 °C,0.0
+PL,Poland,Wood and Wood Products,Steam (boilers),10.558779527459016
+PL,Poland,Non-ferrous Metals,Electricity (non-thermal),1.0642982217234214
+PL,Poland,Non-ferrous Metals,Electric heat,1.3054697782880795
+PL,Poland,Non-ferrous Metals,Process heat 100–400 °C,0.151564367947514
+PL,Poland,Non-ferrous Metals,Process heat 400–1000 °C,0.1720271912798944
+PL,Poland,Non-ferrous Metals,Process heat < 100 °C,0.0067585676233563
+PL,Poland,Non-ferrous Metals,Process heat > 1000 °C,2.08781478726446
+PL,Poland,Non-ferrous Metals,Steam (boilers),0.7851060858732728
+PL,Poland,Ceramics and Glass,Electricity (non-thermal),2.396203240757841
+PL,Poland,Ceramics and Glass,Electric heat,2.0329271950410828
+PL,Poland,Ceramics and Glass,Process heat 100–400 °C,1.3673418316099082
+PL,Poland,Ceramics and Glass,Process heat 400–1000 °C,0.4294539399955945
+PL,Poland,Ceramics and Glass,Process heat < 100 °C,0.10249241447494
+PL,Poland,Ceramics and Glass,Process heat > 1000 °C,13.004912846176817
+PL,Poland,Ceramics and Glass,Steam (boilers),0.5860500343537918
+PT,Portugal,Primary Steel,Electricity (non-thermal),0.0
+PT,Portugal,Primary Steel,Electric heat,0.0
+PT,Portugal,Primary Steel,Process heat 100–400 °C,0.0
+PT,Portugal,Primary Steel,Process heat 400–1000 °C,0.0
+PT,Portugal,Primary Steel,Process heat < 100 °C,0.0
+PT,Portugal,Primary Steel,Process heat > 1000 °C,0.0
+PT,Portugal,Primary Steel,Steam (boilers),0.0
+PT,Portugal,Secondary Steel,Electricity (non-thermal),0.8327033221354297
+PT,Portugal,Secondary Steel,Electric heat,0.7915446778682491
+PT,Portugal,Secondary Steel,Process heat 100–400 °C,0.0
+PT,Portugal,Secondary Steel,Process heat 400–1000 °C,0.3165609927065002
+PT,Portugal,Secondary Steel,Process heat < 100 °C,0.0013346917699145
+PT,Portugal,Secondary Steel,Process heat > 1000 °C,0.300423941644377
+PT,Portugal,Secondary Steel,Steam (boilers),0.0717703738755286
+PT,Portugal,Chemicals,Electricity (non-thermal),1.3822446409068814
+PT,Portugal,Chemicals,Electric heat,0.2124524067661783
+PT,Portugal,Chemicals,Process heat 100–400 °C,0.0
+PT,Portugal,Chemicals,Process heat 400–1000 °C,0.520352952385779
+PT,Portugal,Chemicals,Process heat < 100 °C,0.0863876557605107
+PT,Portugal,Chemicals,Process heat > 1000 °C,0.0
+PT,Portugal,Chemicals,Steam (boilers),1.1616621361236454
+PT,Portugal,Cement,Electricity (non-thermal),0.25428709023112
+PT,Portugal,Cement,Electric heat,0.0030083786626379
+PT,Portugal,Cement,Process heat 100–400 °C,0.0
+PT,Portugal,Cement,Process heat 400–1000 °C,1.8353843166269408
+PT,Portugal,Cement,Process heat < 100 °C,0.0766317199078536
+PT,Portugal,Cement,Process heat > 1000 °C,1.3046650141396678
+PT,Portugal,Cement,Steam (boilers),0.0
+PT,Portugal,Pulp and Paper,Electricity (non-thermal),2.7299281780074
+PT,Portugal,Pulp and Paper,Electric heat,0.0204527955751905
+PT,Portugal,Pulp and Paper,Process heat 100–400 °C,0.0
+PT,Portugal,Pulp and Paper,Process heat 400–1000 °C,0.076304262920006
+PT,Portugal,Pulp and Paper,Process heat < 100 °C,8.221061676155216
+PT,Portugal,Pulp and Paper,Process heat > 1000 °C,0.0
+PT,Portugal,Pulp and Paper,Steam (boilers),3.735967635896834
+PT,Portugal,"Food, Beverages and Tobacco",Electricity (non-thermal),1.2106390269592482
+PT,Portugal,"Food, Beverages and Tobacco",Electric heat,0.8890923710903434
+PT,Portugal,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.1457276887618032
+PT,Portugal,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+PT,Portugal,"Food, Beverages and Tobacco",Process heat < 100 °C,0.7469467256458376
+PT,Portugal,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+PT,Portugal,"Food, Beverages and Tobacco",Steam (boilers),2.5776311875427678
+PT,Portugal,Transport Equipment,Electricity (non-thermal),0.2902863133256625
+PT,Portugal,Transport Equipment,Electric heat,0.2603596866810344
+PT,Portugal,Transport Equipment,Process heat 100–400 °C,0.0
+PT,Portugal,Transport Equipment,Process heat 400–1000 °C,0.0
+PT,Portugal,Transport Equipment,Process heat < 100 °C,0.1067771232130357
+PT,Portugal,Transport Equipment,Process heat > 1000 °C,0.1228927795124748
+PT,Portugal,Transport Equipment,Steam (boilers),0.1341290972677925
+PT,Portugal,Machinery and Equipment,Electricity (non-thermal),0.5959999817358352
+PT,Portugal,Machinery and Equipment,Electric heat,0.6009100182591888
+PT,Portugal,Machinery and Equipment,Process heat 100–400 °C,0.0
+PT,Portugal,Machinery and Equipment,Process heat 400–1000 °C,0.14635425172246
+PT,Portugal,Machinery and Equipment,Process heat < 100 °C,0.0120762955077959
+PT,Portugal,Machinery and Equipment,Process heat > 1000 °C,0.2031379713027342
+PT,Portugal,Machinery and Equipment,Steam (boilers),0.2434014814719861
+PT,Portugal,Textiles and Leather,Electricity (non-thermal),0.6807258160801422
+PT,Portugal,Textiles and Leather,Electric heat,0.4843541839279853
+PT,Portugal,Textiles and Leather,Process heat 100–400 °C,0.0
+PT,Portugal,Textiles and Leather,Process heat 400–1000 °C,0.0
+PT,Portugal,Textiles and Leather,Process heat < 100 °C,0.8588533594524599
+PT,Portugal,Textiles and Leather,Process heat > 1000 °C,0.0
+PT,Portugal,Textiles and Leather,Steam (boilers),1.8234406405394104
+PT,Portugal,Wood and Wood Products,Electricity (non-thermal),0.7612016733539415
+PT,Portugal,Wood and Wood Products,Electric heat,0.071569326638898
+PT,Portugal,Wood and Wood Products,Process heat 100–400 °C,0.0
+PT,Portugal,Wood and Wood Products,Process heat 400–1000 °C,0.0
+PT,Portugal,Wood and Wood Products,Process heat < 100 °C,0.064932822068981
+PT,Portugal,Wood and Wood Products,Process heat > 1000 °C,0.0
+PT,Portugal,Wood and Wood Products,Steam (boilers),0.8719411779381799
+PT,Portugal,Non-ferrous Metals,Electricity (non-thermal),0.0518001809342984
+PT,Portugal,Non-ferrous Metals,Electric heat,0.0649688190732357
+PT,Portugal,Non-ferrous Metals,Process heat 100–400 °C,0.0122361079735429
+PT,Portugal,Non-ferrous Metals,Process heat 400–1000 °C,0.0183998624203557
+PT,Portugal,Non-ferrous Metals,Process heat < 100 °C,0.0006696715973196
+PT,Portugal,Non-ferrous Metals,Process heat > 1000 °C,0.1960180545476618
+PT,Portugal,Non-ferrous Metals,Steam (boilers),0.0351343034535854
+PT,Portugal,Ceramics and Glass,Electricity (non-thermal),0.8948304525011938
+PT,Portugal,Ceramics and Glass,Electric heat,0.7671030786133757
+PT,Portugal,Ceramics and Glass,Process heat 100–400 °C,0.6568809291592284
+PT,Portugal,Ceramics and Glass,Process heat 400–1000 °C,0.1575535837652156
+PT,Portugal,Ceramics and Glass,Process heat < 100 °C,0.0484777636369113
+PT,Portugal,Ceramics and Glass,Process heat > 1000 °C,6.128820077363053
+PT,Portugal,Ceramics and Glass,Steam (boilers),0.1788925953927981
+RO,Romania,Primary Steel,Electricity (non-thermal),0.6372250041640315
+RO,Romania,Primary Steel,Electric heat,0.0028003362735864
+RO,Romania,Primary Steel,Process heat 100–400 °C,0.0
+RO,Romania,Primary Steel,Process heat 400–1000 °C,0.4530609015536917
+RO,Romania,Primary Steel,Process heat < 100 °C,0.0087208704513689
+RO,Romania,Primary Steel,Process heat > 1000 °C,7.812258052715133
+RO,Romania,Primary Steel,Steam (boilers),0.4573873313634732
+RO,Romania,Secondary Steel,Electricity (non-thermal),0.1870770878182617
+RO,Romania,Secondary Steel,Electric heat,0.4916401720376736
+RO,Romania,Secondary Steel,Process heat 100–400 °C,0.0
+RO,Romania,Secondary Steel,Process heat 400–1000 °C,0.4510257623453571
+RO,Romania,Secondary Steel,Process heat < 100 °C,0.0022972971569163
+RO,Romania,Secondary Steel,Process heat > 1000 °C,0.2535914391252143
+RO,Romania,Secondary Steel,Steam (boilers),0.0990812349952927
+RO,Romania,Chemicals,Electricity (non-thermal),1.637265319999033
+RO,Romania,Chemicals,Electric heat,0.0295046690253008
+RO,Romania,Chemicals,Process heat 100–400 °C,0.0
+RO,Romania,Chemicals,Process heat 400–1000 °C,2.1007879499544955
+RO,Romania,Chemicals,Process heat < 100 °C,0.5684548305626721
+RO,Romania,Chemicals,Process heat > 1000 °C,0.0
+RO,Romania,Chemicals,Steam (boilers),4.320418722585496
+RO,Romania,Cement,Electricity (non-thermal),1.1794067907029455
+RO,Romania,Cement,Electric heat,0.0294561826525222
+RO,Romania,Cement,Process heat 100–400 °C,0.0
+RO,Romania,Cement,Process heat 400–1000 °C,4.569528599707264
+RO,Romania,Cement,Process heat < 100 °C,0.0495565330427576
+RO,Romania,Cement,Process heat > 1000 °C,3.278645261485733
+RO,Romania,Cement,Steam (boilers),0.0
+RO,Romania,Pulp and Paper,Electricity (non-thermal),0.2616089434375551
+RO,Romania,Pulp and Paper,Electric heat,0.0035813168769172
+RO,Romania,Pulp and Paper,Process heat 100–400 °C,0.0
+RO,Romania,Pulp and Paper,Process heat 400–1000 °C,0.0581352425288843
+RO,Romania,Pulp and Paper,Process heat < 100 °C,0.2177562273218193
+RO,Romania,Pulp and Paper,Process heat > 1000 °C,0.0
+RO,Romania,Pulp and Paper,Steam (boilers),1.3241199417462026
+RO,Romania,"Food, Beverages and Tobacco",Electricity (non-thermal),1.167177490442221
+RO,Romania,"Food, Beverages and Tobacco",Electric heat,0.6881314866212004
+RO,Romania,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.2782766105285818
+RO,Romania,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+RO,Romania,"Food, Beverages and Tobacco",Process heat < 100 °C,1.0798968057787102
+RO,Romania,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+RO,Romania,"Food, Beverages and Tobacco",Steam (boilers),3.4137156066292857
+RO,Romania,Transport Equipment,Electricity (non-thermal),0.9870005801259
+RO,Romania,Transport Equipment,Electric heat,0.79947441988047
+RO,Romania,Transport Equipment,Process heat 100–400 °C,0.0
+RO,Romania,Transport Equipment,Process heat 400–1000 °C,0.0
+RO,Romania,Transport Equipment,Process heat < 100 °C,0.4590431076975321
+RO,Romania,Transport Equipment,Process heat > 1000 °C,0.5016026783589449
+RO,Romania,Transport Equipment,Steam (boilers),0.5611052139371536
+RO,Romania,Machinery and Equipment,Electricity (non-thermal),1.2887684626569056
+RO,Romania,Machinery and Equipment,Electric heat,0.9112515373497986
+RO,Romania,Machinery and Equipment,Process heat 100–400 °C,0.0
+RO,Romania,Machinery and Equipment,Process heat 400–1000 °C,0.6647055443305498
+RO,Romania,Machinery and Equipment,Process heat < 100 °C,0.0750335113901265
+RO,Romania,Machinery and Equipment,Process heat > 1000 °C,0.7584758649283727
+RO,Romania,Machinery and Equipment,Steam (boilers),0.7472080793442466
+RO,Romania,Textiles and Leather,Electricity (non-thermal),0.3447281707022037
+RO,Romania,Textiles and Leather,Electric heat,0.2501448293057676
+RO,Romania,Textiles and Leather,Process heat 100–400 °C,0.0
+RO,Romania,Textiles and Leather,Process heat 400–1000 °C,0.0
+RO,Romania,Textiles and Leather,Process heat < 100 °C,0.3281470550969465
+RO,Romania,Textiles and Leather,Process heat > 1000 °C,0.0
+RO,Romania,Textiles and Leather,Steam (boilers),0.7015579448950816
+RO,Romania,Wood and Wood Products,Electricity (non-thermal),0.878722950702645
+RO,Romania,Wood and Wood Products,Electric heat,0.0702310492910843
+RO,Romania,Wood and Wood Products,Process heat 100–400 °C,0.0
+RO,Romania,Wood and Wood Products,Process heat 400–1000 °C,0.0
+RO,Romania,Wood and Wood Products,Process heat < 100 °C,0.1736559678143742
+RO,Romania,Wood and Wood Products,Process heat > 1000 °C,0.0
+RO,Romania,Wood and Wood Products,Steam (boilers),2.206776032191896
+RO,Romania,Non-ferrous Metals,Electricity (non-thermal),0.3598549848589674
+RO,Romania,Non-ferrous Metals,Electric heat,3.517256115150737
+RO,Romania,Non-ferrous Metals,Process heat 100–400 °C,1.335071029427699
+RO,Romania,Non-ferrous Metals,Process heat 400–1000 °C,0.0430804086183359
+RO,Romania,Non-ferrous Metals,Process heat < 100 °C,0.0192131263990988
+RO,Romania,Non-ferrous Metals,Process heat > 1000 °C,1.7798720397089265
+RO,Romania,Non-ferrous Metals,Steam (boilers),0.2156168058362309
+RO,Romania,Ceramics and Glass,Electricity (non-thermal),0.7042279464905123
+RO,Romania,Ceramics and Glass,Electric heat,0.7785600801456966
+RO,Romania,Ceramics and Glass,Process heat 100–400 °C,0.497654538471329
+RO,Romania,Ceramics and Glass,Process heat 400–1000 °C,0.0499536290387195
+RO,Romania,Ceramics and Glass,Process heat < 100 °C,0.0176495629401179
+RO,Romania,Ceramics and Glass,Process heat > 1000 °C,3.439068045318617
+RO,Romania,Ceramics and Glass,Steam (boilers),0.1256148300037864
+SE,Sweden,Primary Steel,Electricity (non-thermal),1.9102326122252384
+SE,Sweden,Primary Steel,Electric heat,0.0163595153643472
+SE,Sweden,Primary Steel,Process heat 100–400 °C,0.0
+SE,Sweden,Primary Steel,Process heat 400–1000 °C,0.5814184727986211
+SE,Sweden,Primary Steel,Process heat < 100 °C,0.0032257923743827
+SE,Sweden,Primary Steel,Process heat > 1000 °C,5.3836314826229374
+SE,Sweden,Primary Steel,Steam (boilers),0.5313414791077018
+SE,Sweden,Secondary Steel,Electricity (non-thermal),0.5641378931636205
+SE,Sweden,Secondary Steel,Electric heat,0.8518166692600876
+SE,Sweden,Secondary Steel,Process heat 100–400 °C,0.0
+SE,Sweden,Secondary Steel,Process heat 400–1000 °C,0.2925887677476045
+SE,Sweden,Secondary Steel,Process heat < 100 °C,0.0006729582990141
+SE,Sweden,Secondary Steel,Process heat > 1000 °C,0.3552264259940479
+SE,Sweden,Secondary Steel,Steam (boilers),0.0911539310423986
+SE,Sweden,Chemicals,Electricity (non-thermal),2.158117839215816
+SE,Sweden,Chemicals,Electric heat,0.5827207123031999
+SE,Sweden,Chemicals,Process heat 100–400 °C,0.0
+SE,Sweden,Chemicals,Process heat 400–1000 °C,0.6469693419647112
+SE,Sweden,Chemicals,Process heat < 100 °C,0.0871893648677691
+SE,Sweden,Chemicals,Process heat > 1000 °C,0.0
+SE,Sweden,Chemicals,Steam (boilers),1.930898395068732
+SE,Sweden,Cement,Electricity (non-thermal),0.3451053935308214
+SE,Sweden,Cement,Electric heat,0.0119563244857163
+SE,Sweden,Cement,Process heat 100–400 °C,0.0
+SE,Sweden,Cement,Process heat 400–1000 °C,0.976485974736787
+SE,Sweden,Cement,Process heat < 100 °C,0.0606087879055344
+SE,Sweden,Cement,Process heat > 1000 °C,0.7308407211522518
+SE,Sweden,Cement,Steam (boilers),0.0
+SE,Sweden,Pulp and Paper,Electricity (non-thermal),16.255966225890774
+SE,Sweden,Pulp and Paper,Electric heat,0.4590531561219871
+SE,Sweden,Pulp and Paper,Process heat 100–400 °C,0.0
+SE,Sweden,Pulp and Paper,Process heat 400–1000 °C,0.6692392989527863
+SE,Sweden,Pulp and Paper,Process heat < 100 °C,31.57192101945648
+SE,Sweden,Pulp and Paper,Process heat > 1000 °C,0.0
+SE,Sweden,Pulp and Paper,Steam (boilers),18.66330565922438
+SE,Sweden,"Food, Beverages and Tobacco",Electricity (non-thermal),1.1948968991735849
+SE,Sweden,"Food, Beverages and Tobacco",Electric heat,1.061519653403051
+SE,Sweden,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0529650167481417
+SE,Sweden,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+SE,Sweden,"Food, Beverages and Tobacco",Process heat < 100 °C,0.5049480331415478
+SE,Sweden,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+SE,Sweden,"Food, Beverages and Tobacco",Steam (boilers),1.9522993975336744
+SE,Sweden,Transport Equipment,Electricity (non-thermal),0.8016213151995474
+SE,Sweden,Transport Equipment,Electric heat,0.99337868480046
+SE,Sweden,Transport Equipment,Process heat 100–400 °C,0.0
+SE,Sweden,Transport Equipment,Process heat 400–1000 °C,0.0
+SE,Sweden,Transport Equipment,Process heat < 100 °C,0.1164718965157446
+SE,Sweden,Transport Equipment,Process heat > 1000 °C,0.114327095440938
+SE,Sweden,Transport Equipment,Steam (boilers),0.6645230080433107
+SE,Sweden,Machinery and Equipment,Electricity (non-thermal),1.3497400641733197
+SE,Sweden,Machinery and Equipment,Electric heat,1.7412599358324057
+SE,Sweden,Machinery and Equipment,Process heat 100–400 °C,0.0
+SE,Sweden,Machinery and Equipment,Process heat 400–1000 °C,0.1184200589131651
+SE,Sweden,Machinery and Equipment,Process heat < 100 °C,0.0056262399016148
+SE,Sweden,Machinery and Equipment,Process heat > 1000 °C,0.2125053658615615
+SE,Sweden,Machinery and Equipment,Steam (boilers),0.8479113353179333
+SE,Sweden,Textiles and Leather,Electricity (non-thermal),0.1038944038646522
+SE,Sweden,Textiles and Leather,Electric heat,0.0931055961273276
+SE,Sweden,Textiles and Leather,Process heat 100–400 °C,0.0
+SE,Sweden,Textiles and Leather,Process heat 400–1000 °C,0.0
+SE,Sweden,Textiles and Leather,Process heat < 100 °C,0.0137531124762408
+SE,Sweden,Textiles and Leather,Process heat > 1000 °C,0.0
+SE,Sweden,Textiles and Leather,Steam (boilers),0.0491858875317792
+SE,Sweden,Wood and Wood Products,Electricity (non-thermal),1.5421447098940686
+SE,Sweden,Wood and Wood Products,Electric heat,0.1408552901139407
+SE,Sweden,Wood and Wood Products,Process heat 100–400 °C,0.0
+SE,Sweden,Wood and Wood Products,Process heat 400–1000 °C,0.0
+SE,Sweden,Wood and Wood Products,Process heat < 100 °C,0.2616840136721705
+SE,Sweden,Wood and Wood Products,Process heat > 1000 °C,0.0
+SE,Sweden,Wood and Wood Products,Steam (boilers),5.68852898631982
+SE,Sweden,Non-ferrous Metals,Electricity (non-thermal),0.68069891688898
+SE,Sweden,Non-ferrous Metals,Electric heat,2.1803010831187053
+SE,Sweden,Non-ferrous Metals,Process heat 100–400 °C,0.0438281048152806
+SE,Sweden,Non-ferrous Metals,Process heat 400–1000 °C,0.0160468420436769
+SE,Sweden,Non-ferrous Metals,Process heat < 100 °C,0.0009256679274948
+SE,Sweden,Non-ferrous Metals,Process heat > 1000 °C,0.5800946527266314
+SE,Sweden,Non-ferrous Metals,Steam (boilers),0.2531987324792301
+SE,Sweden,Ceramics and Glass,Electricity (non-thermal),0.2989919045597474
+SE,Sweden,Ceramics and Glass,Electric heat,0.268946377415742
+SE,Sweden,Ceramics and Glass,Process heat 100–400 °C,0.0789939495540274
+SE,Sweden,Ceramics and Glass,Process heat 400–1000 °C,0.0330543425602581
+SE,Sweden,Ceramics and Glass,Process heat < 100 °C,0.0023531943523427
+SE,Sweden,Ceramics and Glass,Process heat > 1000 °C,0.8197906124248457
+SE,Sweden,Ceramics and Glass,Steam (boilers),0.0241304173219259
+SI,Slovenia,Primary Steel,Electricity (non-thermal),0.0
+SI,Slovenia,Primary Steel,Electric heat,0.0
+SI,Slovenia,Primary Steel,Process heat 100–400 °C,0.0
+SI,Slovenia,Primary Steel,Process heat 400–1000 °C,0.0
+SI,Slovenia,Primary Steel,Process heat < 100 °C,0.0
+SI,Slovenia,Primary Steel,Process heat > 1000 °C,0.0
+SI,Slovenia,Primary Steel,Steam (boilers),0.0
+SI,Slovenia,Secondary Steel,Electricity (non-thermal),0.1681293927264915
+SI,Slovenia,Secondary Steel,Electric heat,0.6235326072790124
+SI,Slovenia,Secondary Steel,Process heat 100–400 °C,0.0
+SI,Slovenia,Secondary Steel,Process heat 400–1000 °C,0.6056176947518822
+SI,Slovenia,Secondary Steel,Process heat < 100 °C,0.0049151630509663
+SI,Slovenia,Secondary Steel,Process heat > 1000 °C,0.2890715261528413
+SI,Slovenia,Secondary Steel,Steam (boilers),0.114456616038806
+SI,Slovenia,Chemicals,Electricity (non-thermal),0.0945666789761219
+SI,Slovenia,Chemicals,Electric heat,0.0084328786716915
+SI,Slovenia,Chemicals,Process heat 100–400 °C,0.0
+SI,Slovenia,Chemicals,Process heat 400–1000 °C,0.0384448760230555
+SI,Slovenia,Chemicals,Process heat < 100 °C,0.0077569582808984
+SI,Slovenia,Chemicals,Process heat > 1000 °C,0.0
+SI,Slovenia,Chemicals,Steam (boilers),0.0992714941082844
+SI,Slovenia,Cement,Electricity (non-thermal),0.0858936542579114
+SI,Slovenia,Cement,Electric heat,0.0016140203269397
+SI,Slovenia,Cement,Process heat 100–400 °C,0.0
+SI,Slovenia,Cement,Process heat 400–1000 °C,0.4138205865519166
+SI,Slovenia,Cement,Process heat < 100 °C,0.0025993743888152
+SI,Slovenia,Cement,Process heat > 1000 °C,0.3211185101262995
+SI,Slovenia,Cement,Steam (boilers),0.0
+SI,Slovenia,Pulp and Paper,Electricity (non-thermal),0.4429607437881271
+SI,Slovenia,Pulp and Paper,Electric heat,0.0182237151836835
+SI,Slovenia,Pulp and Paper,Process heat 100–400 °C,0.0
+SI,Slovenia,Pulp and Paper,Process heat 400–1000 °C,0.1052894398489424
+SI,Slovenia,Pulp and Paper,Process heat < 100 °C,0.2213598781660927
+SI,Slovenia,Pulp and Paper,Process heat > 1000 °C,0.0
+SI,Slovenia,Pulp and Paper,Steam (boilers),0.825970018284994
+SI,Slovenia,"Food, Beverages and Tobacco",Electricity (non-thermal),0.16533173264702
+SI,Slovenia,"Food, Beverages and Tobacco",Electric heat,0.1107616476098443
+SI,Slovenia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0264389917072898
+SI,Slovenia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+SI,Slovenia,"Food, Beverages and Tobacco",Process heat < 100 °C,0.117475252593068
+SI,Slovenia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+SI,Slovenia,"Food, Beverages and Tobacco",Steam (boilers),0.3860073754427779
+SI,Slovenia,Transport Equipment,Electricity (non-thermal),0.1066011279638673
+SI,Slovenia,Transport Equipment,Electric heat,0.0956848720426205
+SI,Slovenia,Transport Equipment,Process heat 100–400 °C,0.0
+SI,Slovenia,Transport Equipment,Process heat 400–1000 °C,0.0
+SI,Slovenia,Transport Equipment,Process heat < 100 °C,0.0389184439589756
+SI,Slovenia,Transport Equipment,Process heat > 1000 °C,0.0451380334958248
+SI,Slovenia,Transport Equipment,Steam (boilers),0.0483405225387116
+SI,Slovenia,Machinery and Equipment,Electricity (non-thermal),0.7002133540443265
+SI,Slovenia,Machinery and Equipment,Electric heat,0.6308066459621872
+SI,Slovenia,Machinery and Equipment,Process heat 100–400 °C,0.0
+SI,Slovenia,Machinery and Equipment,Process heat 400–1000 °C,0.2366880954237545
+SI,Slovenia,Machinery and Equipment,Process heat < 100 °C,0.0239174324540266
+SI,Slovenia,Machinery and Equipment,Process heat > 1000 °C,0.3028369429455592
+SI,Slovenia,Machinery and Equipment,Steam (boilers),0.3555975291701466
+SI,Slovenia,Textiles and Leather,Electricity (non-thermal),0.0484261533712245
+SI,Slovenia,Textiles and Leather,Electric heat,0.0381228466392116
+SI,Slovenia,Textiles and Leather,Process heat 100–400 °C,0.0
+SI,Slovenia,Textiles and Leather,Process heat 400–1000 °C,0.0
+SI,Slovenia,Textiles and Leather,Process heat < 100 °C,0.0238467983504805
+SI,Slovenia,Textiles and Leather,Process heat > 1000 °C,0.0
+SI,Slovenia,Textiles and Leather,Steam (boilers),0.0576972016390832
+SI,Slovenia,Wood and Wood Products,Electricity (non-thermal),0.1595650448320558
+SI,Slovenia,Wood and Wood Products,Electric heat,0.0151539551753362
+SI,Slovenia,Wood and Wood Products,Process heat 100–400 °C,0.0
+SI,Slovenia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+SI,Slovenia,Wood and Wood Products,Process heat < 100 °C,0.0211434322030017
+SI,Slovenia,Wood and Wood Products,Process heat > 1000 °C,0.0
+SI,Slovenia,Wood and Wood Products,Steam (boilers),0.5022365677896062
+SI,Slovenia,Non-ferrous Metals,Electricity (non-thermal),0.0453610134881247
+SI,Slovenia,Non-ferrous Metals,Electric heat,0.7153519865226814
+SI,Slovenia,Non-ferrous Metals,Process heat 100–400 °C,0.2999776314667586
+SI,Slovenia,Non-ferrous Metals,Process heat 400–1000 °C,0.0197532276380995
+SI,Slovenia,Non-ferrous Metals,Process heat < 100 °C,0.0062344777728803
+SI,Slovenia,Non-ferrous Metals,Process heat > 1000 °C,0.2553126998346089
+SI,Slovenia,Non-ferrous Metals,Steam (boilers),0.0826749632768464
+SI,Slovenia,Ceramics and Glass,Electricity (non-thermal),0.1536322650246022
+SI,Slovenia,Ceramics and Glass,Electric heat,0.1714790603821823
+SI,Slovenia,Ceramics and Glass,Process heat 100–400 °C,0.1509047908597827
+SI,Slovenia,Ceramics and Glass,Process heat 400–1000 °C,0.0096555946369352
+SI,Slovenia,Ceramics and Glass,Process heat < 100 °C,0.0066098862186524
+SI,Slovenia,Ceramics and Glass,Process heat > 1000 °C,1.0085847532119037
+SI,Slovenia,Ceramics and Glass,Steam (boilers),0.0335165040140585
+SK,Slovakia,Primary Steel,Electricity (non-thermal),1.4747607442482886
+SK,Slovakia,Primary Steel,Electric heat,0.0050453199052098
+SK,Slovakia,Primary Steel,Process heat 100–400 °C,0.0
+SK,Slovakia,Primary Steel,Process heat 400–1000 °C,0.3755517008039082
+SK,Slovakia,Primary Steel,Process heat < 100 °C,0.0109576193288628
+SK,Slovakia,Primary Steel,Process heat > 1000 °C,7.933642796022694
+SK,Slovakia,Primary Steel,Steam (boilers),0.5736163134890037
+SK,Slovakia,Secondary Steel,Electricity (non-thermal),0.0516377441557802
+SK,Slovakia,Secondary Steel,Electric heat,0.0725446185092273
+SK,Slovakia,Secondary Steel,Process heat 100–400 °C,0.0
+SK,Slovakia,Secondary Steel,Process heat 400–1000 °C,0.0513812615118009
+SK,Slovakia,Secondary Steel,Process heat < 100 °C,0.0002994878850385
+SK,Slovakia,Secondary Steel,Process heat > 1000 °C,0.0402672009216739
+SK,Slovakia,Secondary Steel,Steam (boilers),0.01289242114752
+SK,Slovakia,Chemicals,Electricity (non-thermal),0.9127105169548556
+SK,Slovakia,Chemicals,Electric heat,0.0423277527285942
+SK,Slovakia,Chemicals,Process heat 100–400 °C,0.0
+SK,Slovakia,Chemicals,Process heat 400–1000 °C,1.0600832901957444
+SK,Slovakia,Chemicals,Process heat < 100 °C,0.2222502144457839
+SK,Slovakia,Chemicals,Process heat > 1000 °C,0.0
+SK,Slovakia,Chemicals,Steam (boilers),2.144073731591869
+SK,Slovakia,Cement,Electricity (non-thermal),0.4309331833876856
+SK,Slovakia,Cement,Electric heat,0.0095018948840488
+SK,Slovakia,Cement,Process heat 100–400 °C,0.0
+SK,Slovakia,Cement,Process heat 400–1000 °C,1.282707551351071
+SK,Slovakia,Cement,Process heat < 100 °C,0.0332053039771738
+SK,Slovakia,Cement,Process heat > 1000 °C,1.945306642525248
+SK,Slovakia,Cement,Steam (boilers),0.0
+SK,Slovakia,Pulp and Paper,Electricity (non-thermal),0.6418844323245563
+SK,Slovakia,Pulp and Paper,Electric heat,0.0028916224222975
+SK,Slovakia,Pulp and Paper,Process heat 100–400 °C,0.0
+SK,Slovakia,Pulp and Paper,Process heat 400–1000 °C,0.019296619230103
+SK,Slovakia,Pulp and Paper,Process heat < 100 °C,2.4346073482170505
+SK,Slovakia,Pulp and Paper,Process heat > 1000 °C,0.0
+SK,Slovakia,Pulp and Paper,Steam (boilers),1.5949068672161046
+SK,Slovakia,"Food, Beverages and Tobacco",Electricity (non-thermal),0.3024488797059861
+SK,Slovakia,"Food, Beverages and Tobacco",Electric heat,0.1782164116669986
+SK,Slovakia,"Food, Beverages and Tobacco",Process heat 100–400 °C,0.0714137132104333
+SK,Slovakia,"Food, Beverages and Tobacco",Process heat 400–1000 °C,0.0
+SK,Slovakia,"Food, Beverages and Tobacco",Process heat < 100 °C,0.2764543166020259
+SK,Slovakia,"Food, Beverages and Tobacco",Process heat > 1000 °C,0.0
+SK,Slovakia,"Food, Beverages and Tobacco",Steam (boilers),0.8708709926232442
+SK,Slovakia,Transport Equipment,Electricity (non-thermal),0.6144338753613338
+SK,Slovakia,Transport Equipment,Electric heat,0.4715661246423102
+SK,Slovakia,Transport Equipment,Process heat 100–400 °C,0.0
+SK,Slovakia,Transport Equipment,Process heat 400–1000 °C,0.0
+SK,Slovakia,Transport Equipment,Process heat < 100 °C,0.3071719988560049
+SK,Slovakia,Transport Equipment,Process heat > 1000 °C,0.326688955775182
+SK,Slovakia,Transport Equipment,Steam (boilers),0.322193153148175
+SK,Slovakia,Machinery and Equipment,Electricity (non-thermal),0.768773316437062
+SK,Slovakia,Machinery and Equipment,Electric heat,0.6792266835729128
+SK,Slovakia,Machinery and Equipment,Process heat 100–400 °C,0.0
+SK,Slovakia,Machinery and Equipment,Process heat 400–1000 °C,0.270457662296559
+SK,Slovakia,Machinery and Equipment,Process heat < 100 °C,0.0298197393413703
+SK,Slovakia,Machinery and Equipment,Process heat > 1000 °C,0.3446179944647372
+SK,Slovakia,Machinery and Equipment,Steam (boilers),0.402188592955016
+SK,Slovakia,Textiles and Leather,Electricity (non-thermal),0.0572427746715035
+SK,Slovakia,Textiles and Leather,Electric heat,0.0427572253380171
+SK,Slovakia,Textiles and Leather,Process heat 100–400 °C,0.0
+SK,Slovakia,Textiles and Leather,Process heat 400–1000 °C,0.0
+SK,Slovakia,Textiles and Leather,Process heat < 100 °C,0.0406518373070439
+SK,Slovakia,Textiles and Leather,Process heat > 1000 °C,0.0
+SK,Slovakia,Textiles and Leather,Steam (boilers),0.0896529257676205
+SK,Slovakia,Wood and Wood Products,Electricity (non-thermal),0.1781244622466052
+SK,Slovakia,Wood and Wood Products,Electric heat,0.0148755377454721
+SK,Slovakia,Wood and Wood Products,Process heat 100–400 °C,0.0
+SK,Slovakia,Wood and Wood Products,Process heat 400–1000 °C,0.0
+SK,Slovakia,Wood and Wood Products,Process heat < 100 °C,0.0231361084855816
+SK,Slovakia,Wood and Wood Products,Process heat > 1000 °C,0.0
+SK,Slovakia,Wood and Wood Products,Steam (boilers),0.2700977414876487
+SK,Slovakia,Non-ferrous Metals,Electricity (non-thermal),0.2236485226294155
+SK,Slovakia,Non-ferrous Metals,Electric heat,2.3074440832466485
+SK,Slovakia,Non-ferrous Metals,Process heat 100–400 °C,0.2942085062367016
+SK,Slovakia,Non-ferrous Metals,Process heat 400–1000 °C,0.0167738966645768
+SK,Slovakia,Non-ferrous Metals,Process heat < 100 °C,0.0067674640300966
+SK,Slovakia,Non-ferrous Metals,Process heat > 1000 °C,0.133302244309132
+SK,Slovakia,Non-ferrous Metals,Steam (boilers),0.0959606710511537
+SK,Slovakia,Ceramics and Glass,Electricity (non-thermal),0.1902052926235238
+SK,Slovakia,Ceramics and Glass,Electric heat,0.1913596290974749
+SK,Slovakia,Ceramics and Glass,Process heat 100–400 °C,0.1253298343834435
+SK,Slovakia,Ceramics and Glass,Process heat 400–1000 °C,0.019622108044564
+SK,Slovakia,Ceramics and Glass,Process heat < 100 °C,0.00635238422996
+SK,Slovakia,Ceramics and Glass,Process heat > 1000 °C,0.9455400957304186
+SK,Slovakia,Ceramics and Glass,Steam (boilers),0.0507077736961862
