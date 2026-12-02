@@ -147,3 +147,8 @@ For Layer 2, `cop_lookup(best, T_source, T_sink)` returns the interpolated best 
 - Arpagaus, C., Bless, F., Uhlmann, M., Schiffmann, J., Bertsch, S.S. (2018). High temperature heat pumps: Market overview, state of the art, research status, refrigerants, and application potentials. *Energy*, 152, 985–1010.
 - Zühlsdorf, B., et al. (2024). *IEA HPT Annex 58: High-Temperature Heat Pumps — Final Report.*
 - Bell, I.H., Wronski, J., Quoilin, S., Lemort, V. (2014). Pure and pseudo-pure fluid thermophysical property evaluation and the open-source thermophysical property library CoolProp. *Ind. Eng. Chem. Res.*, 53(6), 2498–2508.
+
+
+## Licence
+
+Code and text: MIT (see `LICENSE`). Third-party data in `data/` remain under the terms of their providers.
